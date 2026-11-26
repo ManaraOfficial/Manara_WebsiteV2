@@ -14,25 +14,25 @@ const ne = {
   'Manara Foundation': 'मनारा फाउन्डेसन',
   'Children of the Manaslu region': 'मनास्लु क्षेत्रका बालबालिका',
   'Empowering people and communities in Nepal through education, health and partnership.':
-    'शिक्षा, स्वास्थ्य र साझेदारीमार्फत नेपालका व्यक्ति र समुदायलाई सशक्त बनाउँदै।',
-  'Quick Links': 'द्रुत लिङ्कहरू',
+    'शिक्षा, स्वास्थ्य र साझेदारीका माध्यमबाट नेपालका मानिस र समुदायलाई सशक्त बनाउँदै।',
+  'Quick Links': 'मुख्य लिङ्कहरू',
   'All rights reserved.': 'सर्वाधिकार सुरक्षित।',
   'Manaslu Region, Nepal': 'मनास्लु क्षेत्र, नेपाल',
 
   // ---- Tagline ----
   'We empower people and communities through education, health and partnership, enabling them to shape their own future with dignity, confidence and opportunity':
-    'हामी शिक्षा, स्वास्थ्य र साझेदारीमार्फत व्यक्ति र समुदायलाई सशक्त बनाउँछौं, जसले उनीहरूलाई आत्मसम्मान, आत्मविश्वास र अवसरका साथ आफ्नो भविष्य आफैँ कोर्न सक्षम बनाउँछ।',
+    'हामी शिक्षा, स्वास्थ्य र साझेदारीमार्फत मानिस र समुदायलाई सशक्त बनाउँछौं, ताकि उनीहरू आत्मसम्मान, आत्मविश्वास र अवसरका साथ आफ्नो भविष्य आफैँ बनाउन सकून्।',
 
   // ---- Story ----
   'The Story of Manara': 'मनाराको कथा',
   'The Manara Foundation': 'मनारा फाउन्डेसन',
   'is a Nepalese non-profit organization dedicated to education, health and community development. Our story began in 2017 with the founding of Manaslu Rural Development Society Nepal (MRDS Nepal), a regional initiative rooted in the Manaslu region. Over the years, our work grew beyond the region — and in 2026, this development led to the establishment of the Manara Foundation.':
-    'शिक्षा, स्वास्थ्य र सामुदायिक विकासमा समर्पित एक नेपाली गैर-नाफामूलक संस्था हो। हाम्रो कथा सन् २०१७ मा मनास्लु ग्रामीण विकास समाज नेपाल (MRDS नेपाल) को स्थापनासँगै सुरु भयो, जुन मनास्लु क्षेत्रमा जरा गाडिएको एक क्षेत्रीय पहल थियो। वर्षौंको दौडान हाम्रो काम क्षेत्रभन्दा बाहिर विस्तार भयो — र सन् २०२६ मा यो विकासले मनारा फाउन्डेसनको स्थापनामा डोर्‍यायो।',
+    'शिक्षा, स्वास्थ्य र सामुदायिक विकासमा समर्पित एक नेपाली गैर-नाफामूलक संस्था हो। हाम्रो कथा सन् २०१७ मा मनास्लु ग्रामीण विकास समाज नेपाल (MRDS नेपाल) को स्थापनाबाट सुरु भयो। यो मनास्लु क्षेत्रमै आधारित एक क्षेत्रीय पहल थियो। समयसँगै हाम्रो काम यो क्षेत्रभन्दा बाहिरसम्म फैलियो — र यसैको परिणामस्वरूप सन् २०२६ मा मनारा फाउन्डेसनको स्थापना भयो।',
   'Our name combines manas (humanity, spirit, people) and ara (path), meaning:':
-    'हाम्रो नाम मनस (मानवता, आत्मा, मानिसहरू) र आरा (बाटो) लाई जोड्छ, जसको अर्थ हो:',
+    'हाम्रो नाम मनस (मानवता, आत्मा, मानिस) र आरा (बाटो) मिलेर बनेको हो, जसको अर्थ हो:',
   '"The Way of People."': '“मानिसहरूको बाटो।”',
   'Our roots remain in the Manaslu region, while our work and partnerships now reach further. Guided by humanity, partnership and empowerment, we support people and communities in shaping their own future.':
-    'हाम्रो जरा मनास्लु क्षेत्रमै रहन्छ, जबकि हाम्रो काम र साझेदारी अब अझ पर पुगेको छ। मानवता, साझेदारी र सशक्तिकरणद्वारा निर्देशित भई, हामी मानिस र समुदायलाई आफ्नै भविष्य निर्माण गर्न सहयोग गर्छौं।',
+    'हाम्रो जरा अझै मनास्लु क्षेत्रमै छ, तर हाम्रो काम र साझेदारी अब अझ टाढासम्म पुगेका छन्। मानवता, साझेदारी र सशक्तीकरणलाई मार्गदर्शक मान्दै हामी मानिस र समुदायलाई आफ्नो भविष्य आफैँ बनाउन सहयोग गर्छौं।',
 
   // ---- Sub-tab labels ----
   EDUCATION: 'शिक्षा',
@@ -45,26 +45,26 @@ const ne = {
 
   // ---- Manara page panels ----
   'Education is one of the most powerful tools for creating lasting change. At Manara Foundation, we see learning not only as something that happens in schools, but as a lifelong process that helps people build confidence, develop skills and create opportunities for themselves, their families and their communities.':
-    'दिगो परिवर्तन ल्याउने सबैभन्दा शक्तिशाली औजारमध्ये शिक्षा एक हो। मनारा फाउन्डेसनमा हामी सिकाइलाई विद्यालयमा मात्र हुने कुरा होइन, बरु आजीवन प्रक्रियाका रूपमा हेर्छौं, जसले मानिसलाई आत्मविश्वास निर्माण गर्न, सीप विकास गर्न र आफ्ना, आफ्नो परिवार तथा समुदायका लागि अवसर सिर्जना गर्न सहयोग गर्छ।',
+    'शिक्षा दिगो परिवर्तन ल्याउने सबैभन्दा प्रभावकारी माध्यममध्ये एक हो। मनारा फाउन्डेसनमा हामी सिकाइलाई विद्यालयमा मात्र सीमित ठान्दैनौं। यो जीवनभर चलिरहने प्रक्रिया हो, जसले मानिसलाई आत्मविश्वास बढाउन, सीप सिक्न र आफ्नो, आफ्नो परिवार तथा समुदायका लागि अवसर सिर्जना गर्न मद्दत गर्छ।',
   'We believe that empowered people create empowered communities.':
-    'हामी विश्वास गर्छौं कि सशक्त व्यक्तिले सशक्त समुदाय निर्माण गर्छन्।',
+    'हाम्रो विश्वास छ, सशक्त व्यक्तिहरूले नै सशक्त समुदाय बनाउँछन्।',
   'At Manara Foundation, we see health as more than the absence of illness. Good health enables people to learn, work, participate and shape their own future with dignity and confidence. Through health education, prevention and practical support, we help people and communities build healthier lives.':
-    'मनारा फाउन्डेसनमा हामी स्वास्थ्यलाई रोगको अभावभन्दा बढी ठान्छौं। राम्रो स्वास्थ्यले मानिसलाई आत्मसम्मान र आत्मविश्वासका साथ सिक्न, काम गर्न, सहभागी हुन र आफ्नो भविष्य कोर्न सक्षम बनाउँछ। स्वास्थ्य शिक्षा, रोकथाम र व्यावहारिक सहयोगमार्फत हामी व्यक्ति र समुदायलाई स्वस्थ जीवन निर्माण गर्न सहयोग गर्छौं।',
+    'मनारा फाउन्डेसनका लागि स्वास्थ्य भनेको रोग नलाग्नु मात्र होइन। स्वस्थ भएपछि मानिस आत्मसम्मान र आत्मविश्वासका साथ सिक्न, काम गर्न, समाजमा सहभागी हुन र आफ्नो भविष्य आफैँ बनाउन सक्छन्। स्वास्थ्य शिक्षा, रोग रोकथाम र व्यावहारिक सहयोगमार्फत हामी मानिस र समुदायलाई स्वस्थ जीवन बिताउन मद्दत गर्छौं।',
   'We believe that healthy people build strong communities.':
-    'हामी विश्वास गर्छौं कि स्वस्थ व्यक्तिले बलियो समुदाय निर्माण गर्छन्।',
+    'हाम्रो विश्वास छ, स्वस्थ व्यक्तिहरूले नै बलियो समुदाय बनाउँछन्।',
   'Lasting progress is rarely achieved alone. At Manara Foundation, we work together with schools, communities, local governments, volunteers, businesses and partner organizations to create practical solutions and sustainable opportunities. Partnership means listening, sharing responsibility, learning from one another and building on local strengths. Through cooperation and mutual support, small ideas can grow into meaningful and lasting change.':
-    'दिगो प्रगति एक्लै विरलै हासिल हुन्छ। मनारा फाउन्डेसनमा हामी व्यावहारिक समाधान र दिगो अवसर सिर्जना गर्न विद्यालय, समुदाय, स्थानीय सरकार, स्वयंसेवक, व्यवसाय र साझेदार संस्थाहरूसँग मिलेर काम गर्छौं। साझेदारी भनेको सुन्नु, जिम्मेवारी बाँड्नु, एकअर्काबाट सिक्नु र स्थानीय क्षमतामाथि निर्माण गर्नु हो। सहकार्य र पारस्परिक सहयोगमार्फत साना विचारहरू अर्थपूर्ण र दिगो परिवर्तनमा बढ्न सक्छन्।',
+    'दिगो प्रगति एक्लै विरलै सम्भव हुन्छ। मनारा फाउन्डेसनमा हामी विद्यालय, समुदाय, स्थानीय सरकार, स्वयंसेवक, व्यवसायी र साझेदार संस्थाहरूसँग मिलेर व्यावहारिक समाधान र दिगो अवसर सिर्जना गर्ने काम गर्छौं। साझेदारी भनेको एकअर्काको कुरा सुन्नु, जिम्मेवारी बाँडेर लिनु, एकअर्काबाट सिक्नु र स्थानीय क्षमतालाई आधार बनाएर अघि बढ्नु हो। आपसी सहकार्य र सहयोगले साना विचारहरू पनि अर्थपूर्ण र दिगो परिवर्तनमा बदलिन सक्छन्।',
   'We believe that together, we can achieve more than any of us could alone.':
-    'हामी विश्वास गर्छौं कि सँगै मिलेर हामी कसैले एक्लै भन्दा धेरै हासिल गर्न सक्छौं।',
+    'हाम्रो विश्वास छ, मिलेर काम गर्दा हामी एक्लाएक्लै भन्दा धेरै हासिल गर्न सक्छौं।',
 
   // ---- Reports ----
   'Annual and project reports from Manara Foundation will be published here, so that our supporters and partners can follow our progress and impact over time.':
-    'मनारा फाउन्डेसनका वार्षिक र परियोजना प्रतिवेदनहरू यहाँ प्रकाशित हुनेछन्, ताकि हाम्रा समर्थक र साझेदारहरूले समयसँगै हाम्रो प्रगति र प्रभाव पछ्याउन सकून्।',
-  'REPORTS ARCHIVE — COMING SOON': 'प्रतिवेदन सङ्ग्रह — छिट्टै आउँदै',
+    'मनारा फाउन्डेसनका वार्षिक तथा परियोजना प्रतिवेदनहरू यहाँ प्रकाशित गरिनेछन्, जसबाट हाम्रा सहयोगी र साझेदारहरूले समयसँगै हाम्रो प्रगति र प्रभाव निरन्तर हेर्न सक्नुहुनेछ।',
+  'REPORTS ARCHIVE — COMING SOON': 'प्रतिवेदन सङ्ग्रह — छिट्टै आउँदैछ',
 
   // ---- Contact ----
   'Get in touch with the Manara Foundation — we welcome questions, partnership ideas and support from anyone who shares our vision.':
-    'मनारा फाउन्डेसनसँग सम्पर्कमा रहनुहोस् — हाम्रो दृष्टिकोण साझा गर्ने जोसुकैबाट प्रश्न, साझेदारीका विचार र सहयोगलाई हामी स्वागत गर्छौं।',
+    'मनारा फाउन्डेसनलाई सम्पर्क गर्नुहोस् — हाम्रो सोचसँग सहमत हुने जोसुकैका प्रश्न, साझेदारीका विचार र सहयोगलाई हामी स्वागत गर्छौं।',
   'Contact Information': 'सम्पर्क जानकारी',
   Email: 'इमेल',
   Phone: 'फोन',
@@ -79,11 +79,11 @@ const ne = {
   'Public Governance': 'सार्वजनिक सुशासन',
   'Looking for Official Reports?': 'आधिकारिक प्रतिवेदन खोज्दै हुनुहुन्छ?',
   'Review our financial disclosures, governance standards, and annual project impacts anytime on our transparency portal.':
-    'हाम्रो पारदर्शिता पोर्टलमा जुनसुकै बेला हाम्रा वित्तीय विवरण, सुशासन मापदण्ड र वार्षिक परियोजना प्रभावहरू हेर्नुहोस्।',
+    'हाम्रा आर्थिक विवरण, सुशासनसम्बन्धी मापदण्ड र परियोजनाहरूको वार्षिक प्रभाव हाम्रो पारदर्शिता पोर्टलमा जुनसुकै बेला हेर्न सक्नुहुन्छ।',
   'Access Transparency Portal': 'पारदर्शिता पोर्टल हेर्नुहोस्',
   'Send Us a Message': 'हामीलाई सन्देश पठाउनुहोस्',
   'Fill out the form below and your message will be emailed directly to our team.':
-    'तलको फारम भर्नुहोस्, तपाईंको सन्देश सिधै हाम्रो टोलीलाई इमेल गरिनेछ।',
+    'तलको फारम भर्नुहोस्। तपाईंको सन्देश सिधै हाम्रो टोलीको इमेलमा पुग्नेछ।',
   'Full Name': 'पूरा नाम',
   'Ridam Gurung': 'रिदम गुरुङ',
   'Email Address': 'इमेल ठेगाना',
@@ -92,20 +92,20 @@ const ne = {
   'Your Address': 'तपाईंको ठेगाना',
   'Street, City, District': 'टोल, सहर, जिल्ला',
   'Inquiry Topic': 'सोधपुछको विषय',
-  'General Information Request': 'सामान्य जानकारीको अनुरोध',
+  'General Information Request': 'सामान्य जानकारीका लागि',
   'Partnership / Collaboration': 'साझेदारी / सहकार्य',
   Volunteering: 'स्वयंसेवा',
   'Donation / Sponsorship': 'दान / प्रायोजन',
-  'Media Inquiry': 'सञ्चारमाध्यम सोधपुछ',
+  'Media Inquiry': 'सञ्चारमाध्यमसम्बन्धी सोधपुछ',
   Other: 'अन्य',
   'Your Message': 'तपाईंको सन्देश',
-  'How can we help you today?': 'आज हामी तपाईंलाई कसरी सहयोग गर्न सक्छौं?',
+  'How can we help you today?': 'आज हामी तपाईंलाई के सहयोग गर्न सक्छौं?',
   'Send Message': 'सन्देश पठाउनुहोस्',
   'Sending…': 'पठाउँदै…',
   'Message Sent Successfully!': 'सन्देश सफलतापूर्वक पठाइयो!',
   'Thank you for reaching out. Your message has been routed to':
-    'सम्पर्क गर्नुभएकोमा धन्यवाद। तपाईंको सन्देश यहाँ पठाइएको छ:',
-  'We will get back to you shortly!': 'हामी छिट्टै तपाईंलाई जवाफ दिनेछौं!',
+    'सम्पर्क गर्नुभएकोमा धन्यवाद। तपाईंको सन्देश यस ठेगानामा पठाइएको छ:',
+  'We will get back to you shortly!': 'हामी चाँडै तपाईंलाई जवाफ दिनेछौं!',
   'Send Another Message': 'अर्को सन्देश पठाउनुहोस्',
   'Something went wrong. Please try again or email us directly.':
     'केही गडबड भयो। कृपया फेरि प्रयास गर्नुहोस् वा हामीलाई सिधै इमेल गर्नुहोस्।',
@@ -114,151 +114,274 @@ const ne = {
   'Address is required.': 'ठेगाना आवश्यक छ।',
   'Message is required.': 'सन्देश आवश्यक छ।',
   'Enter a valid Nepali phone number (10 digits starting with 9).':
-    'मान्य नेपाली फोन नम्बर लेख्नुहोस् (९ बाट सुरु हुने १० अंक)।',
+    'सही नेपाली फोन नम्बर लेख्नुहोस् (९ बाट सुरु हुने १० अङ्कको)।',
   'Please enter your full name (first and last).':
     'कृपया आफ्नो पूरा नाम लेख्नुहोस् (नाम र थर)।',
-  'Please enter a valid address.': 'कृपया मान्य ठेगाना लेख्नुहोस्।',
+  'Please enter a valid address.': 'कृपया सही ठेगाना लेख्नुहोस्।',
+  'Please enter a valid email address.': 'कृपया सही इमेल ठेगाना लेख्नुहोस्।',
   'Please write a little more (at least 10 characters).':
-    'कृपया अलिकति बढी लेख्नुहोस् (कम्तीमा १० अक्षर)।',
+    'कृपया अलि बढी लेख्नुहोस् (कम्तीमा १० अक्षर)।',
 
   // ---- Team ----
   'Our project team coordinates and delivers Manara Foundation\'s programs on the ground, working directly with schools and communities in the Manaslu region and beyond.':
-    'हाम्रो परियोजना टोलीले मनास्लु क्षेत्र र त्योभन्दा बाहिरका विद्यालय र समुदायसँग प्रत्यक्ष रूपमा काम गर्दै मनारा फाउन्डेसनका कार्यक्रमहरू स्थलगत रूपमा समन्वय र सञ्चालन गर्छ।',
+    'हाम्रो परियोजना टोलीले मनारा फाउन्डेसनका कार्यक्रमहरू स्थलगत रूपमा समन्वय र सञ्चालन गर्छ। यो टोली मनास्लु क्षेत्र र बाहिरका विद्यालय तथा समुदायसँग सिधै काम गर्छ।',
   'Our administration team keeps the Foundation\'s daily operations, accounting and reporting running smoothly, supporting every project behind the scenes.':
-    'हाम्रो प्रशासन टोलीले फाउन्डेसनको दैनिक सञ्चालन, लेखा र प्रतिवेदन सुचारु राख्दै हरेक परियोजनालाई पर्दा पछाडिबाट सहयोग गर्छ।',
+    'हाम्रो प्रशासन टोलीले फाउन्डेसनको दैनिक काम, लेखा र प्रतिवेदन सहज रूपमा चलाउँछ, र पछाडि रहेर हरेक परियोजनालाई सघाउँछ।',
   'Our board members guide the strategic direction of Manara Foundation, bringing years of experience in humanitarian and community development work to oversee our mission.':
-    'हाम्रा कार्यसमिति सदस्यहरूले मानवीय तथा सामुदायिक विकास कार्यको वर्षौंको अनुभव ल्याउँदै मनारा फाउन्डेसनको रणनीतिक दिशा निर्देशित गर्छन् र हाम्रो लक्ष्यको निगरानी गर्छन्।',
+    'हाम्रा कार्यसमिति सदस्यहरूले मनारा फाउन्डेसनको रणनीतिक दिशा तय गर्छन्। मानवीय तथा सामुदायिक विकासमा वर्षौंको अनुभवका साथ उनीहरू हाम्रो लक्ष्यप्राप्तिको निगरानी गर्छन्।',
   'Project Team': 'परियोजना टोली',
   Administration: 'प्रशासन',
   Board: 'कार्यसमिति',
-  'CECS Coordinator': 'सीईसीएस संयोजक',
-  'Project 28 Coordinator': 'परियोजना २८ संयोजक',
-  'Curious Minds Coordinator': 'क्युरियस माइन्ड्स संयोजक',
+  'CECS Coordinator': 'CECS संयोजक',
+  'Project 28 Coordinator': 'Project 28 संयोजक',
+  'Curious Minds Coordinator': 'Curious Minds संयोजक',
   'Administration Lead': 'प्रशासन प्रमुख',
   'Board Chair': 'कार्यसमिति अध्यक्ष',
   'Board Treasurer': 'कार्यसमिति कोषाध्यक्ष',
   'Board Member': 'कार्यसमिति सदस्य',
-  'Head of Curious Minds': 'क्युरियस माइन्ड्स प्रमुख',
-  'Head of CECS': 'सीईसीएस प्रमुख',
-  'Head of Project 28': 'परियोजना २८ प्रमुख',
+  'Head of Curious Minds': 'Curious Minds प्रमुख',
+  'Head of CECS': 'CECS प्रमुख',
+  'Head of Project 28': 'Project 28 प्रमुख',
   'Part of the Manara Foundation team, working with schools and communities in the Manaslu region and beyond.':
-    'मनारा फाउन्डेसन टोलीको सदस्य, मनास्लु क्षेत्र र त्योभन्दा बाहिरका विद्यालय र समुदायसँग काम गर्दै।',
+    'मनारा फाउन्डेसन टोलीका सदस्य, जसले मनास्लु क्षेत्र र बाहिरका विद्यालय तथा समुदायसँग काम गर्छन्।',
   'Coordinates the CECS child-sponsorship programme, connecting sponsors with children in the Manaslu region and following their schooling and wellbeing.':
-    'मनास्लु क्षेत्रका बालबालिकालाई प्रायोजकसँग जोड्दै र उनीहरूको पढाइ तथा हितको अनुगमन गर्दै सीईसीएस बाल-प्रायोजन कार्यक्रम समन्वय गर्छन्।',
+    'CECS बाल-प्रायोजन कार्यक्रमको संयोजन गर्छन्। उनी प्रायोजकहरूलाई मनास्लु क्षेत्रका बालबालिकासँग जोड्छन् र ती बालबालिकाको पढाइ र भलाइको अनुगमन गर्छन्।',
   'Coordinates Project 28, bringing menstrual health education and hygiene support to girls and women across partner schools and communities.':
-    'साझेदार विद्यालय र समुदायमा किशोरी तथा महिलालाई महिनावारी स्वास्थ्य शिक्षा र सरसफाइ सहयोग पुर्‍याउँदै परियोजना २८ समन्वय गर्छिन्।',
+    'Project 28 को संयोजन गर्छिन्। उनी साझेदार विद्यालय र समुदायका किशोरी तथा महिलासम्म महिनावारी स्वास्थ्य शिक्षा र सरसफाइ सहयोग पुर्‍याउँछिन्।',
   'Coordinates Curious Minds, setting up digital classrooms and training teachers in remote schools of the Manaslu region.':
-    'मनास्लु क्षेत्रका दुर्गम विद्यालयमा डिजिटल कक्षाकोठा स्थापना गर्दै र शिक्षकलाई तालिम दिँदै क्युरियस माइन्ड्स समन्वय गर्छन्।',
+    'Curious Minds को संयोजन गर्छन्। उनी मनास्लु क्षेत्रका दुर्गम विद्यालयमा डिजिटल कक्षाकोठा स्थापना गर्छन् र शिक्षकलाई तालिम दिन्छन्।',
   'Works with schools and communities on Project 28, running menstrual health workshops and helping girls stay in school throughout their cycle.':
-    'परियोजना २८ अन्तर्गत विद्यालय र समुदायसँग मिलेर महिनावारी स्वास्थ्यसम्बन्धी कार्यशाला सञ्चालन गर्छिन् र किशोरीहरूलाई सम्पूर्ण चक्रभर विद्यालयमै टिकाउन सहयोग गर्छिन्।',
+    'Project 28 अन्तर्गत विद्यालय र समुदायसँग मिलेर काम गर्छिन्। उनी महिनावारी स्वास्थ्यसम्बन्धी कार्यशाला चलाउँछिन् र किशोरीहरूलाई महिनावारीको समयमा पनि नियमित विद्यालय जान सहयोग गर्छिन्।',
   "Oversees the Foundation's day-to-day operations, accounting and reporting, keeping every programme running smoothly behind the scenes.":
-    'फाउन्डेसनको दैनिक सञ्चालन, लेखा र प्रतिवेदनको रेखदेख गर्दै हरेक कार्यक्रमलाई पर्दा पछाडिबाट सुचारु राख्छन्।',
+    'फाउन्डेसनको दैनिक काम, लेखा र प्रतिवेदनको रेखदेख गर्छन्, र पछाडि रहेर हरेक कार्यक्रम सहज रूपमा चलाउन मद्दत गर्छन्।',
   "Chairs the board and leads Curious Minds, guiding the growth of digital learning and children's rights work across Nepal.":
-    'कार्यसमितिको अध्यक्षता गर्दै र क्युरियस माइन्ड्सको नेतृत्व गर्दै नेपालभर डिजिटल सिकाइ र बालअधिकार कार्यको विस्तारलाई मार्गदर्शन गर्छन्।',
+    'कार्यसमितिको अध्यक्षता र Curious Minds को नेतृत्व गर्छन्। नेपालभर डिजिटल सिकाइ र बालअधिकारसम्बन्धी कामको विस्तारमा मार्गदर्शन गर्छन्।',
   'Board treasurer and lead of CECS, overseeing child sponsorships and the long-term financial stewardship of the Foundation.':
-    'कार्यसमिति कोषाध्यक्ष तथा सीईसीएसका प्रमुख, बाल-प्रायोजन र फाउन्डेसनको दीर्घकालीन वित्तीय व्यवस्थापनको रेखदेख गर्छन्।',
+    'कार्यसमितिका कोषाध्यक्ष तथा CECS का प्रमुख। बाल-प्रायोजन र फाउन्डेसनको दीर्घकालीन आर्थिक व्यवस्थापनको रेखदेख गर्छन्।',
   'Initiator and lead of Project 28, bringing organisational development expertise to advance menstrual dignity and health in Nepal.':
-    'परियोजना २८ की सुरुवातकर्ता तथा प्रमुख, नेपालमा महिनावारी सम्मान र स्वास्थ्य अघि बढाउन संगठनात्मक विकास विशेषज्ञता ल्याउँछिन्।',
+    'Project 28 की संस्थापक तथा प्रमुख। उनी संगठनात्मक विकासको आफ्नो विशेषज्ञता प्रयोग गर्दै नेपालमा सम्मानजनक महिनावारी र महिनावारी स्वास्थ्यलाई अघि बढाउँछिन्।',
 
   // ---- Projects: flagship ----
   'Flagship Programs': 'प्रमुख कार्यक्रमहरू',
   'Our flagship programs represent our main long-term investments in education, health and community development. They address some of the most important challenges facing children, youth, women and communities in Nepal and are designed to create sustainable, measurable and scalable impact over many years. Together, they form the core of our work and receive continuous attention, development and long-term support. While each program has its own focus, they often contribute to education, health and community development at the same time.':
-    'हाम्रा प्रमुख कार्यक्रमहरूले शिक्षा, स्वास्थ्य र सामुदायिक विकासमा हाम्रो मुख्य दीर्घकालीन लगानीलाई प्रतिनिधित्व गर्छन्। यीले नेपालका बालबालिका, युवा, महिला र समुदायले भोगिरहेका केही महत्त्वपूर्ण चुनौतीहरूलाई सम्बोधन गर्छन् र वर्षौंसम्म दिगो, मापनयोग्य र विस्तारयोग्य प्रभाव सिर्जना गर्न बनाइएका छन्। सँगै, यीले हाम्रो कामको मूल आधार बनाउँछन् र निरन्तर ध्यान, विकास र दीर्घकालीन सहयोग पाउँछन्। हरेक कार्यक्रमको आफ्नै केन्द्रबिन्दु भए पनि, यीले प्रायः एकैसाथ शिक्षा, स्वास्थ्य र सामुदायिक विकासमा योगदान गर्छन्।',
+    'शिक्षा, स्वास्थ्य र सामुदायिक विकासमा हाम्रो मुख्य दीर्घकालीन लगानी यिनै प्रमुख कार्यक्रमहरूमा छ। यी कार्यक्रमले नेपालका बालबालिका, युवा, महिला र समुदायले भोगिरहेका केही ठूला चुनौतीहरूको समाधान खोज्छन्। यिनको उद्देश्य वर्षौंसम्म टिक्ने, नाप्न सकिने र अरू ठाउँमा पनि फैलाउन सकिने प्रभाव ल्याउनु हो। यी कार्यक्रम नै हाम्रो कामको मूल आधार हुन्, त्यसैले यिनमा हामी निरन्तर ध्यान दिन्छौं, यिनलाई सुधार्दै लैजान्छौं र लामो समयसम्म सहयोग गर्छौं। हरेक कार्यक्रमको आफ्नै मुख्य विषय भए पनि धेरैजसोले एकै पटक शिक्षा, स्वास्थ्य र सामुदायिक विकास तीनवटैमा योगदान पुर्‍याउँछन्।',
 
-  // ---- Projects: Curious Minds ----
+// ---- Projects: Curious Minds ----
   'Curiosity fuels education – education opens worlds':
-    'जिज्ञासाले शिक्षालाई इन्धन दिन्छ – शिक्षाले संसार खोल्छ',
-  'Curiosity is the driving force behind sustainable knowledge acquisition. This is precisely where the CURIOUS-MINDS educational initiative comes in: We open up inspiring learning environments for children in remote regions of Nepal and strengthen their future prospects through improved educational opportunities. Playful learning increases motivation and fosters long-term understanding. In many Nepalese schools, however, knowledge is primarily imparted through rote memorization – a practice that often fails to produce lasting learning outcomes. Within the framework of CURIOUS-MINDS, teachers gain practical experience in how knowledge can be conveyed effectively, both with and without modern media. With this project, we are committed not only to better education but also to children\'s rights. In collaboration with teachers, parents, children, and other stakeholders, we assess the challenges that impact their educational opportunities and develop targeted safeguarding measures.':
-    'दिगो ज्ञान आर्जनको पछाडिको प्रेरक शक्ति जिज्ञासा हो। ठ्याक्कै यहीँनेर क्युरियस–माइन्ड्स शैक्षिक पहल आउँछ: हामी नेपालका दुर्गम क्षेत्रका बालबालिकाका लागि प्रेरणादायी सिकाइ वातावरण खोल्छौं र सुधारिएका शैक्षिक अवसरमार्फत उनीहरूको भविष्यका सम्भावनालाई बलियो बनाउँछौं। खेलमूलक सिकाइले प्रेरणा बढाउँछ र दीर्घकालीन बुझाइलाई प्रवर्द्धन गर्छ। तर धेरै नेपाली विद्यालयमा ज्ञान मुख्यतः घोकेर सिकाइन्छ – यस्तो अभ्यासले प्रायः दिगो सिकाइ नतिजा दिँदैन। क्युरियस–माइन्ड्सको ढाँचाभित्र, शिक्षकहरूले आधुनिक माध्यमसहित र बिना दुवै तरिकाले ज्ञान प्रभावकारी रूपमा कसरी पुर्‍याउने भन्ने व्यावहारिक अनुभव प्राप्त गर्छन्। यस परियोजनामार्फत हामी राम्रो शिक्षामा मात्र होइन, बालबालिकाको अधिकारमा पनि प्रतिबद्ध छौं। शिक्षक, अभिभावक, बालबालिका र अन्य सरोकारवालासँग मिलेर हामी उनीहरूको शैक्षिक अवसरमा असर पार्ने चुनौतीहरूको मूल्याङ्कन गर्छौं र लक्षित संरक्षण उपायहरू विकास गर्छौं।',
-  '3 – 2 – 1 – CURIOUS MINDS': '३ – २ – १ – क्युरियस माइन्ड्स',
-  'Three project phases to project success': 'परियोजना सफलताका तीन चरण',
-  'Analysis & Awareness Raising': 'विश्लेषण र सचेतना अभिवृद्धि',
-  'As a first step, we conduct an inventory: Interested schools are evaluated, risk assessments are carried out, and challenges are identified. Together with teachers, parents, and local officials, we communicate the importance of education and children\'s rights to create the foundation for targeted measures. Additionally, the students\' knowledge level is determined through an assessment. This allows us not only to provide targeted support but also to better measure learning progress. The results are later compared with those of schools not yet part of Curious Minds to demonstrate the project\'s added value and to evaluate the long-term impact of the measures.':
-    'पहिलो चरणमा हामी लेखाजोखा गर्छौं: इच्छुक विद्यालयहरूको मूल्याङ्कन गरिन्छ, जोखिम आकलन गरिन्छ र चुनौतीहरू पहिचान गरिन्छन्। शिक्षक, अभिभावक र स्थानीय अधिकारीहरूसँग मिलेर हामी शिक्षा र बालअधिकारको महत्त्व सम्प्रेषण गर्छौं, ताकि लक्षित उपायका लागि आधार तयार होस्। साथै, मूल्याङ्कनमार्फत विद्यार्थीको ज्ञान स्तर निर्धारण गरिन्छ। यसले हामीलाई लक्षित सहयोग प्रदान गर्न मात्र होइन, सिकाइ प्रगति राम्रोसँग मापन गर्न पनि सक्षम बनाउँछ। पछि यी नतिजालाई क्युरियस माइन्ड्समा समावेश नभएका विद्यालयका नतिजासँग तुलना गरिन्छ, जसले परियोजनाको थप मूल्य देखाउँछ र उपायहरूको दीर्घकालीन प्रभाव मूल्याङ्कन गर्छ।',
-  'Implementation & Training': 'कार्यान्वयन र तालिम',
-  'In project phase II, we begin setting up the digital infrastructure: networks and computers are implemented, basic IT skills are taught, and teachers are trained in the use of e-learning. At the same time, we train selected, technically skilled teachers in system maintenance. Based on the risk assessment from project phase I, we encourage teachers to develop appropriate measures to strengthen children\'s rights. The schools commit to implementing and adhering to these measures at a community meeting. This commitment is reinforced and made legally binding through the public signing of a Memorandum of Understanding (MOU). This project phase ensures that education is not only accessible but also safe and sustainable.':
-    'परियोजनाको दोस्रो चरणमा हामी डिजिटल पूर्वाधार स्थापना सुरु गर्छौं: सञ्जाल र कम्प्युटर जडान गरिन्छ, आधारभूत आईटी सीप सिकाइन्छ र शिक्षकहरूलाई ई–लर्निङको प्रयोगमा तालिम दिइन्छ। सँगसँगै, हामी छानिएका प्राविधिक रूपमा दक्ष शिक्षकहरूलाई प्रणाली मर्मतसम्भारमा तालिम दिन्छौं। पहिलो चरणको जोखिम आकलनका आधारमा, हामी शिक्षकहरूलाई बालअधिकार सुदृढ गर्न उपयुक्त उपायहरू विकास गर्न प्रोत्साहित गर्छौं। विद्यालयहरूले सामुदायिक भेलामा यी उपायहरू कार्यान्वयन र पालना गर्ने प्रतिबद्धता जनाउँछन्। यो प्रतिबद्धतालाई समझदारीपत्र (एमओयू) मा सार्वजनिक हस्ताक्षरमार्फत बलियो र कानुनी रूपमा बाध्यकारी बनाइन्छ। यस चरणले शिक्षा पहुँचयोग्य मात्र होइन, सुरक्षित र दिगो पनि हुने सुनिश्चित गर्छ।',
-  'Independence & Sustainability': 'आत्मनिर्भरता र दिगोपन',
-  'In the third and final project phase, we ensure that the supported schools become self-sufficient in the long term. To this end, we conduct a refresher training session three to six months after the official handover, in which we address any remaining questions with teachers and selected students and meaningfully supplement or deepen their acquired knowledge. This ensures the sustainable integration of digital teaching and learning methods. Since complete independence is not always achieved immediately, Curious Minds continues to support the schools to overcome any remaining obstacles and dependencies. Teachers receive follow-up support for technical problems, repairs, or methodological challenges. With this phase, Curious Minds empowers the schools to maintain and further develop their educational structures in the long term.':
-    'तेस्रो र अन्तिम चरणमा, हामी सहयोग प्राप्त विद्यालयहरू दीर्घकालमा आत्मनिर्भर बनून् भन्ने सुनिश्चित गर्छौं। यसका लागि, औपचारिक हस्तान्तरणको तीनदेखि छ महिनापछि हामी पुनर्ताजगी तालिम सञ्चालन गर्छौं, जसमा शिक्षक र छानिएका विद्यार्थीसँग बाँकी रहेका प्रश्नहरू सम्बोधन गर्छौं र उनीहरूले आर्जन गरेको ज्ञानलाई अर्थपूर्ण रूपमा पूरक वा गहिरो बनाउँछौं। यसले डिजिटल शिक्षण र सिकाइ विधिको दिगो एकीकरण सुनिश्चित गर्छ। पूर्ण आत्मनिर्भरता सधैं तुरुन्तै हासिल नहुने भएकाले, क्युरियस माइन्ड्सले बाँकी अवरोध र निर्भरता पार गर्न विद्यालयहरूलाई निरन्तर सहयोग गरिरहन्छ। शिक्षकहरूले प्राविधिक समस्या, मर्मत वा विधिगत चुनौतीका लागि थप सहयोग पाउँछन्। यस चरणमार्फत क्युरियस माइन्ड्सले विद्यालयहरूलाई आफ्नो शैक्षिक संरचना दीर्घकालमा कायम राख्न र थप विकास गर्न सशक्त बनाउँछ।',
+    'जिज्ञासाले सिकाइलाई अघि बढाउँछ – शिक्षाले नयाँ संसारको ढोका खोल्छ',
+  'Curiosity is the driving force behind sustainable learning. That is where the Curious Minds initiative comes in: In partnership with local schools, we create inspiring learning environments for children in remote regions of Nepal and strengthen their prospects through quality education.':
+    'टिकाउ सिकाइको मूल शक्ति जिज्ञासा हो। Curious Minds को काम यहीँबाट सुरु हुन्छ: स्थानीय विद्यालयहरूसँग मिलेर हामी नेपालका दुर्गम क्षेत्रका बालबालिकाका लागि सिक्न मन लाग्ने वातावरण बनाउँछौं। गुणस्तरीय शिक्षामार्फत उनीहरूको भविष्य उज्यालो बनाउन सघाउँछौं।',
+  'Playful learning increases motivation and fosters lasting understanding. Yet in many Nepalese schools, teaching still relies heavily on rote memorization, often limiting long-term learning outcomes. Through Curious Minds, teachers gain practical experience in effective and engaging teaching methods, with and without modern media.':
+    'खेल्दै सिक्दा बालबालिकाको उत्साह बढ्छ र कुरा लामो समयसम्म बुझिन्छ। तर धेरै नेपाली विद्यालयमा अझै पनि घोकाएर पढाउने चलन बढी छ, जसले गर्दा सिकाइ धेरै समय टिक्दैन। Curious Minds मार्फत शिक्षकहरूले आधुनिक साधन प्रयोग गरेर र नगरी पनि प्रभावकारी र रोचक ढङ्गले पढाउने तरिका व्यवहारमै सिक्छन्।',
+  "Education is a fundamental children's right and a key driver of personal and social development. Through Curious Minds, we empower children to reach their full potential and become confident lifelong learners.":
+    'शिक्षा हरेक बालबालिकाको मौलिक अधिकार हो। व्यक्ति र समाज दुवैको विकासको मुख्य आधार पनि यही हो। Curious Minds मार्फत हामी बालबालिकालाई आफ्नो पूरा क्षमता देखाउन र जीवनभर आत्मविश्वासका साथ सिकिरहन सक्ने बनाउँछौं।',
+
+  'Who is it for?': 'यो कसका लागि हो?',
+  'Curious Minds supports schools in remote and underserved regions of Nepal that face educational challenges and are committed to raising learning outcomes.':
+    'Curious Minds ले नेपालका दुर्गम र सुविधा कम पुगेका क्षेत्रका विद्यालयहरूलाई सहयोग गर्छ। यी विद्यालयले शिक्षामा विभिन्न चुनौती भोगिरहेका हुन्छन्, तर विद्यार्थीको सिकाइ सुधार्न प्रतिबद्ध हुन्छन्।',
+  'We specifically seek to work with schools whose head teachers, School Management Committees (SMCs), and teaching staff are curious, motivated, and willing to actively engage in improving the learning environment. Lasting impact requires more than resources alone. It depends on people who are prepared to invest their time, energy, and commitment in positive change.':
+    'हामी खास गरी त्यस्ता विद्यालयसँग काम गर्न चाहन्छौं, जहाँका प्रधानाध्यापक, विद्यालय व्यवस्थापन समिति (SMC) र शिक्षकहरू जिज्ञासु र उत्साही छन् अनि सिकाइको वातावरण सुधार्न सक्रिय भएर लाग्न तयार छन्। टिकाउ परिवर्तनका लागि साधनस्रोत मात्र पुग्दैन। राम्रो परिवर्तनका लागि आफ्नो समय, शक्ति र लगन दिन तयार मानिसहरू चाहिन्छन्।',
+
+  'How does Curious Minds work?': 'Curious Minds कसरी काम गर्छ?',
+  '1. Assessment & Commitment': '१. मूल्याङ्कन र प्रतिबद्धता',
+  'Assessment & Commitment': 'मूल्याङ्कन र प्रतिबद्धता',
+  'We begin by getting to know the school, its challenges, and its aspirations. Together with school leadership, teachers, and School Management Committees (SMCs), we assess the learning environment, educational needs, and existing resources.':
+    'सबैभन्दा पहिले हामी विद्यालयलाई नजिकबाट चिन्छौं, यसका समस्या र चाहना बुझ्छौं। त्यसपछि विद्यालय नेतृत्व, शिक्षक र विद्यालय व्यवस्थापन समिति (SMC) सँग मिलेर सिकाइको वातावरण, शिक्षासम्बन्धी आवश्यकता र भइरहेका साधनस्रोतको मूल्याङ्कन गर्छौं।',
+  'At the same time, we look for one essential ingredient: commitment. Curious Minds works with schools that are motivated to invest time, energy, and personal engagement in improving learning opportunities for their students.':
+    'यसका साथै हामी एउटा अति आवश्यक कुरा हेर्छौं: प्रतिबद्धता। आफ्ना विद्यार्थीलाई सिक्ने राम्रो अवसर दिन समय, शक्ति र व्यक्तिगत लगन दिन तयार विद्यालयहरूसँग मात्र Curious Minds ले काम गर्छ।',
+
+  '2. Learning, Technology & Teacher Development': '२. सिकाइ, प्रविधि र शिक्षक विकास',
+  'Learning, Technology & Teacher Development': 'सिकाइ, प्रविधि र शिक्षक विकास',
+  "Depending on the school's needs, we establish or strengthen digital learning environments, including ICT facilities, e-learning resources, and the Looma® Education platform. Existing equipment is repaired and reused whenever possible.":
+    'विद्यालयको आवश्यकता हेरेर हामी डिजिटल सिकाइको व्यवस्था नयाँ बनाउँछौं वा भइरहेकोलाई अझ बलियो बनाउँछौं। यसमा आईसीटी सुविधा, ई–लर्निङ सामग्री र Looma® Education प्लेटफर्म पर्छन्। सकेसम्म पुराना उपकरण मर्मत गरेर फेरि प्रयोग गरिन्छ।',
+  'Teachers receive practical training in learner-centered teaching approaches, educational technology, and effective classroom methods that foster curiosity, participation, and long-term understanding. Selected teachers are additionally trained to maintain and further develop the learning environment independently.':
+    'शिक्षकहरूले विद्यार्थीलाई केन्द्रमा राखेर पढाउने तरिका, शिक्षामा प्रविधिको प्रयोग र कक्षामा प्रभावकारी ढङ्गले पढाउने विधिबारे व्यावहारिक तालिम पाउँछन्। यस्ता विधिले विद्यार्थीमा जिज्ञासा जगाउँछन्, उनीहरूलाई सहभागी गराउँछन् र कुरा लामो समयसम्म बुझ्न मद्दत गर्छन्। केही छानिएका शिक्षकलाई सिकाइको व्यवस्था आफैँ मर्मत गर्न र अझ राम्रो बनाउँदै लैजान थप तालिम दिइन्छ।',
+
+  '3. Sustainability & Continuous Improvement': '३. दिगोपन र निरन्तर सुधार',
+  'Sustainability & Continuous Improvement': 'दिगोपन र निरन्तर सुधार',
+  'Sustainable change takes time. Several months after implementation, we return to provide refresher trainings, answer questions, and review progress together with the school.':
+    'टिकाउ परिवर्तन ल्याउन समय लाग्छ। काम सुरु भएको केही महिनापछि हामी फेरि विद्यालय पुग्छौं। त्यहाँ पुनर्ताजगी तालिम दिन्छौं, प्रश्नहरूको जवाफ दिन्छौं र विद्यालयसँगै बसेर प्रगति हेर्छौं।',
+  'Through ongoing exchange, coaching, and technical support where needed, we help schools strengthen their capacity to continuously improve teaching and learning. Our goal is to empower schools to become increasingly independent while maintaining a culture of curiosity and lifelong learning.':
+    'नियमित छलफल, मार्गदर्शन र आवश्यक परेमा प्राविधिक सहयोगमार्फत हामी विद्यालयलाई पठनपाठनमा लगातार सुधार गर्दै जान सक्ने बनाउँछौं। जिज्ञासा र जीवनभर सिक्ने संस्कृति जोगाउँदै विद्यालयहरू बिस्तारै आफ्नै खुट्टामा उभिन सकून् भन्ने हाम्रो लक्ष्य हो।',
+
+  'What is expected from participating schools?': 'सहभागी विद्यालयहरूबाट के अपेक्षा गरिन्छ?',
+  'Curious Minds is a long-term partnership. Lasting improvements in teaching and learning can only be achieved when schools, teachers, communities, and project partners work together towards a common goal. For this reason, participating schools are expected to actively contribute to the success and sustainability of the initiative.':
+    'Curious Minds लामो समयको साझेदारी हो। विद्यालय, शिक्षक, समुदाय र परियोजनाका साझेदारहरू एउटै लक्ष्यका लागि मिलेर लागे मात्र पठनपाठनमा टिकाउ सुधार आउन सक्छ। त्यसैले यो पहल सफल होस् र लामो समयसम्म टिकोस् भन्नका लागि सहभागी विद्यालयहरूले पनि सक्रिय भूमिका खेल्नुपर्छ।',
+
+  'Invest time in teacher development.': 'शिक्षक विकासका लागि समय दिने।',
+  'All teachers should participate in the three-day training programme. Whenever possible, at least one training day should take place on a weekend to minimize disruption to regular classes.':
+    'सबै शिक्षक तीन दिने तालिममा सहभागी हुनुपर्छ। नियमित कक्षामा कम असर परोस् भनेर सकेसम्म कम्तीमा एक दिनको तालिम बिदाको दिनमा राख्नुपर्छ।',
+
+  'Plan for long-term sustainability.': 'लामो समयसम्म टिकाउने योजना बनाउने।',
+  "Participating schools commit to allocating an annual budget for maintenance, repairs, replacement parts, and the ongoing operation of the learning environment. The agreed contribution is documented in a Memorandum of Understanding (MoU) and demonstrates the school's commitment to sustaining the improvements beyond the initial project period.":
+    'सहभागी विद्यालयहरूले सिकाइको व्यवस्था चलाइराख्न, मर्मत गर्न र पाटपुर्जा फेर्न हरेक वर्ष बजेट छुट्याउने वचन दिन्छन्। सहमति भएको यो योगदान समझदारीपत्र (MoU) मा लेखिन्छ। यसले परियोजनाको सुरुको अवधि सकिएपछि पनि सुधारलाई जोगाइराख्ने विद्यालयको प्रतिबद्धता देखाउँछ।',
+
+  'Build local ownership and knowledge transfer.': 'स्थानीय अपनत्व बढाउने र ज्ञान हस्तान्तरण गर्ने।',
+  'Trained teachers are expected to share their knowledge with colleagues and successors. When staff changes occur, schools should ensure that essential skills and knowledge remain within the institution.':
+    'तालिम पाएका शिक्षकले आफूले सिकेका कुरा सहकर्मी र आफूपछि आउने शिक्षकलाई सिकाउनुपर्छ। शिक्षक–कर्मचारी फेरिँदा पनि आवश्यक सीप र ज्ञान विद्यालयमै रहोस् भन्ने कुरामा विद्यालयले ध्यान दिनुपर्छ।',
+
+  'Commit time for maintenance and follow-up.': 'मर्मतसम्भार र अनुगमनका लागि समय छुट्याउने।',
+  'Selected teachers should be available for maintenance training, refresher sessions, and regular updating of learning materials and educational technology. Schools are also expected to maintain the learning environment, monitor its condition, and address minor issues before they become major problems.':
+    'छानिएका शिक्षकहरू मर्मतसम्भार तालिम, पुनर्ताजगी सत्र र सिकाइ सामग्री तथा शैक्षिक प्रविधिलाई नियमित अद्यावधिक गर्ने काममा उपलब्ध हुनुपर्छ। विद्यालयले सिकाइको व्यवस्था राम्ररी सम्हाल्नुपर्छ, यसको अवस्था नियमित हेर्नुपर्छ र साना समस्यालाई ठूलो हुन नदिई समयमै समाधान गर्नुपर्छ।',
+
+  'Engage parents and the wider community.': 'अभिभावक र समुदायलाई पनि सहभागी गराउने।',
+  'School leadership, teachers, and School Management Committees (SMCs) are expected to support communication with parents and community members. Building understanding and support for modern, learner-centered teaching approaches is essential for long-term success.':
+    'विद्यालय नेतृत्व, शिक्षक र विद्यालय व्यवस्थापन समिति (SMC) ले अभिभावक र समुदायका सदस्यहरूसँग नियमित कुराकानी गर्न सघाउनुपर्छ। विद्यार्थीलाई केन्द्रमा राखेर पढाउने आधुनिक तरिकाबारे उनीहरूले बुझून् र साथ दिऊन्, यो लामो समयको सफलताका लागि निकै जरुरी छ।',
+
+  'Monitor progress and share feedback.': 'प्रगति हेर्ने र प्रतिक्रिया दिने।',
+  'Schools participate in assessments, reviews, and follow-up activities that help measure learning progress and identify opportunities for further improvement. They are also encouraged to share relevant educational data and experiences that contribute to continuous learning and project improvement.':
+    'विद्यालयहरू मूल्याङ्कन, समीक्षा र अनुगमनका काममा सहभागी हुन्छन्। यसले विद्यार्थीको सिकाइ कति अघि बढ्यो भनेर नाप्न र अझ सुधार गर्न सकिने ठाउँ पहिचान गर्न मद्दत गर्छ। विद्यालयहरूलाई शिक्षासम्बन्धी आवश्यक तथ्याङ्क र अनुभव बाँड्न पनि प्रोत्साहन गरिन्छ, ताकि हामी सबैले सिक्दै जान र परियोजनालाई अझ राम्रो बनाउन सकौं।',
+
+  'Become ambassadors for quality education.': 'गुणस्तरीय शिक्षाका दूत बन्ने।',
+  'We encourage schools to share their experiences, successful practices, and lessons learned with neighboring schools and communities, helping to inspire positive change beyond their own classrooms.':
+    'विद्यालयहरूले आफ्ना अनुभव, सफल अभ्यास र सिकेका कुरा छिमेकी विद्यालय र समुदायसँग बाँडून् भन्ने हामी चाहन्छौं। यसले आफ्नो कक्षाकोठाभन्दा बाहिर पनि राम्रो परिवर्तनका लागि प्रेरणा दिन्छ।',
+
+  'Together, these commitments help ensure that improvements in teaching and learning continue long after the initial project activities have been completed.':
+    'यी सबै प्रतिबद्धताले गर्दा परियोजनाका सुरुका काम सकिएको धेरैपछिसम्म पनि पठनपाठनमा आएको सुधार कायम रहन्छ।',
+
+  'Interested in improving education in your school and community?':
+    'आफ्नो विद्यालय र समुदायमा शिक्षा सुधार्न चाहनुहुन्छ?',
+  'Would you like to create more engaging learning opportunities for your students and strengthen educational outcomes in your school? If your school is motivated to invest in lasting improvements and innovative teaching approaches, we would be happy to explore how Curious Minds could support your journey.':
+    'आफ्ना विद्यार्थीलाई अझ रोचक ढङ्गले सिक्ने अवसर दिन र विद्यालयको पढाइ राम्रो बनाउन चाहनुहुन्छ? तपाईंको विद्यालय टिकाउ सुधार र नयाँ शिक्षण तरिकामा लगानी गर्न तयार छ भने, Curious Minds ले तपाईंलाई कसरी साथ दिन सक्छ भनेर छलफल गर्न हामी खुसी हुनेछौं।',
+  'Get in Touch': 'सम्पर्क गर्नुहोस्',
+
+  // Curious Minds Testimonials
   'DIGITAL LEARNING': 'डिजिटल सिकाइ',
-  'Since our school joined CURIOUS-MINDS, our students learn with computers for the first time — they are so much more engaged than before.':
-    'हाम्रो विद्यालय क्युरियस–माइन्ड्समा जोडिएदेखि, हाम्रा विद्यार्थीहरूले पहिलो पटक कम्प्युटरमा सिक्दैछन् — उनीहरू पहिलेभन्दा धेरै संलग्न छन्।',
+  'Since our school joined Curious Minds, our students learn with computers for the first time — they are so much more engaged than before.':
+    'हाम्रो विद्यालय Curious Minds मा जोडिएपछि विद्यार्थीहरूले पहिलो पटक कम्प्युटरबाट सिक्न पाएका छन् — अहिले उनीहरू पहिलेभन्दा धेरै रुचि लिएर पढ्छन्।',
   Teacher: 'शिक्षक',
   'Partner School, Manaslu Region': 'साझेदार विद्यालय, मनास्लु क्षेत्र',
   'MODERN TEACHING': 'आधुनिक शिक्षण',
   'The training gave me the confidence to use modern media in my classroom, not just rote memorization.':
-    'तालिमले मलाई कक्षाकोठामा घोकाइ मात्र होइन, आधुनिक माध्यम प्रयोग गर्ने आत्मविश्वास दियो।',
+    'तालिमले मलाई कक्षामा घोकाउने तरिका मात्र होइन, आधुनिक साधन पनि प्रयोग गर्ने आत्मविश्वास दियो।',
 
-  // ---- Projects: Project 28 ----
-  'Menstrual dignity and health for women in Nepal':
-    'नेपालका महिलाका लागि महिनावारी सम्मान र स्वास्थ्य',
-  'In large parts of Nepal, basic knowledge about menstruation is lacking. Women and girls have limited access to appropriate hygiene products. Monthly bleeding leads to restrictions in daily life, as menstruation is associated with taboos and prejudices. Project 28 promotes menstrual dignity and health in Nepal and helps ensure that menstruating people can participate in life with dignity and without limitations throughout all 28 days of their cycle.':
-    'नेपालका ठूला भागमा महिनावारीबारे आधारभूत ज्ञानको कमी छ। महिला र किशोरीहरूको उपयुक्त सरसफाइ सामग्रीमा सीमित पहुँच छ। महिनावारीलाई लाञ्छना र पूर्वाग्रहसँग जोडिने भएकाले मासिक रक्तस्रावले दैनिक जीवनमा बन्देज ल्याउँछ। परियोजना २८ ले नेपालमा महिनावारी सम्मान र स्वास्थ्यलाई प्रवर्द्धन गर्छ र महिनावारी हुने व्यक्तिहरूले आफ्नो चक्रका सम्पूर्ण २८ दिन सम्मान र बन्देजबिना जीवनमा सहभागी हुन सकून् भन्ने सुनिश्चित गर्न सहयोग गर्छ।',
-  Goals: 'लक्ष्यहरू',
-  'Besides her passion and commitment, initiator Andrea Spieth from Vorarlberg brings extensive knowledge and experience as an organizational development consultant and advisor. In cooperation with the teams and partner networks of MRDS Nepal and Menschen im Dialog, Project 28 was successfully launched. Together, we possess the necessary expertise in the areas of education, health, and development cooperation.':
-    'आफ्नो लगाव र प्रतिबद्धताका अतिरिक्त, भोरार्ल्बर्गकी सुरुवातकर्ता एन्ड्रिया स्पिथले संगठनात्मक विकास परामर्शदाता तथा सल्लाहकारका रूपमा व्यापक ज्ञान र अनुभव ल्याउनुहुन्छ। MRDS नेपाल र मेन्सेन इम डायलगका टोली तथा साझेदार सञ्जालसँगको सहकार्यमा परियोजना २८ सफलतापूर्वक सुरु भयो। सँगै, हामीसँग शिक्षा, स्वास्थ्य र विकास सहकार्यका क्षेत्रमा आवश्यक विशेषज्ञता छ।',
-  'Short-term goals': 'अल्पकालीन लक्ष्यहरू',
-  'Long-term goals': 'दीर्घकालीन लक्ष्यहरू',
-  'Increase menstrual education': 'महिनावारी शिक्षा वृद्धि गर्ने',
-  'Provide an economical and ecological solution for menstrual hygiene':
-    'महिनावारी सरसफाइका लागि किफायती र वातावरणमैत्री समाधान उपलब्ध गराउने',
-  'Supporting girls and women for full participation in everyday life, including during menstruation':
-    'महिनावारीका बेलासमेत दैनिक जीवनमा पूर्ण सहभागिताका लागि किशोरी र महिलालाई सहयोग गर्ने',
-  'Combat menstruation stigma': 'महिनावारीसम्बन्धी लाञ्छनाको अन्त्य गर्ने',
-  'Create an understanding of menstruation as a biological process':
-    'महिनावारीलाई जैविक प्रक्रियाका रूपमा बुझाइ सिर्जना गर्ने',
-  'Improve living conditions sustainably': 'जीवनस्तर दिगो रूपमा सुधार्ने',
-  'MENSTRUAL DIGNITY': 'महिनावारी सम्मान',
+// ---- Projects: Project 28 ----
+  'Menstrual dignity starts with knowledge and confidence':
+    'महिनावारीमा सम्मान सही जानकारी र आत्मविश्वासबाट सुरु हुन्छ',
+  'Despite being a natural part of life, menstruation is still surrounded by myths, stigma, and misinformation in many communities. Limited access to reliable information can affect health, school attendance, confidence, and participation in everyday life.':
+    'महिनावारी जीवनको स्वाभाविक प्रक्रिया हो, तर धेरै समुदायमा अझै पनि यसबारे भ्रम, लाञ्छना र गलत जानकारी फैलिएको छ। भरपर्दो जानकारी सजिलै नपाउँदा स्वास्थ्य, नियमित विद्यालय जाने क्रम, आत्मविश्वास र दैनिक जीवनमा सहभागितामा असर पर्न सक्छ।',
+  'Project 28 helps girls, women, boys, and communities gain accurate knowledge, build confidence, and promote respectful dialogue about menstruation. Through interactive workshops in schools and communities across Nepal, participants learn about menstruation and the menstrual cycle in a safe and supportive environment. We encourage questions, address common misconceptions, and foster open conversations without shame. By engaging schoolboys, introducing sustainable menstrual products, supporting informed choices, and maintaining ongoing exchange with schools and communities, we aim to contribute to a more open, informed, and respectful approach to menstruation in everyday life.':
+    'Project 28 ले किशोरी, महिला, किशोर र समुदायलाई महिनावारीबारे सही जानकारी पाउन, आत्मविश्वास बढाउन र यसबारे सम्मानजनक कुराकानी गर्न मद्दत गर्छ। नेपालभरका विद्यालय र समुदायमा हुने अन्तरक्रियात्मक कार्यशालामा सहभागीहरूले सुरक्षित र सहयोगी वातावरणमा महिनावारी र महिनावारी चक्रबारे सिक्छन्। हामी प्रश्न सोध्न प्रोत्साहन गर्छौं, आम गलत धारणाहरू हटाउँछौं र लाज नमानी खुलेर कुरा गर्ने वातावरण बनाउँछौं। हामी विद्यालयका किशोरहरूलाई पनि सहभागी गराउँछौं, दिगो महिनावारी सामग्रीबारे जानकारी दिन्छौं, सोचबुझेर छनोट गर्न सहयोग गर्छौं र विद्यालय तथा समुदायसँग निरन्तर सम्पर्कमा रहन्छौं। यसरी दैनिक जीवनमा महिनावारीलाई अझ खुला, जानकार र सम्मानजनक ढङ्गले हेर्ने सोच बनाउन योगदान गर्नु हाम्रो लक्ष्य हो।',
+  'Every girl and woman deserves to understand her body and experience her menstrual cycle with dignity and confidence. Project 28 offers interactive workshops in schools and communities across Nepal, sharing biological knowledge about menstruation and the menstrual cycle and creating a safe space for questions and open conversations without shame. We also engage schoolboys to foster understanding and respect. By introducing sustainable menstrual products, supporting informed choices, and staying connected with schools and communities beyond the workshops, we aim to contribute to a more open and respectful approach to menstruation in everyday life.':
+    'हरेक किशोरी र महिलाले आफ्नो शरीर बुझ्न र सम्मान तथा आत्मविश्वासका साथ महिनावारी बिताउन पाउनुपर्छ। Project 28 ले नेपालभरका विद्यालय र समुदायमा अन्तरक्रियात्मक कार्यशाला चलाउँछ। यी कार्यशालामा महिनावारी र महिनावारी चक्रको शारीरिक प्रक्रियाबारे जानकारी दिइन्छ, र लाज नमानी प्रश्न सोध्न तथा खुलेर कुरा गर्न सकिने सुरक्षित वातावरण बनाइन्छ। आपसी बुझाइ र सम्मान बढाउन हामी विद्यालयका किशोरहरूलाई पनि सहभागी गराउँछौं। हामी दिगो महिनावारी सामग्रीबारे जानकारी दिन्छौं, सोचबुझेर छनोट गर्न सहयोग गर्छौं र कार्यशालापछि पनि विद्यालय तथा समुदायसँग सम्पर्कमा रहन्छौं। यसरी दैनिक जीवनमा महिनावारीलाई अझ खुला र सम्मानजनक ढङ्गले हेर्ने सोच बनाउन योगदान गर्नु हाम्रो लक्ष्य हो।',
+
+  'We offer workshops for schoolgirls, schoolboys, and women in communities. Our workshops are adapted to the age and needs of the participants.':
+    'हामी विद्यालयका किशोरी र किशोर तथा समुदायका महिलाहरूका लागि कार्यशाला चलाउँछौं। कार्यशालालाई सहभागीको उमेर र आवश्यकताअनुसार मिलाइन्छ।',
+
+  'What happens in a workshop?': 'कार्यशालामा के हुन्छ?',
+  'We share biological knowledge about menstruation and the menstrual cycle, encourage questions, and create a safe space for open conversations without shame. We also introduce menstrual products, including sustainable options such as menstrual cups.':
+    'हामी महिनावारी र महिनावारी चक्रको शारीरिक प्रक्रियाबारे जानकारी दिन्छौं, प्रश्न सोध्न प्रोत्साहन गर्छौं र लाज नमानी खुलेर कुरा गर्न सकिने सुरक्षित वातावरण बनाउँछौं। साथै, मेन्स्ट्रुअल कपजस्ता दिगो विकल्पसहित महिनावारी सामग्रीबारे पनि जानकारी दिन्छौं।',
+
+  'How does it work?': 'यो कसरी हुन्छ?',
+  'Our interactive workshops usually last 2–3 hours. In schools, groups are limited to 30 participants. For community workshops, group sizes are agreed upon individually.':
+    'हाम्रा अन्तरक्रियात्मक कार्यशाला प्रायः २–३ घण्टाका हुन्छन्। विद्यालयमा एउटा समूहमा बढीमा ३० जना सहभागी हुन्छन्। सामुदायिक कार्यशालामा समूहमा कति जना हुने भन्ने कुरा छलफल गरेर तय गरिन्छ।',
+  'We ask our local partners to provide a suitable room, preferably with enough space to sit together in a circle.':
+    'हामी स्थानीय साझेदारहरूलाई उपयुक्त कोठाको व्यवस्था गरिदिन अनुरोध गर्छौं। सकेसम्म सबैजना गोलो घेरा बनाएर सँगै बस्न पुग्ने ठाउँ भएको कोठा राम्रो हुन्छ।',
+
+  'What happens afterwards?': 'त्यसपछि के हुन्छ?',
+  'We aim to stay connected with schools and communities beyond the first workshop. Follow-up visits and further opportunities for questions and exchange are planned together with our local partners.':
+    'पहिलो कार्यशालापछि पनि हामी विद्यालय र समुदायसँग सम्पर्कमा रहन चाहन्छौं। अनुगमन भ्रमण र थप प्रश्न तथा छलफलका अवसरहरू स्थानीय साझेदारसँग मिलेर तय गरिन्छ।',
+  'Our engagement does not end with the workshop. Together with participating schools and communities, we explore opportunities for follow-up activities, ongoing exchange, and additional support where needed. Our goal is to contribute to lasting awareness and open dialogue about menstrual health.':
+    'हाम्रो काम कार्यशालासँगै सकिँदैन। सहभागी विद्यालय र समुदायसँग मिलेर हामी अनुगमन गतिविधि, निरन्तर छलफल र आवश्यक परेमा थप सहयोगका सम्भावना खोज्छौं। महिनावारी स्वास्थ्यबारे दीर्घकालीन सचेतना र खुला कुराकानीमा योगदान गर्नु हाम्रो लक्ष्य हो।',
+
+  'Interested in promoting menstrual health and dignity in your community?':
+    'के तपाईं आफ्नो समुदायमा महिनावारी स्वास्थ्य र सम्मान बढाउन चाहनुहुन्छ?',
+  'Interested in working with us?': 'हामीसँग मिलेर काम गर्न चाहनुहुन्छ?',
+  'Would you like to bring Project 28 to your school or community? Get in touch with us! We would be happy to discuss the possibilities together.':
+    'Project 28 लाई आफ्नो विद्यालय वा समुदायमा ल्याउन चाहनुहुन्छ? हामीलाई सम्पर्क गर्नुहोस्! सम्भावनाबारे सँगै कुरा गर्न पाउँदा हामीलाई खुसी लाग्नेछ।',
+
+  // Project 28 Testimonials
+  'MENSTRUAL DIGNITY': 'महिनावारीमा सम्मान',
   'For the first time, we could talk openly about menstruation at school without feeling ashamed.':
-    'पहिलो पटक, हामीले विद्यालयमा लाज नमानी महिनावारीबारे खुलेर कुरा गर्न सक्यौं।',
+    'पहिलो पटक हामीले विद्यालयमा लाज नमानी महिनावारीबारे खुलेर कुरा गर्न पायौं।',
   Student: 'विद्यार्थी',
-  'Project 28 Participant': 'परियोजना २८ सहभागी',
-  'GIRLS IN SCHOOL': 'विद्यालयमा किशोरीहरू',
+  'Project 28 Participant': 'Project 28 सहभागी',
+  'GIRLS IN SCHOOL': 'विद्यालयमा छात्राहरू',
   'Project 28 gave our girls dignity and confidence — they no longer miss school during their period.':
-    'परियोजना २८ ले हाम्रा किशोरीहरूलाई सम्मान र आत्मविश्वास दियो — उनीहरू अब महिनावारीका बेला विद्यालय छुटाउँदैनन्।',
+    'Project 28 ले हाम्रा छात्राहरूलाई सम्मान र आत्मविश्वास दियो — अब उनीहरू महिनावारीका बेला विद्यालय छुटाउँदैनन्।',
   'Partner School': 'साझेदार विद्यालय',
+ // ---- Projects: CECS ----
+  'Child Education and Community Support': 'बाल शिक्षा तथा सामुदायिक सहयोग',
+  'Every child deserves the chance to build a brighter future':
+    'हरेक बालबालिकाले उज्यालो भविष्य बनाउने मौका पाउनुपर्छ',
+  'Our child sponsorship program provides support for vulnerable children and young people, as well as their families and communities, in remote regions of Nepal. By improving access to education and addressing challenges such as poverty, child labor, and early marriage, CECS helps create new perspectives and lasting opportunities. Through a combination of educational support, family assistance, and community development, the program promotes self-reliance and sustainable positive change for future generations.':
+    'हाम्रो बाल प्रायोजन कार्यक्रमले नेपालका दुर्गम क्षेत्रमा बस्ने जोखिममा परेका बालबालिका र युवाहरूलाई सहयोग गर्छ। उनीहरूका परिवार र समुदायलाई पनि सहयोग पुर्‍याउँछ। CECS ले शिक्षामा पहुँच बढाउँछ र गरिबी, बालश्रम तथा बालविवाहजस्ता समस्यासँग जुध्छ। यसरी बालबालिकाका लागि नयाँ सोच र लामो समयसम्म टिक्ने अवसर खुल्छन्। पढाइमा सहयोग, परिवारलाई सहायता र सामुदायिक विकास — यी तीनैलाई सँगै लिएर यो कार्यक्रमले आत्मनिर्भर बन्न मद्दत गर्छ र आउने पुस्ताका लागि दिगो, सकारात्मक परिवर्तन ल्याउँछ।',
 
-  // ---- Projects: CECS ----
-  "Fulfilling a child's wish for a future": 'बालबालिकाको भविष्यको चाहना पूरा गर्दै',
-  "Sponsorship can have a lasting positive impact on the lives of a child and the people around them. It's a very personal form of support that can foster a deep, felt connection between the sponsor and the country of Nepal, its people, the sponsored child, and their family. Therefore, taking on a sponsorship should be a well-considered, long-term decision. To help you decide whether or not to become a sponsor, we've compiled some important questions below. If you still have any questions, please don't hesitate to contact us. Just give us a call or send us an email!":
-    'प्रायोजनले बालबालिका र उनीहरूको वरपरका मानिसको जीवनमा दिगो सकारात्मक प्रभाव पार्न सक्छ। यो सहयोगको एकदमै व्यक्तिगत रूप हो, जसले प्रायोजक र नेपाल देश, यहाँका मानिस, प्रायोजित बालबालिका र उनीहरूको परिवारबीच गहिरो, महसुस गरिने सम्बन्ध विकास गर्न सक्छ। त्यसैले प्रायोजन लिने निर्णय राम्ररी सोचविचार गरिएको र दीर्घकालीन हुनुपर्छ। प्रायोजक बन्ने या नबन्ने निर्णय गर्न सहयोग पुर्‍याउन, हामीले तल केही महत्त्वपूर्ण प्रश्नहरू संकलन गरेका छौं। थप प्रश्न भए, कृपया हामीलाई सम्पर्क गर्न नहिचकिचाउनुहोस्। हामीलाई फोन गर्नुहोस् वा इमेल पठाउनुहोस्!',
-  Sponsorships: 'प्रायोजनहरू',
-  'We have been active in the Manaslu region of Nepal since 2017. Children and young people living there are particularly affected by poverty; in some cases, they have lost one or more parents and are therefore at risk of child labor or early marriage. Long-term sponsorships can sustainably improve the situation of these children and young people.':
-    'हामी सन् २०१७ देखि नेपालको मनास्लु क्षेत्रमा सक्रिय छौं। त्यहाँ बस्ने बालबालिका र युवाहरू गरिबीबाट विशेष रूपमा प्रभावित छन्; कतिपय अवस्थामा उनीहरूले एक वा दुवै अभिभावक गुमाएका छन् र त्यसैले बालश्रम वा बालविवाहको जोखिममा छन्। दीर्घकालीन प्रायोजनले यी बालबालिका र युवाहरूको अवस्थालाई दिगो रूपमा सुधार्न सक्छ।',
-  'Avoid child labor': 'बालश्रम रोक्ने',
-  'Preventing early marriage': 'बालविवाह रोकथाम गर्ने',
-  'Continuous access to education': 'शिक्षामा निरन्तर पहुँच',
-  'Creating opportunities through education': 'शिक्षामार्फत अवसर सिर्जना गर्ने',
-  'Involve and promote the surrounding community':
-    'वरपरको समुदायलाई सहभागी गराउने र प्रवर्द्धन गर्ने',
-  'Promote village communities': 'गाउँ समुदायलाई प्रवर्द्धन गर्ने',
+  'CECS supports children and young people who face significant social or economic disadvantages that limit their educational opportunities. This may include children living in poverty, children who have lost one or both parents, or children whose families are unable to meet the costs associated with regular school attendance. Beyond supporting individual children, CECS also seeks to strengthen families and communities, helping to create an environment in which children can thrive and pursue their education.':
+    'सामाजिक वा आर्थिक कठिनाइका कारण पढ्ने अवसर नपाइरहेका बालबालिका र युवाहरूलाई CECS ले सहयोग गर्छ। जस्तै: गरिबीमा हुर्किरहेका बालबालिका, आमा वा बुबा वा दुवै गुमाएका बालबालिका, वा नियमित विद्यालय पठाउने खर्च जुटाउन नसक्ने परिवारका बालबालिका। CECS ले बालबालिकालाई मात्र होइन, उनीहरूका परिवार र समुदायलाई पनि बलियो बनाउने काम गर्छ। यसले बालबालिका राम्रोसँग हुर्कन र पढाइ जारी राख्न सक्ने वातावरण बनाउँछ।',
+
+  'What does CECS support?': 'CECS ले केमा सहयोग गर्छ?',
+  'The program addresses barriers that can prevent children from accessing or completing their education. Support may include:':
+    'बालबालिकालाई विद्यालय जान वा पढाइ पूरा गर्न रोक्ने समस्याहरू हटाउन यो कार्यक्रमले काम गर्छ। सहयोगमा यी कुराहरू पर्न सक्छन्:',
+  'School uniforms and clothing': 'विद्यालयको पोसाक र लुगाफाटा',
+  'School supplies and educational materials': 'कापी, किताब र पढाइका अन्य सामग्री',
+  'School-related fees where required': 'आवश्यक परेमा विद्यालयको शुल्क',
+  'Nutritional support': 'पोषण सहयोग',
+  'Educational guidance and mentoring': 'पढाइसम्बन्धी सल्लाह र मार्गदर्शन',
+  "Family and community development initiatives that strengthen the child's environment":
+    'बालबालिका हुर्कने वातावरण राम्रो बनाउन परिवार र समुदायको विकासका काम',
+
+  'What are the goals?': 'हाम्रा लक्ष्य के हुन्?',
+  'Short-term goals': 'छोटो अवधिका लक्ष्य',
+  'Prevent child labour': 'बालश्रम रोक्ने',
+  'Reduce the risk of early marriage': 'बालविवाहको जोखिम घटाउने',
+  'Enable continuous access to education': 'बालबालिकाको पढाइ नरोकिने बनाउने',
+  'Long-term goals': 'लामो अवधिका लक्ष्य',
+  'Create opportunities through education': 'शिक्षाबाट अवसर खोल्ने',
+  'Improve living conditions sustainably': 'जीवनस्तरमा दिगो सुधार ल्याउने',
+  'Strengthen families and communities': 'परिवार र समुदायलाई बलियो बनाउने',
+  'Empower children to build independent futures':
+    'बालबालिकालाई आफ्नै खुट्टामा उभिन सक्ने बनाउने',
+
+  'How does CECS work?': 'CECS कसरी काम गर्छ?',
+  'CECS follows a holistic approach that places the child at the center while considering the needs of the wider family and community.':
+    'CECS ले बालबालिकालाई केन्द्रमा राखेर काम गर्छ। साथै, उनीहरूको पूरै परिवार र समुदायका आवश्यकतालाई पनि ध्यान दिन्छ।',
+  'Identification & Assessment': 'पहिचान र मूल्याङ्कन',
+  'Children and families are identified together with community stakeholders and assessed according to social and economic needs.':
+    'समुदायका सरोकारवालासँग मिलेर सहयोग चाहिने बालबालिका र परिवार पहिचान गरिन्छ। त्यसपछि उनीहरूको सामाजिक र आर्थिक अवस्था हेरेर आवश्यकता मूल्याङ्कन गरिन्छ।',
+  'Individual Support': 'व्यक्तिगत सहयोग',
+  'Educational and social support measures are developed and implemented based on the individual circumstances of each child.':
+    'हरेक बालबालिकाको आफ्नै अवस्था हेरेर पढाइ र सामाजिक सहयोगको योजना बनाइन्छ र लागू गरिन्छ।',
+  'Monitoring & Mentoring': 'अनुगमन र मार्गदर्शन',
+  'Progress is reviewed regularly through ongoing exchange with families, schools, caregivers, and local partners.':
+    'परिवार, विद्यालय, हेरचाह गर्ने व्यक्ति र स्थानीय साझेदारसँग लगातार सम्पर्कमा रहेर प्रगति नियमित रूपमा हेरिन्छ।',
+  'Long-Term Development': 'दीर्घकालीन विकास',
+  'The program seeks sustainable improvements that continue beyond the duration of direct support by strengthening families, educational opportunities, and community structures.':
+    'यो कार्यक्रमले परिवार, शिक्षाका अवसर र सामुदायिक संरचनालाई बलियो बनाउँछ। यसको उद्देश्य हाम्रो प्रत्यक्ष सहयोग सकिएपछि पनि टिकिरहने दिगो सुधार ल्याउनु हो।',
+
+  'Questions about CECS?': 'CECS बारे केही जिज्ञासा छ?',
+  'CECS currently operates in selected communities of Dharche Rural Municipality. We work closely with schools, local authorities, community representatives, and families to identify children most in need of support.':
+    'CECS अहिले धार्चे गाउँपालिकाका केही छानिएका समुदायमा चलिरहेको छ। सबैभन्दा बढी सहयोग चाहिने बालबालिका पहिचान गर्न हामी विद्यालय, स्थानीय निकाय, समुदायका प्रतिनिधि र परिवारसँग मिलेर काम गर्छौं।',
+  'As sponsorship places become available, new beneficiaries may be considered based on local needs assessments and established selection criteria. Currently, all available sponsorship places are allocated, and there is no waiting list or application process.':
+    'प्रायोजनका लागि ठाउँ खाली भएमा स्थानीय आवश्यकता र तोकिएको छनोट मापदण्ड हेरेर नयाँ बालबालिकालाई समावेश गर्न सकिन्छ। अहिले भने सबै ठाउँ भरिइसकेका छन्। त्यसैले हाल कुनै प्रतीक्षा सूची वा आवेदन प्रक्रिया छैन।',
+
+  // CECS Testimonials
   'ACCESS TO EDUCATION': 'शिक्षामा पहुँच',
   'Thanks to my sponsor, I can go to school every day instead of working to support my family.':
-    'मेरो प्रायोजकको कारण, म परिवार पाल्न काम गर्नुको सट्टा हरेक दिन विद्यालय जान सक्छु।',
+    'मेरा प्रायोजकको सहयोगले गर्दा अब मैले परिवार पाल्न काम गर्नु पर्दैन। म हरेक दिन विद्यालय जान पाउँछु।',
   'Sponsored Child': 'प्रायोजित बालबालिका',
   'Manaslu Region': 'मनास्लु क्षेत्र',
   'ENDING EARLY MARRIAGE': 'बालविवाहको अन्त्य',
   'Sponsorship changed our village — more children are staying in school instead of being married early.':
-    'प्रायोजनले हाम्रो गाउँ बदल्यो — धेरै बालबालिका चाँडै विवाह हुनुको सट्टा विद्यालयमै टिकिरहेका छन्।',
-  'Community Member': 'समुदाय सदस्य',
+    'प्रायोजनले हाम्रो गाउँ नै बदलिदियो — अब धेरै बालबालिका सानैमा बिहे गर्नुको सट्टा विद्यालयमै पढिरहेका छन्।',
+  'Community Member': 'समुदायका सदस्य',
 
   // ---- Projects: testimonials + carousel controls ----
-  'What People Say': 'मानिसहरू के भन्छन्',
-  'Pause Autoplay': 'स्वतःप्ले रोक्नुहोस्',
-  'Resume Autoplay': 'स्वतःप्ले पुनः सुरु गर्नुहोस्',
+  'What People Say': 'मानिसहरूको भनाइ',
+  'Pause Autoplay': 'स्लाइड रोक्नुहोस्',
+  'Resume Autoplay': 'स्लाइड फेरि चलाउनुहोस्',
 
   // ---- Projects: Other Activities ----
   'Other Activities': 'अन्य गतिविधिहरू',
   'Other activities': 'अन्य गतिविधिहरू',
   "Not every important challenge requires a large program. Alongside our flagship programs, we support a variety of other initiatives, trainings, emergency responses and community-driven activities. These activities allow us to respond to local needs, pilot new ideas, strengthen partnerships and address practical challenges identified by schools, communities and local stakeholders. All of today's flagship programs originally started as small activities responding to a specific local need.":
-    'हरेक महत्त्वपूर्ण चुनौतीलाई ठूलो कार्यक्रम चाहिँदैन। हाम्रा प्रमुख कार्यक्रमहरूसँगै, हामी विभिन्न अन्य पहल, तालिम, आपत्कालीन प्रतिकार्य र समुदाय–नेतृत्वका गतिविधिहरूलाई सहयोग गर्छौं। यी गतिविधिहरूले हामीलाई स्थानीय आवश्यकतामा प्रतिक्रिया दिन, नयाँ विचार परीक्षण गर्न, साझेदारी बलियो बनाउन र विद्यालय, समुदाय तथा स्थानीय सरोकारवालाहरूले पहिचान गरेका व्यावहारिक चुनौतीहरू सम्बोधन गर्न सक्षम बनाउँछन्। आजका सबै प्रमुख कार्यक्रमहरू सुरुमा कुनै निश्चित स्थानीय आवश्यकतामा प्रतिक्रिया दिने साना गतिविधिका रूपमा सुरु भएका थिए।',
+    'हरेक महत्त्वपूर्ण समस्या समाधान गर्न ठूलो कार्यक्रम नै चाहिन्छ भन्ने छैन। हाम्रा मुख्य कार्यक्रमका साथै हामी अन्य थुप्रै पहल, तालिम, आपत्कालीन सहयोग र समुदायले नै अगुवाइ गरेका कामलाई पनि सहयोग गर्छौं। यस्ता कामले हामीलाई स्थानीय आवश्यकता अनुसार तुरुन्तै काम गर्न, नयाँ विचार परीक्षण गर्न र साझेदारी बलियो बनाउन मद्दत गर्छ। विद्यालय, समुदाय र स्थानीय सरोकारवालाले औँल्याएका व्यावहारिक समस्या समाधान गर्न पनि यसले सघाउँछ। आज हाम्रा सबै मुख्य कार्यक्रमहरू पनि सुरुमा कुनै स्थानीय आवश्यकता पूरा गर्न थालिएका साना गतिविधि नै थिए।',
   'School Partnership in Hulchuk with German POS Service Group':
-    'जर्मन पीओएस सर्भिस ग्रुपसँग हुल्चोकमा विद्यालय साझेदारी',
+    'हुल्चोकमा जर्मन POS Service Group सँगको विद्यालय साझेदारी',
   'Healthy Schools sensibilization, awareness and sustainable structure building':
-    'स्वस्थ विद्यालय संवेदनशीलता, सचेतना र दिगो संरचना निर्माण',
+    'स्वस्थ विद्यालय: जनचेतना, सचेतना र दिगो संरचना निर्माण',
   'Organization of ECD specific teacher education and provisioning of ECD materials':
-    'ईसीडी–केन्द्रित शिक्षक शिक्षाको आयोजना र ईसीडी सामग्रीको व्यवस्था',
+    'प्रारम्भिक बाल विकास (ECD) का शिक्षकका लागि तालिम र ECD सामग्रीको व्यवस्था',
   'Learn More': 'थप पढ्नुहोस्',
   'Show Less': 'कम देखाउनुहोस्',
 }
