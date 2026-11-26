@@ -152,27 +152,9 @@ label[for] {
   animation: glacier-spin 3s linear infinite;
 }
 
-/* Always-on variant: a slow, continuously flowing border (project section cards). */
-.glacier-border.glacier-border--always {
-  /* Only a single short streak of colour is visible at a time, travelling
-     round the card's edge; the rest of the border stays clear. */
-  opacity: 0.85;
-  padding: 1.5px;
-  background: conic-gradient(
-    from var(--glacier-angle),
-    transparent 0deg,
-    transparent 290deg,
-    var(--bd-b) 320deg,
-    var(--bd-a) 350deg,
-    transparent 360deg
-  );
-  animation: glacier-spin 6s linear infinite;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .group:hover .glacier-border,
-  .group:focus-within .glacier-border,
-  .glacier-border.glacier-border--always {
+  .group:focus-within .glacier-border {
     animation: none;
   }
 }

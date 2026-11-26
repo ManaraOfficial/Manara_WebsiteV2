@@ -455,11 +455,11 @@ function ProjectSections({ detail }) {
         {detail.sections.map((section) => (
           <div
             key={section.title}
-            className="reveal relative rounded-2xl bg-white p-6 sm:p-10 shadow-sm ring-1 ring-black/5"
+            className="reveal group relative rounded-2xl bg-white p-6 sm:p-10 shadow-sm ring-1 ring-black/5"
           >
-            {/* Flowing gradient border in the project's colours. */}
+            {/* Gradient border in the project's colours, shown on hover — same as the testimonial cards. */}
             <span
-              className="glacier-border glacier-border--always"
+              className="glacier-border"
               aria-hidden="true"
               style={{
                 '--bd-a': detail.borderColors[0],
