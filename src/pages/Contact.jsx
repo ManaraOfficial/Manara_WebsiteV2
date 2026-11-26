@@ -1,8 +1,10 @@
 import { useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import emailjs from '@emailjs/browser'
 import { FaCheck } from 'react-icons/fa'
 import useScrollReveal from '../hooks/useScrollReveal.js'
 import { useLang } from '../i18n/useLang.js'
+import { INQUIRY_TOPICS, DEFAULT_TOPIC, findTopic } from '../lib/inquiryTopics.js'
 
 const CONTACT_EMAIL = 'info@manara.org.np'
 
@@ -29,13 +31,6 @@ const socials = [
   { label: 'TikTok', href: '#' },
 ]
 
-const inquiryTopics = [
-  'General Information Request',
-  'Curious Minds',
-  'Project 28',
-  'Partnership',
-]
-
 const REQUIRED_FIELDS = {
   name: 'Full Name is required.',
   phone: 'Phone number is required.',
@@ -52,6 +47,9 @@ function Contact() {
   const { t } = useLang()
   const [status, setStatus] = useState('idle') // idle | sending | success | error
   const [errors, setErrors] = useState({})
+  // Project pages link here with ?topic=<id> to preselect the topic.
+  const [searchParams] = useSearchParams()
+  const initialTopic = findTopic(searchParams.get('topic')).label
 
   const validateField = (name, rawValue) => {
     const value = String(rawValue || '').trim()
@@ -249,10 +247,16 @@ function Contact() {
 
               <div>
                 <label className={labelClass}>{t('Inquiry Topic')}</label>
-                <select name="topic" className={inputClass('topic')}>
-                  {inquiryTopics.map((topic) => (
-                    <option key={topic} value={topic}>
-                      {t(topic)}
+                <select
+                  key={initialTopic}
+                  name="topic"
+                  defaultValue={initialTopic}
+                  className={inputClass('topic')}
+                >
+                  {INQUIRY_TOPICS.map((topic) => (
+                    <option key={topic.id} value={topic.label}>
+                      {/* Project names stay in English; only the general topic is translated. */}
+                      {topic === DEFAULT_TOPIC ? t(topic.label) : topic.label}
                     </option>
                   ))}
                 </select>
