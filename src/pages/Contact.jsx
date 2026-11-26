@@ -13,6 +13,8 @@ const CONTACT_EMAIL = 'info@manara.org.np'
 // EmailJS dashboard rather than by hiding this.
 const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID
 const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID
+// Optional: confirmation email sent back to the visitor (when they give an email).
+const EMAILJS_AUTOREPLY_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_AUTOREPLY_TEMPLATE_ID
 const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
 
 const isConfigured = Boolean(EMAILJS_SERVICE_ID && EMAILJS_TEMPLATE_ID && EMAILJS_PUBLIC_KEY)
@@ -37,6 +39,10 @@ const REQUIRED_FIELDS = {
   address: 'Address is required.',
   message: 'Message is required.',
 }
+
+// Every field checked on submit. Email is optional (not everyone has one — the
+// phone number is the required contact), but if given it must be valid.
+const VALIDATED_FIELDS = ['name', 'email', 'phone', 'address', 'message']
 
 const fieldBase =
   'w-full border-0 border-b bg-transparent px-0 py-2 text-sm text-gray-800 outline-none transition-colors placeholder:text-gray-400'
@@ -68,12 +74,18 @@ function Contact() {
       }
     }
 
+    if (name === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)) {
+      return t('Please enter a valid email address.')
+    }
+
     if (name === 'phone' && !/^(977)?9\d{9}$/.test(value.replace(/[\s\-()+]/g, ''))) {
       return t('Enter a valid Nepali phone number (10 digits starting with 9).')
     }
 
     if (name === 'address') {
-      const validChars = /^[\p{L}\p{M}\p{N}\s,.\-/#()]+$/u
+      // Letters/digits (any script), spaces and the punctuation real addresses
+      // use: , . - / # ( ) _ ' & : ; — e.g. "Ittachhen, Bhaktapur-2, Province_3".
+      const validChars = /^[\p{L}\p{M}\p{N}\s,.\-/#()_'&:;]+$/u
       const alnum = value.replace(/[^\p{L}\p{N}]/gu, '').length
       if (alnum < 3 || !/\p{L}/u.test(value) || !validChars.test(value)) {
         return t('Please enter a valid address.')
@@ -101,7 +113,7 @@ function Contact() {
     const data = new FormData(e.target)
 
     const nextErrors = {}
-    for (const name of Object.keys(REQUIRED_FIELDS)) {
+    for (const name of VALIDATED_FIELDS) {
       const err = validateField(name, data.get(name))
       if (err) nextErrors[name] = err
     }
@@ -126,6 +138,10 @@ function Contact() {
         EMAILJS_TEMPLATE_ID,
         {
           from_name: data.get('name'),
+          // Set the EmailJS template's "Reply To" to {{reply_to}} so replying
+          // in the inbox goes straight to the visitor.
+          user_email: data.get('email') || '—',
+          reply_to: data.get('email') || CONTACT_EMAIL,
           phone_number: data.get('phone'),
           user_address: data.get('address'),
           subject: data.get('topic'),
@@ -134,9 +150,42 @@ function Contact() {
         },
         { publicKey: EMAILJS_PUBLIC_KEY }
       )
+
+      // Confirmation to the visitor — only if they gave an email, and only once
+      // the real message is through. Best-effort: the enquiry has already been
+      // delivered, so a failed auto-reply must not show the visitor an error.
+      const visitorEmail = data.get('email')
+      if (EMAILJS_AUTOREPLY_TEMPLATE_ID && visitorEmail) {
+        emailjs
+          .send(
+            EMAILJS_SERVICE_ID,
+            EMAILJS_AUTOREPLY_TEMPLATE_ID,
+            {
+              // The visitor's address under every name an Auto-Reply template
+              // commonly uses for "To Email" — EmailJS's default one is {{email}}.
+              to_email: visitorEmail,
+              email: visitorEmail,
+              user_email: visitorEmail,
+              // Visitor's name, likewise ({{name}} in the default template).
+              to_name: data.get('name'),
+              name: data.get('name'),
+              from_name: 'Manara Foundation',
+              reply_to: CONTACT_EMAIL,
+              subject: data.get('topic'),
+              title: data.get('topic'),
+              message: data.get('message'),
+            },
+            { publicKey: EMAILJS_PUBLIC_KEY }
+          )
+          .catch((err) => console.error('EmailJS auto-reply failed:', err?.status, err?.text || err))
+      }
+
       setStatus('success')
       e.target.reset()
-    } catch {
+    } catch (err) {
+      // EmailJS explains rejections (bad template ID, domain not allow-listed,
+      // quota reached…) in err.text — surface it for whoever is debugging.
+      console.error('EmailJS send failed:', err?.status, err?.text || err)
       setStatus('error')
     }
   }
@@ -208,16 +257,33 @@ function Contact() {
             </div>
           ) : (
             <form onSubmit={handleSubmit} noValidate className="space-y-7">
-              <div>
-                <label className={labelClass}>{t('Full Name')} *</label>
-                <input
-                  name="name"
-                  placeholder={t('john doe')}
-                  className={inputClass('name')}
-                  onChange={handleFieldChange}
-                  onBlur={handleFieldChange}
-                />
-                {errors.name && <p className="mt-1.5 text-xs text-red-500">{errors.name}</p>}
+              <div className="grid gap-7 sm:grid-cols-2">
+                <div>
+                  <label className={labelClass}>{t('Full Name')} *</label>
+                  <input
+                    name="name"
+                    autoComplete="name"
+                    placeholder={t('john doe')}
+                    className={inputClass('name')}
+                    onChange={handleFieldChange}
+                    onBlur={handleFieldChange}
+                  />
+                  {errors.name && <p className="mt-1.5 text-xs text-red-500">{errors.name}</p>}
+                </div>
+                <div>
+                  <label className={labelClass}>{t('Email Address')}</label>
+                  <input
+                    name="email"
+                    type="email"
+                    inputMode="email"
+                    autoComplete="email"
+                    placeholder="name@example.com"
+                    className={inputClass('email')}
+                    onChange={handleFieldChange}
+                    onBlur={handleFieldChange}
+                  />
+                  {errors.email && <p className="mt-1.5 text-xs text-red-500">{errors.email}</p>}
+                </div>
               </div>
 
               <div className="grid gap-7 sm:grid-cols-2">
