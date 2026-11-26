@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import emailjs from '@emailjs/browser'
-import { FaCheck } from 'react-icons/fa'
 import useScrollReveal from '../hooks/useScrollReveal.js'
 import { useLang } from '../i18n/useLang.js'
 import { INQUIRY_TOPICS, DEFAULT_TOPIC, findTopic } from '../lib/inquiryTopics.js'
@@ -236,13 +235,50 @@ function Contact() {
         <div className="reveal">
           {status === 'success' ? (
             <div className="py-2 text-center sm:text-left">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 text-green-600 mx-auto sm:mx-0">
-                <FaCheck size={18} />
+              {/* Shown only once the send has really succeeded (the loader runs
+                  while it's in flight): the ring draws round, the circle fills
+                  light green, a green tick draws itself, then waves ripple out.
+                  Timings live in index.css. */}
+              <span className="relative mx-auto flex h-20 w-20 items-center justify-center sm:mx-0">
+                {/* Three staggered waves rippling out, looping gently. */}
+                {[0, 1, 2].map((n) => (
+                  <span
+                    key={n}
+                    className="success-wave absolute inset-0 rounded-full border-2 border-green-400"
+                    style={{ animationDelay: `${1.6 + n * 0.6}s` }}
+                    aria-hidden="true"
+                  />
+                ))}
+                <svg viewBox="0 0 52 52" className="relative h-20 w-20" aria-hidden="true">
+                  <circle className="success-fill" cx="26" cy="26" r="24" fill="#dcfce7" />
+                  <circle cx="26" cy="26" r="24" fill="none" stroke="#dcfce7" strokeWidth="3" />
+                  <circle
+                    className="success-ring"
+                    cx="26"
+                    cy="26"
+                    r="24"
+                    fill="none"
+                    stroke="#16a34a"
+                    strokeWidth="3"
+                  />
+                  <path
+                    className="success-check"
+                    fill="none"
+                    stroke="#16a34a"
+                    strokeWidth="4"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M15 27l7 7 15-16"
+                  />
+                </svg>
               </span>
-              <h3 className="mt-4 text-lg font-semibold text-gray-900">
+              <h3 className="success-text mt-7 text-lg font-semibold text-gray-900">
                 {t('Message Sent Successfully!')}
               </h3>
-              <p className="mt-2 max-w-sm text-sm leading-relaxed text-gray-500 mx-auto sm:mx-0">
+              <p
+                className="success-text mt-2 max-w-sm text-sm leading-relaxed text-gray-500 mx-auto sm:mx-0"
+                style={{ animationDelay: '1.55s' }}
+              >
                 {t('Thank you for reaching out. Your message has been routed to')}{' '}
                 <span className="font-semibold text-gray-700">{CONTACT_EMAIL}</span>.{' '}
                 {t('We will get back to you shortly!')}
@@ -250,13 +286,38 @@ function Contact() {
               <button
                 type="button"
                 onClick={() => setStatus('idle')}
-                className="mt-5 text-sm font-semibold text-[#EC8134] transition-opacity hover:opacity-75"
+                className="success-text mt-5 text-sm font-semibold text-[#EC8134] transition-opacity hover:opacity-75"
+                style={{ animationDelay: '1.7s' }}
               >
                 {t('Send Another Message')}
               </button>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} noValidate className="space-y-7">
+            <form onSubmit={handleSubmit} noValidate className="relative space-y-7">
+              {/* Loader over the form while the message is being sent. The form
+                  stays mounted underneath so nothing typed is lost if it fails. */}
+              {status === 'sending' && (
+                <div
+                  className="absolute -inset-3 z-10 flex flex-col items-center justify-center gap-4 rounded-xl bg-white/85 backdrop-blur-[1px]"
+                  role="status"
+                  aria-live="polite"
+                >
+                  <svg viewBox="0 0 52 52" className="h-14 w-14 animate-spin" aria-hidden="true">
+                    <circle cx="26" cy="26" r="22" fill="none" stroke="#dcfce7" strokeWidth="4" />
+                    <circle
+                      cx="26"
+                      cy="26"
+                      r="22"
+                      fill="none"
+                      stroke="#16a34a"
+                      strokeWidth="4"
+                      strokeLinecap="round"
+                      strokeDasharray="35 104"
+                    />
+                  </svg>
+                  <p className="text-sm font-medium text-gray-600">{t('Sending…')}</p>
+                </div>
+              )}
               <div className="grid gap-7 sm:grid-cols-2">
                 <div>
                   <label className={labelClass}>{t('Full Name')} *</label>

@@ -177,6 +177,96 @@ label[for] {
   }
 }
 
+/* Contact form success confirmation (Contact.jsx). Shown only after the send
+   has succeeded — the loader over the form covers the waiting time.
+   0s      the green ring draws round
+   0.4s    the circle fills light green with a slight pop
+   0.75s   a green tick draws itself once, slowly (~0.9s)
+   1.4s    the text fades up
+   1.6s    waves ripple out round it (three, a pause, three… looping)
+   Dash lengths match the SVG: ring circumference 2π·24 ≈ 151, tick ≈ 32. */
+@keyframes success-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes success-pop {
+  0% {
+    transform: scale(0);
+  }
+  65% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes success-wave {
+  /* Each wave travels for the first 45% of the cycle (~2.5s), then rests, so
+     the three staggered waves go out as a burst — one, two, three — then pause
+     before the next burst. */
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  45%,
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+@keyframes success-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.success-ring {
+  stroke-dasharray: 151;
+  stroke-dashoffset: 151;
+  transform: rotate(-90deg);
+  transform-origin: center;
+  animation: success-draw 0.4s ease-out forwards;
+}
+.success-fill {
+  transform: scale(0);
+  transform-origin: center;
+  animation: success-pop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s forwards;
+}
+.success-check {
+  stroke-dasharray: 32;
+  stroke-dashoffset: 32;
+  /* Drawn once, slowly, like a pen stroke — then it stays. */
+  animation: success-draw 0.9s ease-in-out 0.75s forwards;
+}
+.success-wave {
+  opacity: 0;
+  /* Three of these, staggered by inline delays from 1.6s, loop forever as
+     soft rings rippling outward. 'both' would show the 0% frame during the
+     delay, so the base opacity hides them until each one starts. */
+  animation: success-wave 5.5s ease-out infinite;
+}
+.success-text {
+  animation: success-rise 0.5s ease-out 1.4s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .success-wave {
+    display: none;
+  }
+  .success-ring,
+  .success-fill,
+  .success-check,
+  .success-text {
+    animation: none;
+    stroke-dashoffset: 0;
+    transform: none;
+  }
+}
+
 /* Flag in a steady wind blowing one way. Every value stays on the same side
    of zero, so the flag never swings back through the pole — it just leans away
    and flutters at varying strength, the way it does in a constant breeze.
