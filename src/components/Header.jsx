@@ -4,13 +4,40 @@ import Logo from './Logo.jsx'
 import LangSwitch from './LangSwitch.jsx'
 import { navItems } from './navItems.js'
 import { useLang } from '../i18n/useLang.js'
-// Full-bleed hero — needs a larger, less-compressed render than the global default.
-import heroImage from '../assets/hero.jpg?w=2200&quality=82&format=webp'
-import heroImage3 from '../assets/hero.jpeg?w=2200&quality=82&format=webp'
-import heroImage4 from '../assets/hero1.jpeg?w=2200&quality=82&format=webp'
-import heroImage5 from '../assets/hero1.jfif?w=2200&quality=82&format=webp'
+// Hero slides: every photo in assets/landing, in file-name order — drop a photo
+// into that folder to add a slide. Full-bleed, so each is built at several
+// widths and the browser picks the sharpest one the screen needs (a single
+// fixed width looked soft on large or high-DPI screens and wasted data on phones).
+const heroSrc = import.meta.glob('../assets/landing/*.{jpg,JPG,jpeg,JPEG,png,PNG,webp,jfif}', {
+  eager: true,
+  import: 'default',
+  query: { w: 1920, quality: 82, format: 'webp' },
+})
+const heroSrcSet = import.meta.glob('../assets/landing/*.{jpg,JPG,jpeg,JPEG,png,PNG,webp,jfif}', {
+  eager: true,
+  import: 'default',
+  query: { w: '828;1280;1920;2880', quality: 82, format: 'webp', as: 'srcset' },
+})
 
-const heroImages = [heroImage, heroImage3, heroImage4, heroImage5]
+// When a wide screen forces a crop, which part of the photo to keep, as a % from
+// the top (0 = keep the top, 100 = keep the bottom). Set per photo by ending its
+// file name with "--top", "--center", "--bottom" or "--focus-NN", e.g.
+// "football-match--bottom.jpg" or "group-photo--focus-60.jpg".
+const DEFAULT_FOCUS = 20 // faces are usually in the upper part of a photo
+const NAMED_FOCUS = { top: 0, center: 50, bottom: 100 }
+function focusFromFileName(path) {
+  const name = path.split('/').pop().replace(/\.[^.]+$/, '')
+  const named = name.match(/--(top|center|bottom)$/i)
+  if (named) return NAMED_FOCUS[named[1].toLowerCase()]
+  const pct = name.match(/--focus-(\d{1,3})$/i)
+  return pct ? Math.min(100, Number(pct[1])) : DEFAULT_FOCUS
+}
+
+const heroImages = Object.keys(heroSrc).map((key) => ({
+  src: heroSrc[key],
+  srcSet: heroSrcSet[key],
+  focus: focusFromFileName(key),
+}))
 
 function Header() {
   const { t } = useLang()
@@ -26,7 +53,9 @@ function Header() {
     // has finished loading, so it never competes for bandwidth with the hero
     // image the visitor sees immediately.
     const firstImg = new Image()
-    firstImg.src = heroImages[0]
+    firstImg.sizes = '100vw'
+    firstImg.srcset = heroImages[0].srcSet
+    firstImg.src = heroImages[0].src
     const preloadRest = async () => {
       for (let i = 1; i < heroImages.length; i++) {
         if (cancelled) return
@@ -34,7 +63,9 @@ function Header() {
           const img = new Image()
           img.onload = resolve
           img.onerror = resolve
-          img.src = heroImages[i]
+          img.sizes = '100vw'
+          img.srcset = heroImages[i].srcSet
+          img.src = heroImages[i].src
         })
         if (cancelled) return
         setMountedIndices((prev) => new Set(prev).add(i))
@@ -62,16 +93,25 @@ function Header() {
   }, [mountedIndices])
 
   return (
-    <header className="relative h-[42vh] sm:h-[calc(100vh-49px)] w-full overflow-hidden">
+    // Sized to the photos' own 16:9 shape (capped at the screen height on
+    // desktop), so on normal screens nothing is cropped. On wide, short windows
+    // the photo still fills edge to edge (object-cover) and the crop comes off
+    // the bottom rather than the middle — keeping the upper part, where faces
+    // usually are, instead of cutting off heads (adjustable per photo, see
+    // focusFromFileName).
+    <header className="relative aspect-[3/2] w-full overflow-hidden sm:aspect-auto sm:h-[min(56.25vw,calc(100vh-49px))]">
       {heroImages.map((img, i) =>
         mountedIndices.has(i) ? (
           <img
-            key={img}
-            src={img}
+            key={img.src}
+            src={img.src}
+            srcSet={img.srcSet}
+            sizes="100vw"
             alt={t('Children of the Manaslu region')}
             fetchPriority={i === 0 ? 'high' : 'low'}
             loading={i === 0 ? 'eager' : 'lazy'}
-            className={`hero-breathe absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-[3000ms] ease-in-out ${
+            style={{ objectPosition: `50% ${img.focus}%` }}
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[3000ms] ease-in-out ${
               i === activeIndex ? 'opacity-100' : 'opacity-0'
             }`}
           />
