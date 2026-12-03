@@ -40,18 +40,27 @@ label[for] {
   cursor: pointer;
 }
 
-@keyframes hero-breathe {
-  0%,
-  100% {
+/* Header slideshow: each photo zooms in very slowly while it's on screen. 18s =
+   the 15s it's shown (HERO_SLIDE_MS in Header.jsx) + the 3s it takes to fade
+   out, so it never stops moving mid-fade. The class is re-added each time a
+   photo comes back round, which restarts the zoom from full size. */
+@keyframes hero-zoom {
+  from {
     transform: scale(1);
   }
-  50% {
-    transform: scale(1.03);
+  to {
+    transform: scale(1.05);
   }
 }
 
-.hero-breathe {
-  animation: hero-breathe 20s ease-in-out infinite;
+.hero-zoom {
+  animation: hero-zoom 18s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-zoom {
+    animation: none;
+  }
 }
 
 /* Skeleton placeholder shown while an image loads (see BlurImage). */

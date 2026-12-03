@@ -39,9 +39,15 @@ const heroImages = Object.keys(heroSrc).map((key) => ({
   focus: focusFromFileName(key),
 }))
 
+// Each photo stays on screen this long, slowly zooming in (.hero-zoom in
+// index.css), then cross-fades to the next.
+const HERO_SLIDE_MS = 15000
+
 function Header() {
   const { t } = useLang()
-  const [activeIndex, setActiveIndex] = useState(0)
+  // The slide on show, and the one fading out behind it (it keeps its zoom
+  // while it fades, instead of snapping back to full size).
+  const [slide, setSlide] = useState({ active: 0, prev: null })
   // Only mount <img> tags for slides that have actually started loading, so slow
   // connections aren't forced to fetch all hero images at once — each one loads
   // one at a time, in the background, ahead of when the rotation needs it.
@@ -84,22 +90,21 @@ function Header() {
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setActiveIndex((i) => {
-        const next = (i + 1) % heroImages.length
-        return mountedIndices.has(next) ? next : i
+      setSlide(({ active, prev }) => {
+        const next = (active + 1) % heroImages.length
+        return mountedIndices.has(next) ? { active: next, prev: active } : { active, prev }
       })
-    }, 9000)
+    }, HERO_SLIDE_MS)
     return () => clearInterval(timer)
   }, [mountedIndices])
 
   return (
-    // Sized to the photos' own 16:9 shape (capped at the screen height on
-    // desktop), so on normal screens nothing is cropped. On wide, short windows
-    // the photo still fills edge to edge (object-cover) and the crop comes off
-    // the bottom rather than the middle — keeping the upper part, where faces
-    // usually are, instead of cutting off heads (adjustable per photo, see
-    // focusFromFileName).
-    <header className="relative aspect-[3/2] w-full overflow-hidden sm:aspect-auto sm:h-[min(56.25vw,calc(100vh-49px))]">
+    // The photos' own 16:9 shape (6000×3376 camera files), but never taller
+    // than the screen below the nav, so the header always fits on screen. On
+    // phones that's the full photo. On wide, short windows the photo still
+    // fills edge to edge (object-cover) and only a thin strip comes off,
+    // mostly the bottom (keeping faces — see focusFromFileName).
+    <header className="relative aspect-video w-full overflow-hidden sm:aspect-auto sm:h-[min(56.25vw,calc(100vh-var(--nav-h)))]">
       {heroImages.map((img, i) =>
         mountedIndices.has(i) ? (
           <img
@@ -110,10 +115,11 @@ function Header() {
             alt={t('Children of the Manaslu region')}
             fetchPriority={i === 0 ? 'high' : 'low'}
             loading={i === 0 ? 'eager' : 'lazy'}
-            style={{ objectPosition: `50% ${img.focus}%` }}
+            // Zoom towards the same point the crop keeps (usually faces).
+            style={{ objectPosition: `50% ${img.focus}%`, transformOrigin: `50% ${img.focus}%` }}
             className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[3000ms] ease-in-out ${
-              i === activeIndex ? 'opacity-100' : 'opacity-0'
-            }`}
+              i === slide.active ? 'opacity-100' : 'opacity-0'
+            } ${i === slide.active || i === slide.prev ? 'hero-zoom' : ''}`}
           />
         ) : null
       )}
