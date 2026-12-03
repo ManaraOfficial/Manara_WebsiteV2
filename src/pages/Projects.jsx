@@ -78,7 +78,7 @@ const details = {
     ring: 'ring-[#1E5AA8]',
     text: 'text-[#1E5AA8]',
     badge: 'bg-[#1E5AA8]/10 text-[#1E5AA8]',
-    tint: 'bg-[#1E5AA8]/[0.05]',
+    tint: 'bg-[#1E5AA8]/[0.07]',
     borderColors: ['#1E5AA8', '#9dc0e8', '#14417a'],
     images: [cm1, cm2, cm3, cm4],
     tagline: 'Curiosity fuels education – education opens worlds',
@@ -273,7 +273,7 @@ const details = {
     ring: 'ring-[#7047A0]',
     text: 'text-[#7047A0]',
     badge: 'bg-[#7047A0]/10 text-[#7047A0]',
-    tint: 'bg-[#7047A0]/[0.05]',
+    tint: 'bg-[#7047A0]/[0.1]',
     borderColors: ['#7047A0', '#c9b3e3', '#4f3175'],
     images: [cecs1, cecs2, cecs3, cecs4],
     subtitle: 'Child Education and Community Support',
@@ -434,7 +434,7 @@ function FlagshipPrograms() {
 function CheckList({ items, detail, className = '' }) {
   const { t } = useLang()
   return (
-    <ul className={`space-y-2.5 text-sm sm:text-base leading-relaxed ${className}`}>
+    <ul data-tick-list className={`space-y-2.5 text-sm sm:text-base leading-relaxed ${className}`}>
       {items.map((item) => (
         <li key={item} className="flex items-start gap-2.5">
           <FaCheckCircle className={`mt-1 shrink-0 ${detail.text}`} size={14} aria-hidden="true" />
@@ -445,9 +445,73 @@ function CheckList({ items, detail, className = '' }) {
   )
 }
 
+// Spotlight that follows the pointer across a project card: store the
+// pointer position (relative to the card) for the CSS in .project-card.
+function trackSpotlight(e) {
+  const rect = e.currentTarget.getBoundingClientRect()
+  e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`)
+  e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`)
+}
+
 function ProjectSections({ detail }) {
   const ref = useScrollReveal('.reveal')
   const { t } = useLang()
+  // Scroll-driven effects: the steps timeline fills and lights up, and
+  // checklist items tick in one after another.
+  useEffect(() => {
+    if (!ref.current) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const ctx = gsap.context(() => {
+      // Timeline: each connector fills with the project colour as you scroll
+      // past it, and each step's number lights up when it's reached.
+      gsap.utils.toArray('.step-fill').forEach((fill) => {
+        gsap.fromTo(
+          fill,
+          { scaleY: 0 },
+          {
+            scaleY: 1,
+            ease: 'none',
+            scrollTrigger: { trigger: fill.parentElement, start: 'top 70%', end: 'bottom 70%', scrub: true },
+          }
+        )
+      })
+      gsap.utils.toArray('.step-dot').forEach((dot) => {
+        ScrollTrigger.create({ trigger: dot, start: 'top 72%', toggleClass: 'is-active' })
+      })
+      // Box grids (Curious Minds' "What is expected…"): each row of boxes rises
+      // and fades in, one box after the other, as that row scrolls into view —
+      // not all at once with the card, so the reveal is actually seen.
+      const gridBoxes = gsap.utils.toArray('[data-reveal-grid] > *')
+      if (gridBoxes.length) {
+        gsap.set(gridBoxes, { opacity: 0, y: 32, scale: 0.97 })
+        ScrollTrigger.batch(gridBoxes, {
+          start: 'top 88%',
+          once: true,
+          onEnter: (batch) =>
+            gsap.to(batch, {
+              opacity: 1,
+              y: 0,
+              scale: 1,
+              duration: 0.7,
+              ease: 'power3.out',
+              stagger: 0.15,
+            }),
+        })
+      }
+      // Checklists: items tick in one after another.
+      gsap.utils.toArray('[data-tick-list]').forEach((list) => {
+        gsap.from(list.children, {
+          opacity: 0,
+          x: -12,
+          duration: 0.45,
+          ease: 'power2.out',
+          stagger: 0.12,
+          scrollTrigger: { trigger: list, start: 'top 85%' },
+        })
+      })
+    }, ref)
+    return () => ctx.revert()
+  }, [ref])
 
   return (
     <div ref={ref} className="px-6 pb-10 pt-4 sm:pb-14 sm:pt-6 text-gray-700">
@@ -455,18 +519,10 @@ function ProjectSections({ detail }) {
         {detail.sections.map((section) => (
           <div
             key={section.title}
-            className="reveal group relative rounded-2xl bg-white p-6 sm:p-10 shadow-sm ring-1 ring-black/5"
+            className="reveal project-card relative overflow-hidden rounded-2xl bg-white p-6 sm:p-10"
+            style={{ '--card-a': detail.borderColors[0], '--card-b': detail.borderColors[1] }}
+            onPointerMove={trackSpotlight}
           >
-            {/* Gradient border in the project's colours, shown on hover — same as the testimonial cards. */}
-            <span
-              className="glacier-border"
-              aria-hidden="true"
-              style={{
-                '--bd-a': detail.borderColors[0],
-                '--bd-b': detail.borderColors[1],
-                '--bd-c': detail.borderColors[2],
-              }}
-            />
             <h2 className="flex items-center gap-3 text-xl sm:text-2xl font-semibold text-gray-800">
               <span className={`h-6 w-1 shrink-0 rounded-full ${detail.bg}`} aria-hidden="true" />
               {t(section.title)}
@@ -502,12 +558,21 @@ function ProjectSections({ detail }) {
                     {/* Number + connector line down to the next step: a timeline. */}
                     <div className="flex flex-col items-center">
                       <div
-                        className={`flex h-10 w-10 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-full text-lg sm:text-xl font-semibold text-white ${detail.bg}`}
+                        className="step-dot flex h-10 w-10 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-full text-lg sm:text-xl font-semibold"
+                        style={{ '--step-color': detail.borderColors[0] }}
                       >
                         {i + 1}
                       </div>
                       {i < section.steps.length - 1 && (
-                        <div className="my-2 w-0.5 flex-1 rounded-full bg-gray-200" aria-hidden="true" />
+                        <div
+                          className="relative my-2 w-0.5 flex-1 overflow-hidden rounded-full bg-gray-200"
+                          aria-hidden="true"
+                        >
+                          <div
+                            className="step-fill absolute inset-0 origin-top"
+                            style={{ background: detail.borderColors[0] }}
+                          />
+                        </div>
                       )}
                     </div>
                     <div className={`pt-1 space-y-2 ${i < section.steps.length - 1 ? 'pb-8' : ''}`}>
@@ -530,11 +595,11 @@ function ProjectSections({ detail }) {
                 <p className="text-sm sm:text-base leading-relaxed">
                   {t(section.intro)}
                 </p>
-                <ul className="grid gap-4 sm:grid-cols-2">
+                <ul data-reveal-grid className="grid gap-4 sm:grid-cols-2">
                   {section.items.map((item) => (
                     <li
                       key={item.heading}
-                      className="rounded-xl bg-gray-50 p-5 ring-1 ring-black/5"
+                      className="rounded-xl bg-gray-50/60 p-5 ring-1 ring-black/5"
                     >
                       <div className="flex items-start gap-2.5">
                         <FaCheckCircle
