@@ -53,7 +53,7 @@ function Manara() {
       <div
         className={`overflow-x-hidden px-6 py-10 sm:py-14 text-white transition-colors duration-500 ease-out ${panel.bg}`}
       >
-        <div ref={panelRef} className="mx-auto max-w-3xl space-y-4 text-sm sm:text-base leading-relaxed">
+        <div ref={panelRef} className="mx-auto max-w-3xl space-y-4 text-center text-sm sm:text-base leading-relaxed">
           <p>{t(panel.text)}</p>
           <p className="font-semibold">{t(panel.quote)}</p>
         </div>
