@@ -250,10 +250,12 @@ const ne = {
   'Since our school joined Curious Minds, our students learn with computers for the first time — they are so much more engaged than before.':
     'हाम्रो विद्यालय Curious Minds मा जोडिएपछि विद्यार्थीहरूले पहिलो पटक कम्प्युटरबाट सिक्न पाएका छन् — अहिले उनीहरू पहिलेभन्दा धेरै रुचि लिएर पढ्छन्।',
   Teacher: 'शिक्षक',
-  'Partner School, Manaslu Region': 'साझेदार विद्यालय, मनास्लु क्षेत्र',
+  'Panchakanya Secondary School, Jirauna, Chitwan': 'पञ्चकन्या माध्यमिक विद्यालय, जिराउना, चितवन',
+  Principal: 'प्रधानाध्यापक',
+  'Suryadevi Basic School, Gorkha, Yarsa': 'सूर्यदेवी आधारभूत विद्यालय, गोरखा, यार्सा',
   'MODERN TEACHING': 'आधुनिक शिक्षण',
-  'The training gave me the confidence to use modern media in my classroom, not just rote memorization.':
-    'तालिमले मलाई कक्षामा घोकाउने तरिका मात्र होइन, आधुनिक साधन पनि प्रयोग गर्ने आत्मविश्वास दियो।',
+  'Seeing our students learn visually and practically instead of just memorizing textbooks is the biggest change we have witnessed in our school.':
+    'विद्यार्थीहरूले पाठ्यपुस्तक घोक्नुको सट्टा देखेर र व्यवहारमै गरेर सिकेको देख्नु नै हाम्रो विद्यालयमा आएको सबैभन्दा ठूलो परिवर्तन हो।',
 
 // ---- Projects: Project 28 ----
   'Menstrual dignity starts with knowledge and confidence':

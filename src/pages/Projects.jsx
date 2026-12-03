@@ -19,6 +19,10 @@ import Carousel from '../components/Carousel.jsx'
 import useScrollReveal from '../hooks/useScrollReveal.js'
 import { useLang } from '../i18n/useLang.js'
 
+// Testimonial portraits — small, so request a small file.
+import yumGurungImg from '../assets/testimonials/yum-gurung.png?w=160'
+import dadhiRamPaudelImg from '../assets/testimonials/dadhi-ram-paudel.png?w=160'
+
 // Curious Minds photos: every image in assets/curious-minds, in file-name
 // order — add or remove a photo in that folder to change the gallery.
 const cmImages = Object.values(
@@ -187,17 +191,19 @@ const details = {
         tag: 'DIGITAL LEARNING',
         quote:
           'Since our school joined Curious Minds, our students learn with computers for the first time — they are so much more engaged than before.',
-        name: 'Sushila Tamang',
+        name: 'Yum Gurung',
         role: 'Teacher',
-        detail: 'Partner School, Manaslu Region',
+        detail: 'Suryadevi Basic School, Gorkha, Yarsa',
+        photo: yumGurungImg,
       },
       {
         tag: 'MODERN TEACHING',
         quote:
-          'The training gave me the confidence to use modern media in my classroom, not just rote memorization.',
-        name: 'Pemba Gurung',
-        role: 'Teacher',
-        detail: 'Partner School, Manaslu Region',
+          'Seeing our students learn visually and practically instead of just memorizing textbooks is the biggest change we have witnessed in our school.',
+        name: 'Dadhi Ram Paudel',
+        role: 'Principal',
+        detail: 'Panchakanya Secondary School, Jirauna, Chitwan',
+        photo: dadhiRamPaudelImg,
       },
     ],
   },
@@ -739,11 +745,22 @@ function TestimonialCard({ t: item, detail }) {
 
         <footer className="flex items-center gap-4">
           <span className="relative shrink-0">
-            <FaUserCircle
-              className={`${detail.text || 'text-gray-300'}`}
-              size={48}
-              aria-hidden="true"
-            />
+            {item.photo ? (
+              <img
+                src={item.photo}
+                alt={item.name}
+                width="48"
+                height="48"
+                loading="lazy"
+                className="h-12 w-12 rounded-full object-cover ring-2 ring-white shadow-sm"
+              />
+            ) : (
+              <FaUserCircle
+                className={`${detail.text || 'text-gray-300'}`}
+                size={48}
+                aria-hidden="true"
+              />
+            )}
             <FaCheckCircle
               className={`absolute -bottom-0.5 -right-0.5 rounded-full bg-white ${
                 detail.text || 'text-gray-400'
