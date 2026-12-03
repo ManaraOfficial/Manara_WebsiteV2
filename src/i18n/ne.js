@@ -70,6 +70,7 @@ const ne = {
   Phone: 'फोन',
   Office: 'कार्यालय',
   'Email Us': 'हामीलाई इमेल गर्नुहोस्',
+  Portfolio: 'पोर्टफोलियो',
   'Call Us': 'हामीलाई फोन गर्नुहोस्',
   'Main Office': 'प्रधान कार्यालय',
   'Kathmandu / Gongabu': 'काठमाडौँ / गोंगबु',
@@ -148,8 +149,8 @@ const ne = {
     'CECS बाल-प्रायोजन कार्यक्रमको संयोजन गर्छन्। उनी प्रायोजकहरूलाई मनास्लु क्षेत्रका बालबालिकासँग जोड्छन् र ती बालबालिकाको पढाइ र भलाइको अनुगमन गर्छन्।',
   'Coordinates Project 28, bringing menstrual health education and hygiene support to girls and women across partner schools and communities.':
     'Project 28 को संयोजन गर्छिन्। उनी साझेदार विद्यालय र समुदायका किशोरी तथा महिलासम्म महिनावारी स्वास्थ्य शिक्षा र सरसफाइ सहयोग पुर्‍याउँछिन्।',
-  'Coordinates Curious Minds, setting up digital classrooms and training teachers in remote schools of the Manaslu region.':
-    'Curious Minds को संयोजन गर्छन्। उनी मनास्लु क्षेत्रका दुर्गम विद्यालयमा डिजिटल कक्षाकोठा स्थापना गर्छन् र शिक्षकलाई तालिम दिन्छन्।',
+  'Coordinates Curious Minds, setting up digital classrooms and training teachers in remote schools across different regions of Nepal.':
+    'Curious Minds को संयोजन गर्छन्। उनी नेपालका विभिन्न क्षेत्रका दुर्गम विद्यालयमा डिजिटल कक्षाकोठा स्थापना गर्छन् र शिक्षकलाई तालिम दिन्छन्।',
   'Works with schools and communities on Project 28, running menstrual health workshops and helping girls stay in school throughout their cycle.':
     'Project 28 अन्तर्गत विद्यालय र समुदायसँग मिलेर काम गर्छिन्। उनी महिनावारी स्वास्थ्यसम्बन्धी कार्यशाला चलाउँछिन् र किशोरीहरूलाई महिनावारीको समयमा पनि नियमित विद्यालय जान सहयोग गर्छिन्।',
   "Oversees the Foundation's day-to-day operations, accounting and reporting, keeping every programme running smoothly behind the scenes.":

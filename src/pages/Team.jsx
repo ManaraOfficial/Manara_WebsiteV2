@@ -1,15 +1,16 @@
 import { useState, useRef, useLayoutEffect } from 'react'
 import gsap from 'gsap'
-import { FaPhoneAlt, FaWhatsapp } from 'react-icons/fa'
+import { FaEnvelope, FaGlobe, FaPhoneAlt, FaUser, FaWhatsapp } from 'react-icons/fa'
 import SubTabs from '../components/SubTabs.jsx'
 import BlurImage from '../components/BlurImage.jsx'
 import { useLang } from '../i18n/useLang.js'
-import ralfImg from '../assets/rupesh.webp'
-import jurgenImg from '../assets/chering.jpg'
-import ridamImg from '../assets/ridam.jpeg'
+import ridamImg from '../assets/ridam.jpg'
+import ridamAdminImg from '../assets/ridam.jpeg' // his earlier photo, used on the Administration tab
 import anjuImg from '../assets/anju.png'
-import rajeshImg from '../assets/rajesh.jpg'
-import nehaImg from '../assets/neha.jpeg'
+import rajeshImg from '../assets/rajesh.jpeg'
+
+// Every team card has a mail icon that opens an email to this inbox.
+const TEAM_EMAIL = 'info@manara.org.np'
 
 const tabs = [
   { key: 'project-team', label: 'PROJECT-TEAM', color: 'bg-sky-700' },
@@ -50,7 +51,6 @@ const panels = {
         category: 'Project 28',
         role: 'Project 28 Coordinator',
         project: 'project-28',
-        phone: '+977 984-9302660',
         bio: 'Coordinates Project 28, bringing menstrual health education and hygiene support to girls and women across partner schools and communities.',
         stats: { projects: '18+', experience: '4 Yrs' },
       },
@@ -61,7 +61,8 @@ const panels = {
         role: 'Curious Minds Coordinator',
         project: 'curious-minds',
         phone: '+977 9860465506',
-        bio: 'Coordinates Curious Minds, setting up digital classrooms and training teachers in remote schools of the Manaslu region.',
+        website: 'https://rajeshjyakhwo.com.np',
+        bio: 'Coordinates Curious Minds, setting up digital classrooms and training teachers in remote schools across different regions of Nepal.',
         stats: { projects: '35+', experience: '6 Yrs' },
       },
     ],
@@ -76,7 +77,7 @@ const panels = {
     members: [
       {
         name: 'Ridam Gurung',
-        image: ridamImg,
+        image: ridamAdminImg,
         role: 'Administration Lead',
         phone: '+977 984-6984160',
         bio: "Oversees the Foundation's day-to-day operations, accounting and reporting, keeping every programme running smoothly behind the scenes.",
@@ -94,28 +95,35 @@ const panels = {
     members: [
       {
         name: 'Rupesh Ghale',
-        image: ralfImg,
         category: 'Board Chair',
         role: 'Managing Director',
         credential: 'Board Chair',
         project: 'Board Chair',
-        phone: '+977 984123456',
         bio: "Supports Manara’s programs and contributes to the organization’s growth and community impact.",
         stats: { projects: '45+', experience: '14 Yrs' },
       },
       {
         name: 'Chhring Gurung',
-        image: jurgenImg,
         category: 'Board Treasurer',
         role: 'Managing Director',
         credential: 'Board Treasurer',
         project: 'Board Treasurer',
-        phone: '+977 9801234567',
         bio: 'Provides leadership and guidance to support Manara’s mission and community development work.',
         stats: { projects: '30+', experience: '9 Yrs' },
       },
     ],
   },
+}
+
+function CategoryBadge({ label, accent }) {
+  return (
+    <span
+      className="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide shadow-sm"
+      style={{ color: accent }}
+    >
+      {label}
+    </span>
+  )
 }
 
 function Team() {
@@ -176,21 +184,34 @@ function Team() {
                   background: `linear-gradient(90deg, transparent 0%, ${accent} 30%, ${accent} 70%, transparent 100%)`,
                 }}
               />
-              <BlurImage
-                src={member.image}
-                alt={member.name}
-                width="600"
-                height="720"
-                className="h-72 w-full rounded-xl"
-                imgClassName="h-72 w-full rounded-xl object-cover object-top [transition:scale_.6s_ease-out] group-hover:scale-105"
-              >
-                <span
-                  className="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide shadow-sm"
-                  style={{ color: accent }}
+              {member.image ? (
+                <BlurImage
+                  src={member.image}
+                  alt={member.name}
+                  width="600"
+                  height="720"
+                  className="h-72 w-full rounded-xl"
+                  imgClassName="h-72 w-full rounded-xl object-cover object-top [transition:scale_.6s_ease-out] group-hover:scale-105"
                 >
-                  {t(member.category || panel.categoryLabel)}
-                </span>
-              </BlurImage>
+                  <CategoryBadge label={t(member.category || panel.categoryLabel)} accent={accent} />
+                </BlurImage>
+              ) : (
+                // No photo yet: a neutral silhouette in the card's accent colour,
+                // same size as a photo so the cards still line up.
+                <div
+                  role="img"
+                  aria-label={member.name}
+                  className="relative flex h-72 w-full items-end justify-center overflow-hidden rounded-xl"
+                  style={{ background: `linear-gradient(180deg, ${accent}14 0%, ${accent}2E 100%)` }}
+                >
+                  <FaUser
+                    aria-hidden="true"
+                    className="h-56 w-56 translate-y-6 [transition:scale_.6s_ease-out] group-hover:scale-105"
+                    style={{ color: `${accent}40` }}
+                  />
+                  <CategoryBadge label={t(member.category || panel.categoryLabel)} accent={accent} />
+                </div>
+              )}
 
               <h3 className="mt-4 text-base font-bold leading-tight text-gray-900">
                 {member.name}
@@ -205,23 +226,49 @@ function Team() {
               <hr className="my-3 border-gray-200" />
 
               <div className="mb-3 flex flex-wrap items-center gap-2">
+                {member.phone && (
+                  <>
+                    <a
+                      href={`tel:${member.phone.replace(/[^\d+]/g, '')}`}
+                      className="inline-flex w-fit items-center gap-2 rounded-lg px-3 py-1.5 text-sm font-bold transition-opacity hover:opacity-80"
+                      style={{ color: accent, backgroundColor: `${accent}1A` }}
+                    >
+                      <FaPhoneAlt size={11} />
+                      {member.phone}
+                    </a>
+                    <a
+                      href={`https://wa.me/${member.phone.replace(/\D/g, '')}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`WhatsApp ${member.name}`}
+                      className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#25D366]/15 text-[#128C7E] transition-opacity hover:opacity-80"
+                    >
+                      <FaWhatsapp size={15} />
+                    </a>
+                  </>
+                )}
+                {/* Everyone can be reached through the foundation's inbox. */}
                 <a
-                  href={`tel:${(member.phone || '+9779800000000').replace(/[^\d+]/g, '')}`}
-                  className="inline-flex w-fit items-center gap-2 rounded-lg px-3 py-1.5 text-sm font-bold transition-opacity hover:opacity-80"
+                  href={`mailto:${TEAM_EMAIL}`}
+                  aria-label={`${t('Email Us')}: ${TEAM_EMAIL}`}
+                  title={TEAM_EMAIL}
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-lg transition-opacity hover:opacity-80"
                   style={{ color: accent, backgroundColor: `${accent}1A` }}
                 >
-                  <FaPhoneAlt size={11} />
-                  {member.phone || '+977 980-000-0000'}
+                  <FaEnvelope size={14} />
                 </a>
-                {member.phone && (
+                {/* Personal portfolio / website, for members who have one. */}
+                {member.website && (
                   <a
-                    href={`https://wa.me/${member.phone.replace(/\D/g, '')}`}
+                    href={member.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`WhatsApp ${member.name}`}
-                    className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#25D366]/15 text-[#128C7E] transition-opacity hover:opacity-80"
+                    aria-label={`${member.name} — ${t('Portfolio')}`}
+                    title={member.website.replace(/^https?:\/\//, '')}
+                    className="inline-flex h-8 w-8 items-center justify-center rounded-lg transition-opacity hover:opacity-80"
+                    style={{ color: accent, backgroundColor: `${accent}1A` }}
                   >
-                    <FaWhatsapp size={15} />
+                    <FaGlobe size={14} />
                   </a>
                 )}
               </div>
