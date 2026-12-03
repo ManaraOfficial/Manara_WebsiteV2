@@ -12,8 +12,12 @@ const CONTACT_EMAIL = 'info@manara.org.np'
 // EmailJS dashboard rather than by hiding this.
 const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID
 const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID
-// Optional: confirmation email sent back to the visitor (when they give an email).
-const EMAILJS_AUTOREPLY_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_AUTOREPLY_TEMPLATE_ID
+// Confirmation email sent back to the visitor (when they give an email). Falls
+// back to the live template so it works even where the hosting environment
+// doesn't define the variable — template IDs aren't secret (they ship in the
+// browser bundle anyway).
+const EMAILJS_AUTOREPLY_TEMPLATE_ID =
+  import.meta.env.VITE_EMAILJS_AUTOREPLY_TEMPLATE_ID || 'template_fjf6p0f'
 const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
 
 const isConfigured = Boolean(EMAILJS_SERVICE_ID && EMAILJS_TEMPLATE_ID && EMAILJS_PUBLIC_KEY)
