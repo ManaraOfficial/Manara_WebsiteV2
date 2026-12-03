@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { FaFacebookF, FaInstagram, FaTiktok, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt } from 'react-icons/fa'
+import { FaFacebookF, FaInstagram, FaGlobe, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt } from 'react-icons/fa'
 import { navItems } from './navItems.js'
 import { useLang } from '../i18n/useLang.js'
 
@@ -8,7 +8,7 @@ const CONTACT_EMAIL = 'info@manara.org.np'
 const socials = [
   { icon: FaFacebookF, href: 'https://www.facebook.com/MenschenDialog',target: '_blank', label: 'Facebook' },
   { icon: FaInstagram, href: 'https://www.instagram.com/menschen.im.dialog/', target: '_blank', label: 'Instagram' },
-  { icon: FaTiktok, href: 'https://www.tiktok.com/en/', target: '_blank', label: 'TikTok' },
+  { icon: FaGlobe, href: 'https://www.menschen-im-dialog.de/', target: '_blank', label: 'Menschen im Dialog e.V.' },
 ]
 
 function Footer() {
@@ -100,7 +100,7 @@ function Footer() {
           <span>
             © {year} {t('Manara Foundation')}. {t('All rights reserved.')}
           </span>
-          <span>{t('Manaslu Region, Nepal')}</span>
+          <span>{t('Supported by MENSCHEN IM DIALOG e.V.')}</span>
         </div>
       </div>
     </footer>

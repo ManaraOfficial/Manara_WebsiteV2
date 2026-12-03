@@ -17,7 +17,7 @@ const ne = {
     'शिक्षा, स्वास्थ्य र साझेदारीका माध्यमबाट नेपालका मानिस र समुदायलाई सशक्त बनाउँदै।',
   'Quick Links': 'मुख्य लिङ्कहरू',
   'All rights reserved.': 'सर्वाधिकार सुरक्षित।',
-  'Manaslu Region, Nepal': 'मनास्लु क्षेत्र, नेपाल',
+  'Supported by MENSCHEN IM DIALOG e.V.': 'MENSCHEN IM DIALOG e.V. को सहयोगमा',
 
   // ---- Tagline ----
   'We empower people and communities through education, health and partnership, enabling them to shape their own future with dignity, confidence and opportunity':
