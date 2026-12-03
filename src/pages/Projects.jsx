@@ -19,23 +19,32 @@ import Carousel from '../components/Carousel.jsx'
 import useScrollReveal from '../hooks/useScrollReveal.js'
 import { useLang } from '../i18n/useLang.js'
 
-import cm1 from '../assets/curious-minds/CuriousMinds.jpg'
-import cm2 from '../assets/curious-minds/CuriousMinds2.jpg'
-import cm3 from '../assets/curious-minds/CuriousMinds3.jpg'
-import cm4 from '../assets/curious-minds/CuriousMinds6.jpg'
+// Curious Minds photos: every image in assets/curious-minds, in file-name
+// order — add or remove a photo in that folder to change the gallery.
+const cmImages = Object.values(
+  import.meta.glob('../assets/curious-minds/*.{jpg,JPG,jpeg,JPEG,png,PNG,webp}', {
+    eager: true,
+    import: 'default',
+  })
+)
 
-import p28_1 from '../assets/project-28/55417142cbcf287b2301b024cca442a20ec58c4f-1440x1920.jpg'
-import p28_2 from '../assets/project-28/94550dd29dcc54f66b11d6873dae7a78bb1a564e-1440x1080.jpg'
-import p28_3 from '../assets/project-28/c3c5454c616552f7da2baf3b93a863877e59561b-1440x1080.jpg'
-import p28_4 from '../assets/project-28/abf68b75c8299daecf72a3fefb484c7bc9d80fe8-1440x1079.jpg'
-import p28_5 from '../assets/project-28/99928c65609bfb475053f6b6ae515b8c33963d48-1440x1085.jpg'
-import p28_6 from '../assets/project-28/ce118beb948aa593a0e1c6af92831f2533d02d3c-3120x2341.jpg'
-import p28_7 from '../assets/project-28/fd494c168ba8f1e3f1b5b90263ff4a3eaab27516-1200x1598.jpg'
+// Project 28 photos: every image in assets/project-28, in file-name order —
+// add or remove a photo in that folder to change the gallery.
+const p28Images = Object.values(
+  import.meta.glob('../assets/project-28/*.{jpg,JPG,jpeg,JPEG,png,PNG,webp}', {
+    eager: true,
+    import: 'default',
+  })
+)
 
-import cecs1 from '../assets/CECS/c71a5263ba010d9b0de42650f22e16a809d18cf0-1620x1080.jpg'
-import cecs2 from '../assets/CECS/3efe7347a34307866fcf414e3795dfd0e3da04a2-1920x1080.jpg'
-import cecs3 from '../assets/CECS/c8cf21abe68c8b964bd40655950400fdfd2dba82-1280x720.jpg'
-import cecs4 from '../assets/CECS/908e3fe7491656cef7380b51c631a8ab12563cd6-1620x1080.jpg'
+// CECS photos: every image in assets/CECS, in file-name order — add or remove
+// a photo in that folder to change the gallery.
+const cecsImages = Object.values(
+  import.meta.glob('../assets/CECS/*.{jpg,JPG,jpeg,JPEG,png,PNG,webp}', {
+    eager: true,
+    import: 'default',
+  })
+)
 
 // Not eager: the ~40 "other activities" photos are only fetched when that
 // gallery actually renders, not on every visit.
@@ -80,7 +89,7 @@ const details = {
     badge: 'bg-[#1E5AA8]/10 text-[#1E5AA8]',
     tint: 'bg-[#1E5AA8]/[0.07]',
     borderColors: ['#1E5AA8', '#9dc0e8', '#14417a'],
-    images: [cm1, cm2, cm3, cm4],
+    images: cmImages,
     tagline: 'Curiosity fuels education – education opens worlds',
     introParagraphs: [
       'Curiosity is the driving force behind sustainable learning. That is where the Curious Minds initiative comes in: In partnership with local schools, we create inspiring learning environments for children in remote regions of Nepal and strengthen their prospects through quality education.',
@@ -201,7 +210,7 @@ const details = {
     badge: 'bg-[#e20066]/10 text-[#e20066]',
     tint: 'bg-[#e20066]/[0.04]',
     borderColors: ['#e20066', '#f7a8ce', '#a8004c'],
-    images: [p28_1, p28_2, p28_3, p28_4, p28_5, p28_6, p28_7],
+    images: p28Images,
     tagline: 'Menstrual dignity starts with knowledge and confidence',
     introParagraphs: [
       'Despite being a natural part of life, menstruation is still surrounded by myths, stigma, and misinformation in many communities. Limited access to reliable information can affect health, school attendance, confidence, and participation in everyday life.',
@@ -275,7 +284,7 @@ const details = {
     badge: 'bg-[#7047A0]/10 text-[#7047A0]',
     tint: 'bg-[#7047A0]/[0.1]',
     borderColors: ['#7047A0', '#c9b3e3', '#4f3175'],
-    images: [cecs1, cecs2, cecs3, cecs4],
+    images: cecsImages,
     subtitle: 'Child Education and Community Support',
     tagline: 'Every child deserves the chance to build a brighter future',
     introParagraphs: [
