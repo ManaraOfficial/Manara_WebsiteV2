@@ -49,7 +49,7 @@ export default defineConfig({
         background_color: '#ffffff',
         theme_color: '#1E5AA8',
         icons: [
-          { src: '/favicon-256.png', sizes: '256x256', type: 'image/png', purpose: 'any maskable' },
+          { src: '/favicon.png', sizes: '582x582', type: 'image/png', purpose: 'any' },
         ],
       },
     }),
