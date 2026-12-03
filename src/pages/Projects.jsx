@@ -944,7 +944,9 @@ function Projects() {
   const collapsing = useRef(false)
   const [floatVisible, setFloatVisible] = useState(false)
   const picRowRef = useRef(null)
-  const otherImages = useOtherImages(true)
+  // Other Activities photos are hidden for now (see the commented-out
+  // carousels below). Set back to true when they return.
+  const otherImages = useOtherImages(false)
 
   const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -1262,6 +1264,7 @@ function Projects() {
           )}
 
           <OtherActivities withList={false} />
+          {/* Other Activities photos — hidden for now.
           <div ref={picRowRef}>
             <Carousel
               images={otherImages}
@@ -1269,10 +1272,12 @@ function Projects() {
               ringClass="ring-gray-800"
             />
           </div>
+          */}
         </>
       ) : (
         <>
           <OtherActivities withList />
+          {/* Other Activities photos — hidden for now.
           <div ref={picRowRef}>
             <Carousel
               images={otherImages}
@@ -1280,6 +1285,7 @@ function Projects() {
               ringClass="ring-gray-800"
             />
           </div>
+          */}
         </>
       )}
     </div>
