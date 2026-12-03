@@ -3,16 +3,21 @@ import useScrollReveal from '../hooks/useScrollReveal.js'
 import { useLang } from '../i18n/useLang.js'
 import { client } from '../sanity'
 
+// Reports fetching from Sanity is switched off for now — the page shows the
+// "No reports available" message instead. Set to true to load them again.
+const FETCH_REPORTS = true
+
 function Reports() {
   const containerRef = useRef(null)
   const headerRef = useScrollReveal('.reveal')
   const { t } = useLang()
 
   const [reports, setReports] = useState([])
-  const [loading, setLoading] = useState(true)
+  const [loading, setLoading] = useState(FETCH_REPORTS)
   const [downloadingId, setDownloadingId] = useState(null)
 
   useEffect(() => {
+    if (!FETCH_REPORTS) return
     let isMounted = true
 
     const fetchReports = async () => {
