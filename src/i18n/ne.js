@@ -306,15 +306,21 @@ const ne = {
     'Project 28 लाई आफ्नो विद्यालय वा समुदायमा ल्याउन चाहनुहुन्छ? हामीलाई सम्पर्क गर्नुहोस्! सम्भावनाबारे सँगै कुरा गर्न पाउँदा हामीलाई खुसी लाग्नेछ।',
 
   // Project 28 Testimonials
-  'MENSTRUAL DIGNITY': 'महिनावारीमा सम्मान',
-  'For the first time, we could talk openly about menstruation at school without feeling ashamed.':
-    'पहिलो पटक हामीले विद्यालयमा लाज नमानी महिनावारीबारे खुलेर कुरा गर्न पायौं।',
+  'MENSTRUAL CUPS': 'मेन्स्ट्रुअल कप',
+  'Small menstrual cup, big impact – on our health, sanitation, wallet and the environment. Embrace the beginning of using cups!':
+    'सानो मेन्स्ट्रुअल कप, ठूलो प्रभाव — हाम्रो स्वास्थ्य, सरसफाइ, खर्च र वातावरणमा। कप प्रयोग गर्ने सुरुवात गरौं!',
+  Artist: 'कलाकार',
+  'From fear to freedom: the menstruation workshop helped me to see the cup as a friend, not as a fear.':
+    'डरबाट स्वतन्त्रतासम्म: महिनावारी कार्यशालाले मलाई कपलाई डरको रूपमा होइन, साथीको रूपमा हेर्न सिकायो।',
+  'Xavier International College Kathmandu': 'जेभियर इन्टरनेशनल कलेज, काठमाडौं',
+  'MEN AS ALLIES': 'पुरुष पनि साथमा',
+  'Half of the population of the world bleeds, so the males shouldn’t be blind.':
+    'विश्वको आधा जनसंख्याले महिनावारी भोग्छ, त्यसैले पुरुषले पनि यसबाट आँखा चिम्लिनु हुँदैन।',
+  'Founder Principal': 'संस्थापक प्रधानाध्यापक',
+  'United Scholars Academy, Kathmandu': 'युनाइटेड स्कलर्स एकेडेमी, काठमाडौं',
+  'Using a menstrual cup makes me feel free like a bird, I can do whatever I want to do.':
+    'मेन्स्ट्रुअल कप प्रयोग गर्दा म चरीजस्तै स्वतन्त्र महसुस गर्छु, जे गर्न मन लाग्छ त्यही गर्न सक्छु।',
   Student: 'विद्यार्थी',
-  'Project 28 Participant': 'Project 28 सहभागी',
-  'GIRLS IN SCHOOL': 'विद्यालयमा छात्राहरू',
-  'Project 28 gave our girls dignity and confidence — they no longer miss school during their period.':
-    'Project 28 ले हाम्रा छात्राहरूलाई सम्मान र आत्मविश्वास दियो — अब उनीहरू महिनावारीका बेला विद्यालय छुटाउँदैनन्।',
-  'Partner School': 'साझेदार विद्यालय',
  // ---- Projects: CECS ----
   'Child Education and Community Support': 'बाल शिक्षा तथा सामुदायिक सहयोग',
   'Every child deserves the chance to build a brighter future':

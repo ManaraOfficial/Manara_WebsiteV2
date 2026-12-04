@@ -24,6 +24,10 @@ import yumGurungImg from '../assets/testimonials/yum-gurung.png?w=160'
 import dadhiRamPaudelImg from '../assets/testimonials/dadhi-ram-paudel.png?w=160'
 import dhanmanGurungImg from '../assets/testimonials/dhanman-gurung.png?w=160'
 import lutraBdrBaramImg from '../assets/testimonials/lutra-bdr-baram.png?w=160'
+import smritiGhimireImg from '../assets/testimonials/smriti-ghimire.png?w=160'
+import simranJaiswalImg from '../assets/testimonials/simran-jaiswal.png?w=160'
+import hariDevkotaImg from '../assets/testimonials/hari-devkota.png?w=160'
+import bijetaKhadkaImg from '../assets/testimonials/bijeta-khadka.png?w=160'
 
 // Curious Minds photos: every image in assets/curious-minds, in file-name
 // order — add or remove a photo in that folder to change the gallery.
@@ -284,20 +288,40 @@ const details = {
     },
     testimonials: [
       {
-        tag: 'MENSTRUAL DIGNITY',
+        tag: 'MENSTRUAL CUPS',
         quote:
-          'For the first time, we could talk openly about menstruation at school without feeling ashamed.',
-        name: 'Sunita Rai',
-        role: 'Student',
-        detail: 'Project 28 Participant',
+          'Small menstrual cup, big impact – on our health, sanitation, wallet and the environment. Embrace the beginning of using cups!',
+        name: 'Smriti Ghimire',
+        role: 'Artist',
+        detail: 'Xavier International College Kathmandu',
+        photo: smritiGhimireImg,
       },
       {
-        tag: 'GIRLS IN SCHOOL',
+        tag: 'MENSTRUAL CUPS',
         quote:
-          'Project 28 gave our girls dignity and confidence — they no longer miss school during their period.',
-        name: 'Kamala Magar',
-        role: 'Teacher',
-        detail: 'Partner School',
+          'From fear to freedom: the menstruation workshop helped me to see the cup as a friend, not as a fear.',
+        name: 'Simran Jaiswal',
+        role: 'Student',
+        detail: 'Xavier International College Kathmandu',
+        photo: simranJaiswalImg,
+      },
+      {
+        tag: 'MEN AS ALLIES',
+        quote:
+          'Half of the population of the world bleeds, so the males shouldn’t be blind.',
+        name: 'Mr. Hari Devkota',
+        role: 'Founder Principal',
+        detail: 'United Scholars Academy, Kathmandu',
+        photo: hariDevkotaImg,
+      },
+      {
+        tag: 'MENSTRUAL CUPS',
+        quote:
+          'Using a menstrual cup makes me feel free like a bird, I can do whatever I want to do.',
+        name: 'Bijeta Khadka',
+        role: 'Student',
+        detail: 'Xavier International College Kathmandu',
+        photo: bijetaKhadkaImg,
       },
     ],
   },
