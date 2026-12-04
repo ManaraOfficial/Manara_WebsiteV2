@@ -47,9 +47,15 @@ export default defineConfig({
         start_url: '/',
         display: 'standalone',
         background_color: '#ffffff',
-        theme_color: '#1E5AA8',
+        // Manara green, from the logo.
+        theme_color: '#376C38',
+        // Installed-app icons: the Manara mark on white. The maskable one has
+        // extra padding so Android can crop it to a circle or squircle
+        // without cutting into the logo.
         icons: [
-          { src: '/favicon.png', sizes: '582x582', type: 'image/png', purpose: 'any' },
+          { src: '/pwa-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+          { src: '/pwa-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+          { src: '/pwa-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
     }),
