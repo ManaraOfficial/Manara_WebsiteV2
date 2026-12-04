@@ -4,9 +4,9 @@ import { useNavigate } from 'react-router-dom'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import {
+  FaCheckCircle,
   FaUserCircle,
   FaStar,
-  FaCheckCircle,
   FaQuoteLeft,
   FaChevronLeft,
   FaChevronRight,
@@ -20,14 +20,14 @@ import useScrollReveal from '../hooks/useScrollReveal.js'
 import { useLang } from '../i18n/useLang.js'
 
 // Testimonial portraits — small, so request a small file.
-import yumGurungImg from '../assets/testimonials/yum-gurung.png?w=160'
-import dadhiRamPaudelImg from '../assets/testimonials/dadhi-ram-paudel.png?w=160'
-import dhanmanGurungImg from '../assets/testimonials/dhanman-gurung.png?w=160'
-import lutraBdrBaramImg from '../assets/testimonials/lutra-bdr-baram.png?w=160'
-import smritiGhimireImg from '../assets/testimonials/smriti-ghimire.png?w=160'
-import simranJaiswalImg from '../assets/testimonials/simran-jaiswal.png?w=160'
-import hariDevkotaImg from '../assets/testimonials/hari-devkota.png?w=160'
-import bijetaKhadkaImg from '../assets/testimonials/bijeta-khadka.png?w=160'
+import yumGurungImg from '../assets/testimonials/yum-gurung.png?w=240'
+import dadhiRamPaudelImg from '../assets/testimonials/dadhi-ram-paudel.png?w=240'
+import dhanmanGurungImg from '../assets/testimonials/dhanman-gurung.png?w=240'
+import lutraBdrBaramImg from '../assets/testimonials/lutra-bdr-baram.png?w=240'
+import smritiGhimireImg from '../assets/testimonials/smriti-ghimire.png?w=240'
+import simranJaiswalImg from '../assets/testimonials/simran-jaiswal.png?w=240'
+import hariDevkotaImg from '../assets/testimonials/hari-devkota.png?w=240'
+import bijetaKhadkaImg from '../assets/testimonials/bijeta-khadka.png?w=240'
 
 // Curious Minds photos: every image in assets/curious-minds, in file-name
 // order — add or remove a photo in that folder to change the gallery.
@@ -749,94 +749,69 @@ function ProjectCallToAction({ detail }) {
   )
 }
 
+// Minimal testimonial: stars and category on top, a small quote mark in the
+// project colour, the words, then the person. No decorative borders.
 function TestimonialCard({ t: item, detail }) {
   const { t } = useLang()
+  const accent = detail.borderColors?.[0] || '#6b7280'
   return (
-    <div className="group relative h-full rounded-2xl [transition:translate_1s_ease-out] [will-change:translate] hover:-translate-y-2">
-      <span
-        className="glacier-border"
-        aria-hidden="true"
-        style={
-          detail.borderColors
-            ? {
-                '--bd-a': detail.borderColors[0],
-                '--bd-b': detail.borderColors[1],
-                '--bd-c': detail.borderColors[2],
-              }
-            : undefined
-        }
-      />
-      <div className="relative flex h-full flex-col rounded-2xl bg-white p-8 sm:p-9 shadow-sm ring-1 ring-gray-200 [transition:box-shadow_1s_ease] group-hover:shadow-lg group-hover:shadow-gray-200/70">
-        <div className="flex items-start justify-between gap-3">
-          <div className={`flex gap-1 ${detail.text || 'text-amber-500'}`} aria-hidden="true">
-            {Array.from({ length: 5 }).map((_, s) => (
-              <FaStar key={s} size={17} />
-            ))}
-          </div>
-          {item.tag && (
-            <span
-              className={`rounded-full px-3 py-1 text-[11px] font-bold tracking-wide ${
-                detail.badge || 'bg-gray-100 text-gray-600'
-              }`}
-            >
-              {t(item.tag)}
-            </span>
-          )}
+    <figure className="flex h-full flex-col rounded-2xl border border-gray-200 bg-white p-6 sm:p-7 transition-shadow duration-300 hover:shadow-md">
+      <div className="flex items-center justify-between gap-3">
+        <div className="flex gap-0.5" style={{ color: accent }} aria-hidden="true">
+          {Array.from({ length: 5 }).map((_, s) => (
+            <FaStar key={s} size={13} />
+          ))}
         </div>
-
-        <FaQuoteLeft
-          className={`mt-5 opacity-30 transition-opacity duration-300 group-hover:opacity-60 ${
-            detail.text || 'text-amber-500'
-          }`}
-          size={20}
-          aria-hidden="true"
-        />
-        <blockquote className="mt-3 flex-1 text-base sm:text-lg italic leading-relaxed text-gray-600">
-          {t(item.quote)}
-        </blockquote>
-
-        <hr className="my-6 border-gray-200" />
-
-        <footer className="flex items-center gap-4">
-          <span className="relative shrink-0">
-            {item.photo ? (
-              <img
-                src={item.photo}
-                alt={item.name}
-                width="48"
-                height="48"
-                loading="lazy"
-                className="h-12 w-12 rounded-full object-cover ring-2 ring-white shadow-sm"
-              />
-            ) : (
-              <FaUserCircle
-                className={`${detail.text || 'text-gray-300'}`}
-                size={48}
-                aria-hidden="true"
-              />
-            )}
-            <FaCheckCircle
-              className={`absolute -bottom-0.5 -right-0.5 rounded-full bg-white ${
-                detail.text || 'text-gray-400'
-              }`}
-              size={16}
-              aria-hidden="true"
-            />
+        {item.tag && (
+          <span
+            className="rounded-full px-2.5 py-0.5 text-[10px] font-bold tracking-wide"
+            style={{ color: accent, backgroundColor: `${accent}14` }}
+          >
+            {t(item.tag)}
           </span>
-          <div>
-            <div className="text-base font-bold text-gray-800">{item.name}</div>
-            <div className={`text-sm font-semibold ${detail.text || 'text-gray-500'}`}>
-              {t(item.role)}
-            </div>
-            {item.detail && <div className="text-xs text-gray-500">{t(item.detail)}</div>}
-          </div>
-        </footer>
+        )}
       </div>
-    </div>
+      <FaQuoteLeft className="mt-3" size={18} style={{ color: accent }} aria-hidden="true" />
+      <blockquote className="mt-2.5 flex-1 text-[15px] leading-relaxed text-gray-700 sm:text-base">
+        {t(item.quote)}
+      </blockquote>
+      <figcaption className="mt-4 flex items-center gap-3.5 border-t border-gray-100 pt-4">
+        <span className="relative shrink-0">
+          {item.photo ? (
+            <img
+              src={item.photo}
+              alt={item.name}
+              width="56"
+              height="56"
+              loading="lazy"
+              className="h-14 w-14 rounded-full object-cover"
+            />
+          ) : (
+            <FaUserCircle className="text-gray-300" size={56} aria-hidden="true" />
+          )}
+          {/* Verified tick in the project colour. */}
+          <FaCheckCircle
+            className="absolute -bottom-0.5 -right-0.5 rounded-full bg-white"
+            style={{ color: accent }}
+            size={17}
+            aria-hidden="true"
+          />
+        </span>
+        <div className="min-w-0">
+          <div className="text-sm font-semibold text-gray-900">{item.name}</div>
+          <div className="text-xs text-gray-500">
+            {t(item.role)}
+            {item.detail && <> · {t(item.detail)}</>}
+          </div>
+        </div>
+      </figcaption>
+    </figure>
   )
 }
 
-const AUTOPLAY_MS = 5000
+const AUTOPLAY_MS = 7000
+const FADE_MS = 800
+const STAGGER_MS = 500 // second card starts fading in this long after the first
 
 function useItemsPerView() {
   const [n, setN] = useState(1)
@@ -857,13 +832,30 @@ function Testimonials({ detail }) {
   const { t } = useLang()
   const items = detail.testimonials
   const perView = useItemsPerView()
-  const pages = Math.max(1, items.length - perView + 1)
+  // Whole pages of cards (2 side by side on wider screens, 1 on phones).
+  const pages = Math.max(1, Math.ceil(items.length / perView))
   const [rawPage, setRawPage] = useState(0)
   const [playing, setPlaying] = useState(true)
   const [hovering, setHovering] = useState(false)
 
   const page = Math.min(rawPage, pages - 1)
   const setPage = setRawPage
+
+  // Cross-fade between pages: fade the current cards out, swap in the next
+  // ones while invisible, then fade them in.
+  const [shownPage, setShownPage] = useState(page)
+  const [faded, setFaded] = useState(false)
+  useEffect(() => {
+    if (page === shownPage) return
+    setFaded(true)
+    const id = setTimeout(() => {
+      setShownPage(page)
+      setFaded(false)
+    }, FADE_MS)
+    return () => clearTimeout(id)
+  }, [page, shownPage])
+  const start = Math.min(shownPage, pages - 1) * perView
+  const visible = items.slice(start, start + perView)
 
   useEffect(() => {
     if (!playing || hovering || pages <= 1) return
@@ -886,15 +878,22 @@ function Testimonials({ detail }) {
           onMouseEnter={() => setHovering(true)}
           onMouseLeave={() => setHovering(false)}
         >
+          {/* Both cards fade out together; then they fade back in one after
+              the other — first card, then the second. */}
           <div
-            className="flex transition-transform duration-500 ease-out"
-            style={{ transform: `translateX(-${page * (100 / perView)}%)` }}
+            className="grid gap-6"
+            style={{ gridTemplateColumns: `repeat(${perView}, minmax(0, 1fr))` }}
           >
-            {items.map((item, i) => (
+            {visible.map((item, i) => (
+              // Keyed by slot, not person, so the same element fades back in
+              // with the new content.
               <div
                 key={i}
-                className="shrink-0 px-3 first:pl-0 last:pr-0"
-                style={{ width: `${100 / perView}%` }}
+                className={`transition-opacity ease-in-out ${faded ? 'opacity-0' : 'opacity-100'}`}
+                style={{
+                  transitionDuration: `${FADE_MS}ms`,
+                  transitionDelay: faded ? '0ms' : `${i * STAGGER_MS}ms`,
+                }}
               >
                 <TestimonialCard t={item} detail={detail} />
               </div>
