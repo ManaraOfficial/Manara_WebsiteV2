@@ -220,7 +220,35 @@ label[for] {
   opacity: 1;
 }
 
+/* Letters split out by WaveText.jsx. */
+.wave-char {
+  display: inline-block;
+}
+
+/* Tagline (Tagline.jsx): a slow, gentle wave that keeps rolling through the
+   text. Each letter lifts briefly (~1.4s) at the start of a 15s cycle, its
+   start offset by its position, so the crest travels from the first word to
+   the last (~7.5s), then everything rests for ~6s before the next wave.
+   Small lift so it stays easy to read. */
+@keyframes wave-loop {
+  0%,
+  9%,
+  100% {
+    transform: translateY(0);
+  }
+  4.5% {
+    transform: translateY(-0.18em);
+  }
+}
+.wave-loop .wave-char {
+  animation: wave-loop 15s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 55ms);
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .wave-loop .wave-char {
+    animation: none;
+  }
   .group:hover .glacier-border,
   .group:focus-within .glacier-border {
     animation: none;
