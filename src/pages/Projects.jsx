@@ -22,6 +22,8 @@ import { useLang } from '../i18n/useLang.js'
 // Testimonial portraits — small, so request a small file.
 import yumGurungImg from '../assets/testimonials/yum-gurung.png?w=160'
 import dadhiRamPaudelImg from '../assets/testimonials/dadhi-ram-paudel.png?w=160'
+import dhanmanGurungImg from '../assets/testimonials/dhanman-gurung.png?w=160'
+import lutraBdrBaramImg from '../assets/testimonials/lutra-bdr-baram.png?w=160'
 
 // Curious Minds photos: every image in assets/curious-minds, in file-name
 // order — add or remove a photo in that folder to change the gallery.
@@ -204,6 +206,24 @@ const details = {
         role: 'Principal',
         detail: 'Panchakanya Secondary School, Jirauna, Chitwan',
         photo: dadhiRamPaudelImg,
+      },
+      {
+        tag: 'RURAL SCHOOLS',
+        quote:
+          'Our rural school has long struggled with a lack of qualified human resources. However, this training and these devices have been a tremendous help, bridging gaps in learning and enhancing our educational experience.',
+        name: 'Dhanman Gurung',
+        role: 'Head Teacher',
+        detail: 'Shree Manjushree Secondary School, Dharche RM, Kasigaun, Gorkha',
+        photo: dhanmanGurungImg,
+      },
+      {
+        tag: 'SAVING TIME & MONEY',
+        quote:
+          'The training sessions and devices have helped us save both time and money while achieving remarkable learning outcomes.',
+        name: 'Lutra Bdr Baram',
+        role: 'SMC Chairman',
+        detail: 'Shree Nilkantha Basic School, Aarugha RM, Ghungu, Thumi',
+        photo: lutraBdrBaramImg,
       },
     ],
   },

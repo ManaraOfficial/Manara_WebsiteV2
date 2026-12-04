@@ -257,6 +257,18 @@ const ne = {
   'MODERN TEACHING': 'आधुनिक शिक्षण',
   'Seeing our students learn visually and practically instead of just memorizing textbooks is the biggest change we have witnessed in our school.':
     'विद्यार्थीहरूले पाठ्यपुस्तक घोक्नुको सट्टा देखेर र व्यवहारमै गरेर सिकेको देख्नु नै हाम्रो विद्यालयमा आएको सबैभन्दा ठूलो परिवर्तन हो।',
+  'RURAL SCHOOLS': 'ग्रामीण विद्यालय',
+  'Our rural school has long struggled with a lack of qualified human resources. However, this training and these devices have been a tremendous help, bridging gaps in learning and enhancing our educational experience.':
+    'हाम्रो ग्रामीण विद्यालयले लामो समयदेखि योग्य जनशक्तिको अभाव झेल्दै आएको थियो। तर यो तालिम र यी उपकरणहरूले निकै ठूलो सहयोग गरेका छन् — सिकाइका कमी पूरा गर्दै हाम्रो शैक्षिक अनुभवलाई अझ समृद्ध बनाएका छन्।',
+  'Head Teacher': 'प्रधानाध्यापक',
+  'Shree Manjushree Secondary School, Dharche RM, Kasigaun, Gorkha':
+    'श्री मञ्जुश्री माध्यमिक विद्यालय, धार्चे गाउँपालिका, कसीगाउँ, गोरखा',
+  'SAVING TIME & MONEY': 'समय र पैसाको बचत',
+  'The training sessions and devices have helped us save both time and money while achieving remarkable learning outcomes.':
+    'तालिम र उपकरणहरूले हामीलाई समय र पैसा दुवै बचत गर्न मद्दत गरेका छन्, साथै सिकाइमा उल्लेखनीय नतिजा पनि ल्याएका छन्।',
+  'SMC Chairman': 'विद्यालय व्यवस्थापन समितिका अध्यक्ष',
+  'Shree Nilkantha Basic School, Aarugha RM, Ghungu, Thumi':
+    'श्री नीलकण्ठ आधारभूत विद्यालय, आरुघाट गाउँपालिका, घुङ्गु, थुमी',
 
 // ---- Projects: Project 28 ----
   'Menstrual dignity starts with knowledge and confidence':
