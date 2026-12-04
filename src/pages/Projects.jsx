@@ -426,21 +426,31 @@ const details = {
       ],
     },
     testimonials: [
+      // Sample quotes (names are placeholders) — replace with real quotes
+      // from local leaders, as done for Curious Minds and Project 28.
       {
-        tag: 'ACCESS TO EDUCATION',
+        tag: 'COMMUNITY PARTNERSHIP',
         quote:
-          'Thanks to my sponsor, I can go to school every day instead of working to support my family.',
-        name: 'Nima Gurung',
-        role: 'Sponsored Child',
+          'CECS works hand in hand with our community. Families, schools and local leaders now plan together for every child’s education.',
+        name: 'Pasang Lama',
+        role: 'Ward Chairperson',
         detail: 'Manaslu Region',
       },
       {
-        tag: 'ENDING EARLY MARRIAGE',
+        tag: 'SCHOOL & COMMUNITY',
         quote:
-          'Sponsorship changed our village — more children are staying in school instead of being married early.',
-        name: 'Dawa Tamang',
-        role: 'Community Member',
-        detail: 'Manaslu Region',
+          'As a school management committee, we see children attending more regularly and parents taking an active part in school life.',
+        name: 'Karma Gurung',
+        role: 'SMC Chairperson',
+        detail: 'Partner School, Manaslu Region',
+      },
+      {
+        tag: 'QUALITY LEARNING',
+        quote:
+          'With steady support for our students, our classrooms are fuller and our teachers can focus on quality learning.',
+        name: 'Tsering Dolma',
+        role: 'Head Teacher',
+        detail: 'Partner School, Manaslu Region',
       },
     ],
   },

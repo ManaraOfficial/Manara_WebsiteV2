@@ -377,15 +377,19 @@ const ne = {
     'प्रायोजनका लागि ठाउँ खाली भएमा स्थानीय आवश्यकता र तोकिएको छनोट मापदण्ड हेरेर नयाँ बालबालिकालाई समावेश गर्न सकिन्छ। अहिले भने सबै ठाउँ भरिइसकेका छन्। त्यसैले हाल कुनै प्रतीक्षा सूची वा आवेदन प्रक्रिया छैन।',
 
   // CECS Testimonials
-  'ACCESS TO EDUCATION': 'शिक्षामा पहुँच',
-  'Thanks to my sponsor, I can go to school every day instead of working to support my family.':
-    'मेरा प्रायोजकको सहयोगले गर्दा अब मैले परिवार पाल्न काम गर्नु पर्दैन। म हरेक दिन विद्यालय जान पाउँछु।',
-  'Sponsored Child': 'प्रायोजित बालबालिका',
+  'COMMUNITY PARTNERSHIP': 'सामुदायिक साझेदारी',
+  'CECS works hand in hand with our community. Families, schools and local leaders now plan together for every child’s education.':
+    'CECS हाम्रो समुदायसँग हातेमालो गरेर काम गर्छ। अहिले परिवार, विद्यालय र स्थानीय अगुवाहरू मिलेर हरेक बालबालिकाको शिक्षाको योजना बनाउँछन्।',
+  'Ward Chairperson': 'वडाध्यक्ष',
   'Manaslu Region': 'मनास्लु क्षेत्र',
-  'ENDING EARLY MARRIAGE': 'बालविवाहको अन्त्य',
-  'Sponsorship changed our village — more children are staying in school instead of being married early.':
-    'प्रायोजनले हाम्रो गाउँ नै बदलिदियो — अब धेरै बालबालिका सानैमा बिहे गर्नुको सट्टा विद्यालयमै पढिरहेका छन्।',
-  'Community Member': 'समुदायका सदस्य',
+  'SCHOOL & COMMUNITY': 'विद्यालय र समुदाय',
+  'As a school management committee, we see children attending more regularly and parents taking an active part in school life.':
+    'विद्यालय व्यवस्थापन समितिका रूपमा हामीले बालबालिका नियमित विद्यालय आएको र अभिभावकले विद्यालयका काममा सक्रिय सहभागिता जनाएको देखेका छौं।',
+  'SMC Chairperson': 'विद्यालय व्यवस्थापन समितिका अध्यक्ष',
+  'Partner School, Manaslu Region': 'साझेदार विद्यालय, मनास्लु क्षेत्र',
+  'QUALITY LEARNING': 'गुणस्तरीय सिकाइ',
+  'With steady support for our students, our classrooms are fuller and our teachers can focus on quality learning.':
+    'विद्यार्थीहरूलाई निरन्तर सहयोग मिलेकाले हाम्रा कक्षाकोठा भरिएका छन् र शिक्षकहरूले गुणस्तरीय सिकाइमा ध्यान दिन पाएका छन्।',
 
   // ---- Projects: testimonials + carousel controls ----
   'What People Say': 'मानिसहरूको भनाइ',
