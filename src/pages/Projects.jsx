@@ -25,9 +25,7 @@ import dadhiRamPaudelImg from '../assets/testimonials/dadhi-ram-paudel.png?w=240
 import dhanmanGurungImg from '../assets/testimonials/dhanman-gurung.png?w=240'
 import lutraBdrBaramImg from '../assets/testimonials/lutra-bdr-baram.png?w=240'
 import smritiGhimireImg from '../assets/testimonials/smriti-ghimire.png?w=240'
-import simranJaiswalImg from '../assets/testimonials/simran-jaiswal.png?w=240'
 import hariDevkotaImg from '../assets/testimonials/hari-devkota.png?w=240'
-import bijetaKhadkaImg from '../assets/testimonials/bijeta-khadka.png?w=240'
 import bindyaRaiImg from '../assets/testimonials/bindya-rai.png?w=240'
 import pasangLhamuSherpaImg from '../assets/testimonials/pasang-lhamu-sherpa.png?w=240'
 
@@ -317,15 +315,6 @@ const details = {
         photo: smritiGhimireImg,
       },
       {
-        tag: 'MENSTRUAL CUPS',
-        quote:
-          'From fear to freedom: the menstruation workshop helped me to see the cup as a friend, not as a fear.',
-        name: 'Simran Jaiswal',
-        role: 'Student',
-        detail: 'Xavier International College Kathmandu',
-        photo: simranJaiswalImg,
-      },
-      {
         tag: 'MEN AS ALLIES',
         quote:
           'Half of the population of the world bleeds, so the males shouldn’t be blind.',
@@ -333,15 +322,6 @@ const details = {
         role: 'Founder Principal',
         detail: 'United Scholars Academy, Kathmandu',
         photo: hariDevkotaImg,
-      },
-      {
-        tag: 'MENSTRUAL CUPS',
-        quote:
-          'Using a menstrual cup makes me feel free like a bird, I can do whatever I want to do.',
-        name: 'Bijeta Khadka',
-        role: 'Student',
-        detail: 'Xavier International College Kathmandu',
-        photo: bijetaKhadkaImg,
       },
     ],
   },

@@ -319,16 +319,12 @@ const ne = {
   'Small menstrual cup, big impact – on our health, sanitation, wallet and the environment. Embrace the beginning of using cups!':
     'सानो मेन्स्ट्रुअल कप, ठूलो प्रभाव — हाम्रो स्वास्थ्य, सरसफाइ, खर्च र वातावरणमा। कप प्रयोग गर्ने सुरुवात गरौं!',
   Artist: 'कलाकार',
-  'From fear to freedom: the menstruation workshop helped me to see the cup as a friend, not as a fear.':
-    'डरबाट स्वतन्त्रतासम्म: महिनावारी कार्यशालाले मलाई कपलाई डरको रूपमा होइन, साथीको रूपमा हेर्न सिकायो।',
   'Xavier International College Kathmandu': 'जेभियर इन्टरनेशनल कलेज, काठमाडौं',
   'MEN AS ALLIES': 'पुरुष पनि साथमा',
   'Half of the population of the world bleeds, so the males shouldn’t be blind.':
     'विश्वको आधा जनसंख्याले महिनावारी भोग्छ, त्यसैले पुरुषले पनि यसबाट आँखा चिम्लिनु हुँदैन।',
   'Founder Principal': 'संस्थापक प्रधानाध्यापक',
   'United Scholars Academy, Kathmandu': 'युनाइटेड स्कलर्स एकेडेमी, काठमाडौं',
-  'Using a menstrual cup makes me feel free like a bird, I can do whatever I want to do.':
-    'मेन्स्ट्रुअल कप प्रयोग गर्दा म चरीजस्तै स्वतन्त्र महसुस गर्छु, जे गर्न मन लाग्छ त्यही गर्न सक्छु।',
   Student: 'विद्यार्थी',
  // ---- Projects: CECS ----
   'Child Education and Community Support': 'बाल शिक्षा तथा सामुदायिक सहयोग',
