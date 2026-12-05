@@ -830,8 +830,9 @@ function TestimonialCard({ t: item, detail }) {
 }
 
 const AUTOPLAY_MS = 7000
-const FADE_MS = 800
-const STAGGER_MS = 500 // second card starts fading in this long after the first
+const FADE_MS = 1100
+const STAGGER_MS = 180 // second card follows the first by this much
+const EASE = 'cubic-bezier(0.4, 0, 0.2, 1)'
 
 function useItemsPerView() {
   const [n, setN] = useState(1)
@@ -861,21 +862,12 @@ function Testimonials({ detail }) {
   const page = Math.min(rawPage, pages - 1)
   const setPage = setRawPage
 
-  // Cross-fade between pages: fade the current cards out, swap in the next
-  // ones while invisible, then fade them in.
-  const [shownPage, setShownPage] = useState(page)
-  const [faded, setFaded] = useState(false)
-  useEffect(() => {
-    if (page === shownPage) return
-    setFaded(true)
-    const id = setTimeout(() => {
-      setShownPage(page)
-      setFaded(false)
-    }, FADE_MS)
-    return () => clearTimeout(id)
-  }, [page, shownPage])
-  const start = Math.min(shownPage, pages - 1) * perView
-  const visible = items.slice(start, start + perView)
+  // Every page is rendered, stacked in the same grid cell. The box takes the
+  // height of the tallest page, so nothing jumps when pages change, and the
+  // outgoing and incoming cards cross-fade at the same time.
+  const pageItems = Array.from({ length: pages }, (_, i) =>
+    items.slice(i * perView, i * perView + perView),
+  )
 
   useEffect(() => {
     if (!playing || hovering || pages <= 1) return
@@ -898,26 +890,37 @@ function Testimonials({ detail }) {
           onMouseEnter={() => setHovering(true)}
           onMouseLeave={() => setHovering(false)}
         >
-          {/* Both cards fade out together; then they fade back in one after
-              the other — first card, then the second. */}
-          <div
-            className="grid gap-6"
-            style={{ gridTemplateColumns: `repeat(${perView}, minmax(0, 1fr))` }}
-          >
-            {visible.map((item, i) => (
-              // Keyed by slot, not person, so the same element fades back in
-              // with the new content.
-              <div
-                key={i}
-                className={`transition-opacity ease-in-out ${faded ? 'opacity-0' : 'opacity-100'}`}
-                style={{
-                  transitionDuration: `${FADE_MS}ms`,
-                  transitionDelay: faded ? '0ms' : `${i * STAGGER_MS}ms`,
-                }}
-              >
-                <TestimonialCard t={item} detail={detail} />
-              </div>
-            ))}
+          <div className="grid">
+            {pageItems.map((group, pi) => {
+              const active = pi === page
+              return (
+                <div
+                  key={pi}
+                  className={`grid gap-6 [grid-area:1/1] ${active ? '' : 'pointer-events-none'}`}
+                  style={{ gridTemplateColumns: `repeat(${perView}, minmax(0, 1fr))` }}
+                  aria-hidden={active ? undefined : 'true'}
+                  inert={active ? undefined : true}
+                >
+                  {group.map((item, i) => (
+                    <div
+                      key={item.name}
+                      className="transition-[opacity,transform] motion-reduce:transition-none motion-reduce:transform-none"
+                      style={{
+                        opacity: active ? 1 : 0,
+                        transform: active ? 'translateY(0)' : 'translateY(8px)',
+                        transitionDuration: `${FADE_MS}ms`,
+                        transitionTimingFunction: EASE,
+                        // Incoming cards follow one another; outgoing ones
+                        // leave together.
+                        transitionDelay: active ? `${i * STAGGER_MS}ms` : '0ms',
+                      }}
+                    >
+                      <TestimonialCard t={item} detail={detail} />
+                    </div>
+                  ))}
+                </div>
+              )
+            })}
           </div>
         </div>
 
