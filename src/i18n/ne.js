@@ -306,6 +306,15 @@ const ne = {
     'Project 28 लाई आफ्नो विद्यालय वा समुदायमा ल्याउन चाहनुहुन्छ? हामीलाई सम्पर्क गर्नुहोस्! सम्भावनाबारे सँगै कुरा गर्न पाउँदा हामीलाई खुसी लाग्नेछ।',
 
   // Project 28 Testimonials
+  'MENSTRUAL HEALTH': 'महिनावारी स्वास्थ्य',
+  Chairperson: 'अध्यक्ष',
+  'The workshop helped us understand that menstruation is a natural process – nothing to hide or feel ashamed of. We also need to educate our children so that they can better understand menstruation.':
+    'कार्यशालाले हामीलाई महिनावारी एक प्राकृतिक प्रक्रिया हो — लुकाउनुपर्ने वा लाज मान्नुपर्ने कुरा होइन भन्ने बुझ्न मद्दत गर्‍यो। हाम्रा बालबालिकाले पनि महिनावारीलाई राम्ररी बुझ्न सकून् भनेर हामीले उनीहरूलाई पनि सिकाउनुपर्छ।',
+  'Mahendra Jyoti Secondary School, Chaurikharka, Khumbu': 'महेन्द्र ज्योति माध्यमिक विद्यालय, चौरीखर्क, खुम्बु',
+  'Menstrual health is closely connected to pregnancy and the process of giving birth, so women need proper knowledge and awareness about it.':
+    'महिनावारी स्वास्थ्य गर्भावस्था र बच्चा जन्माउने प्रक्रियासँग नजिकबाट जोडिएको छ, त्यसैले महिलालाई यसबारे उचित ज्ञान र चेतना चाहिन्छ।',
+  'Lukla Women’s Association and Pasang Lhamu Rural Municipality Women’s Association':
+    'लुक्ला महिला संघ तथा पासाङल्हामु गाउँपालिका महिला संघ',
   'MENSTRUAL CUPS': 'मेन्स्ट्रुअल कप',
   'Small menstrual cup, big impact – on our health, sanitation, wallet and the environment. Embrace the beginning of using cups!':
     'सानो मेन्स्ट्रुअल कप, ठूलो प्रभाव — हाम्रो स्वास्थ्य, सरसफाइ, खर्च र वातावरणमा। कप प्रयोग गर्ने सुरुवात गरौं!',

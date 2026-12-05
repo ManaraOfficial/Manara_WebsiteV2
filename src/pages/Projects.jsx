@@ -28,6 +28,8 @@ import smritiGhimireImg from '../assets/testimonials/smriti-ghimire.png?w=240'
 import simranJaiswalImg from '../assets/testimonials/simran-jaiswal.png?w=240'
 import hariDevkotaImg from '../assets/testimonials/hari-devkota.png?w=240'
 import bijetaKhadkaImg from '../assets/testimonials/bijeta-khadka.png?w=240'
+import bindyaRaiImg from '../assets/testimonials/bindya-rai.png?w=240'
+import pasangLhamuSherpaImg from '../assets/testimonials/pasang-lhamu-sherpa.png?w=240'
 
 // Curious Minds photos: every image in assets/curious-minds, in file-name
 // order — add or remove a photo in that folder to change the gallery.
@@ -287,6 +289,24 @@ const details = {
       ],
     },
     testimonials: [
+      {
+        tag: 'MENSTRUAL HEALTH',
+        quote:
+          'The workshop helped us understand that menstruation is a natural process – nothing to hide or feel ashamed of. We also need to educate our children so that they can better understand menstruation.',
+        name: 'Bindya Rai',
+        role: 'Teacher',
+        detail: 'Mahendra Jyoti Secondary School, Chaurikharka, Khumbu',
+        photo: bindyaRaiImg,
+      },
+      {
+        tag: 'MENSTRUAL HEALTH',
+        quote:
+          'Menstrual health is closely connected to pregnancy and the process of giving birth, so women need proper knowledge and awareness about it.',
+        name: 'Pasang Lhamu Sherpa',
+        role: 'Chairperson',
+        detail: 'Lukla Women’s Association and Pasang Lhamu Rural Municipality Women’s Association',
+        photo: pasangLhamuSherpaImg,
+      },
       {
         tag: 'MENSTRUAL CUPS',
         quote:
