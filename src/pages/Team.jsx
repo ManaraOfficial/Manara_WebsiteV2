@@ -4,10 +4,9 @@ import { FaEnvelope, FaGlobe, FaPhoneAlt, FaUser, FaWhatsapp } from 'react-icons
 import SubTabs from '../components/SubTabs.jsx'
 import BlurImage from '../components/BlurImage.jsx'
 import { useLang } from '../i18n/useLang.js'
-import ridamImg from '../assets/ridam.jpg'
-import ridamAdminImg from '../assets/ridam.jpeg' // his earlier photo, used on the Administration tab
-import anjuImg from '../assets/anju.png'
-import rajeshImg from '../assets/rajesh.jpeg'
+import ridamImg from '../assets/team-ridam.jpg'
+import rajeshImg from '../assets/team-rajesh-classroom.jpg'
+import ridamAdminImg from '../assets/ridam.jpeg' // used on the Administration tab
 
 // Every team card has a mail icon that opens an email to this inbox.
 const TEAM_EMAIL = 'info@manara.org.np'
@@ -47,7 +46,6 @@ const panels = {
       },
       {
         name: 'Anju Devkota',
-        image: anjuImg,
         category: 'Project 28',
         role: 'Project 28 Coordinator',
         project: 'project-28',
