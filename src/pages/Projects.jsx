@@ -1273,17 +1273,19 @@ function Projects() {
           {expanded && (
             <div ref={moreRef} id={`more-${active}`} className={currentDetail.tint}>
               <div ref={moreInnerRef}>
-                {/* Photos first, so the real work shows before the long text. */}
-                <div className="pt-6 sm:pt-8">
-                  <Carousel
-                    images={currentDetail.images}
-                    alt={currentDetail.short}
-                    ringClass={currentDetail.ring}
-                  />
-                </div>
                 {currentDetail.sections && <ProjectSections detail={currentDetail} />}
                 <ProjectCallToAction detail={currentDetail} />
                 {currentDetail.testimonials && <Testimonials detail={currentDetail} />}
+                {/* Photos last, after the project information. */}
+                {currentDetail.images?.length > 0 && (
+                  <div className="pb-4">
+                    <Carousel
+                      images={currentDetail.images}
+                      alt={currentDetail.short}
+                      ringClass={currentDetail.ring}
+                    />
+                  </div>
+                )}
                 <div ref={showLessRowRef} className="flex justify-center px-6 pb-12 pt-2">
                   <button
                     type="button"
