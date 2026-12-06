@@ -5,7 +5,7 @@ import SubTabs from '../components/SubTabs.jsx'
 import BlurImage from '../components/BlurImage.jsx'
 import { useLang } from '../i18n/useLang.js'
 import ridamImg from '../assets/team-ridam.jpg'
-import anjuImg from '../assets/team-anju.jpg'
+import anjuImg from '../assets/team-anju-cup-v2.jpg'
 import rajeshImg from '../assets/team-rajesh-classroom.jpg'
 import ridamAdminImg from '../assets/ridam.jpeg' // used on the Administration tab
 
