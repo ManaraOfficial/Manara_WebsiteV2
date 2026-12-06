@@ -427,9 +427,10 @@ const details = {
         'As sponsorship places become available, new beneficiaries may be considered based on local needs assessments and established selection criteria. Currently, all available sponsorship places are allocated, and there is no waiting list or application process.',
       ],
     },
-    testimonials: [
-      // Sample quotes (names are placeholders) — replace with real quotes
-      // from local leaders, as done for Curious Minds and Project 28.
+    // "What people say" is hidden for CECS for now: these are sample quotes
+    // with placeholder names. Uncomment once real quotes from local leaders
+    // are in, as done for Curious Minds and Project 28.
+    /* testimonials: [
       {
         tag: 'COMMUNITY PARTNERSHIP',
         quote:
@@ -454,7 +455,7 @@ const details = {
         role: 'Head Teacher',
         detail: 'Partner School, Manaslu Region',
       },
-    ],
+    ], */
   },
 }
 
