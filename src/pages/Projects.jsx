@@ -48,7 +48,9 @@ const p28Images = Object.values(
 )
 
 // CECS photos: every image in assets/CECS, in file-name order — add or remove
-// a photo in that folder to change the gallery.
+// a photo in that folder to change the gallery. Empty for now: the photos of
+// sponsored children were taken out, and the gallery is hidden until new
+// (non-child) photos are added.
 const cecsImages = Object.values(
   import.meta.glob('../assets/CECS/*.{jpg,JPG,jpeg,JPEG,png,PNG,webp}', {
     eager: true,
