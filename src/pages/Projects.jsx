@@ -517,14 +517,6 @@ function CheckList({ items, detail, className = '' }) {
   )
 }
 
-// Spotlight that follows the pointer across a project card: store the
-// pointer position (relative to the card) for the CSS in .project-card.
-function trackSpotlight(e) {
-  const rect = e.currentTarget.getBoundingClientRect()
-  e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`)
-  e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`)
-}
-
 function ProjectSections({ detail }) {
   const ref = useScrollReveal('.reveal')
   const { t } = useLang()
@@ -550,9 +542,9 @@ function ProjectSections({ detail }) {
       gsap.utils.toArray('.step-dot').forEach((dot) => {
         ScrollTrigger.create({ trigger: dot, start: 'top 72%', toggleClass: 'is-active' })
       })
-      // Box grids (Curious Minds' "What is expected…"): each row of boxes rises
-      // and fades in, one box after the other, as that row scrolls into view —
-      // not all at once with the card, so the reveal is actually seen.
+      // The "What is expected…" list (Curious Minds): each item rises
+      // and fades in, one after the other, as it scrolls into view —
+      // not all at once with the section, so the reveal is actually seen.
       const gridBoxes = gsap.utils.toArray('[data-reveal-grid] > *')
       if (gridBoxes.length) {
         gsap.set(gridBoxes, { opacity: 0, y: 32, scale: 0.97 })
@@ -585,47 +577,65 @@ function ProjectSections({ detail }) {
     return () => ctx.revert()
   }, [ref])
 
+  const para = 'text-sm sm:text-base leading-relaxed'
+
   return (
-    <div ref={ref} className="px-6 pb-10 pt-4 sm:pb-14 sm:pt-6 text-gray-700">
-      <div className="mx-auto max-w-4xl space-y-6 sm:space-y-8">
-        {detail.sections.map((section) => (
-          <div
+    // Editorial layout, no boxes: each section is a numbered chapter divided
+    // by a thin rule. On wide screens the number and title sit in a left
+    // column that stays in view while the section's text scrolls past.
+    <div ref={ref} className="bg-white px-6 py-12 sm:py-16 text-gray-700">
+      <div className="mx-auto max-w-5xl divide-y divide-gray-200">
+        {detail.sections.map((section, sIdx) => (
+          <section
             key={section.title}
-            className="reveal project-card relative overflow-hidden rounded-2xl bg-white p-6 sm:p-10"
-            style={{ '--card-a': detail.borderColors[0], '--card-b': detail.borderColors[1] }}
-            onPointerMove={trackSpotlight}
+            className="reveal grid gap-5 py-10 first:pt-0 last:pb-0 sm:py-14 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-12"
           >
-            <h2 className="flex items-center gap-3 text-xl sm:text-2xl font-semibold text-gray-800">
-              <span className={`h-6 w-1 shrink-0 rounded-full ${detail.bg}`} aria-hidden="true" />
-              {t(section.title)}
-            </h2>
+            <div className="md:sticky md:top-[calc(var(--nav-h)+5rem)] md:self-start">
+              <span
+                className={`block text-4xl sm:text-5xl font-light tabular-nums leading-none ${detail.text}`}
+                aria-hidden="true"
+              >
+                {String(sIdx + 1).padStart(2, '0')}
+              </span>
+              <h2 className="mt-3 text-xl sm:text-2xl font-semibold leading-snug text-gray-900">
+                {t(section.title)}
+              </h2>
+            </div>
 
-            {section.type === 'text' && (
-              <div className="mt-4 space-y-4">
-                {section.paragraphs.map((p, i) => (
-                  <p key={i} className="text-sm sm:text-base leading-relaxed">
-                    {t(p)}
-                  </p>
-                ))}
-              </div>
-            )}
+            <div className="min-w-0">
+              {section.type === 'text' && (
+                <div className="space-y-4">
+                  {section.paragraphs.map((p, i) => (
+                    // The opening paragraph reads as a lead, a touch larger.
+                    <p
+                      key={i}
+                      className={i === 0 ? 'text-base sm:text-lg leading-relaxed text-gray-800' : para}
+                    >
+                      {t(p)}
+                    </p>
+                  ))}
+                </div>
+              )}
 
-            {section.type === 'list' && (
-              <div className="mt-4 space-y-4">
-                {section.intro && (
-                  <p className="text-sm sm:text-base leading-relaxed">{t(section.intro)}</p>
-                )}
-                <CheckList items={section.items} detail={detail} />
-              </div>
-            )}
+              {section.type === 'list' && (
+                <div className="space-y-5">
+                  {section.intro && (
+                    <p className="text-base sm:text-lg leading-relaxed text-gray-800">
+                      {t(section.intro)}
+                    </p>
+                  )}
+                  <CheckList items={section.items} detail={detail} />
+                </div>
+              )}
 
-            {section.type === 'steps' && section.intro && (
-              <p className="mt-4 text-sm sm:text-base leading-relaxed">{t(section.intro)}</p>
-            )}
+              {section.type === 'steps' && section.intro && (
+                <p className="mb-8 text-base sm:text-lg leading-relaxed text-gray-800">
+                  {t(section.intro)}
+                </p>
+              )}
 
-            {section.type === 'steps' && (
-              <div className="mt-6">
-                {section.steps.map((step, i) => (
+              {section.type === 'steps' &&
+                section.steps.map((step, i) => (
                   <div key={step.title} className="flex gap-5 sm:gap-6">
                     {/* Number + connector line down to the next step: a timeline. */}
                     <div className="flex flex-col items-center">
@@ -648,66 +658,67 @@ function ProjectSections({ detail }) {
                       )}
                     </div>
                     <div className={`pt-1 space-y-2 ${i < section.steps.length - 1 ? 'pb-8' : ''}`}>
-                      <h3 className="text-base sm:text-lg font-semibold text-gray-800">
+                      <h3 className="text-base sm:text-lg font-semibold text-gray-900">
                         {t(step.title)}
                       </h3>
                       {step.paragraphs.map((p, idx) => (
-                        <p key={idx} className="text-sm sm:text-base leading-relaxed">
+                        <p key={idx} className={para}>
                           {t(p)}
                         </p>
                       ))}
                     </div>
                   </div>
                 ))}
-              </div>
-            )}
 
-            {section.type === 'expectations' && (
-              <div className="mt-4 space-y-5">
-                <p className="text-sm sm:text-base leading-relaxed">
-                  {t(section.intro)}
-                </p>
-                <ul data-reveal-grid className="grid gap-4 sm:grid-cols-2">
-                  {section.items.map((item) => (
-                    <li
-                      key={item.heading}
-                      className="rounded-xl bg-gray-50/60 p-5 ring-1 ring-black/5"
-                    >
-                      <div className="flex items-start gap-2.5">
-                        <FaCheckCircle
-                          className={`mt-0.5 shrink-0 ${detail.text}`}
-                          size={16}
-                          aria-hidden="true"
-                        />
-                        <h3 className="text-sm sm:text-base font-semibold text-gray-800">
-                          {t(item.heading)}
-                        </h3>
-                      </div>
-                      <p className="mt-2 text-sm leading-relaxed">{t(item.description)}</p>
-                    </li>
-                  ))}
-                </ul>
-                {section.closing && (
-                  <p className="text-sm sm:text-base leading-relaxed">
-                    {t(section.closing)}
+              {section.type === 'expectations' && (
+                <div className="space-y-6">
+                  <p className="text-base sm:text-lg leading-relaxed text-gray-800">
+                    {t(section.intro)}
                   </p>
-                )}
-              </div>
-            )}
+                  {/* A plain list split by hairlines rather than a grid of boxes. */}
+                  <ol data-reveal-grid className="divide-y divide-gray-100">
+                    {section.items.map((item, i) => (
+                      <li key={item.heading} className="flex gap-4 py-5 first:pt-0">
+                        <span
+                          className={`w-6 shrink-0 pt-0.5 text-sm font-semibold tabular-nums ${detail.text}`}
+                          aria-hidden="true"
+                        >
+                          {String(i + 1).padStart(2, '0')}
+                        </span>
+                        <div>
+                          <h3 className="text-sm sm:text-base font-semibold text-gray-900">
+                            {t(item.heading)}
+                          </h3>
+                          <p className="mt-1.5 text-sm leading-relaxed">{t(item.description)}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                  {section.closing && (
+                    <p
+                      className="border-l-2 pl-4 text-sm sm:text-base italic leading-relaxed text-gray-800"
+                      style={{ borderColor: detail.borderColors[0] }}
+                    >
+                      {t(section.closing)}
+                    </p>
+                  )}
+                </div>
+              )}
 
-            {section.type === 'goals' && (
-              <div className="mt-4 grid gap-8 sm:grid-cols-2">
-                {section.groups.map((group) => (
-                  <div key={group.heading}>
-                    <h3 className="text-sm sm:text-base font-semibold text-gray-800">
-                      {t(group.heading)}
-                    </h3>
-                    <CheckList items={group.items} detail={detail} className="mt-3" />
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
+              {section.type === 'goals' && (
+                <div className="grid gap-8 sm:grid-cols-2">
+                  {section.groups.map((group) => (
+                    <div key={group.heading}>
+                      <h3 className={`text-xs sm:text-sm font-semibold uppercase tracking-wider ${detail.text}`}>
+                        {t(group.heading)}
+                      </h3>
+                      <CheckList items={group.items} detail={detail} className="mt-3" />
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          </section>
         ))}
       </div>
     </div>

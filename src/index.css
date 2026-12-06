@@ -161,65 +161,6 @@ label[for] {
   animation: glacier-spin 3s linear infinite;
 }
 
-/* Project section cards: still when idle; on hover a soft spotlight in the
-   project colour follows the pointer across the card, and the border lights
-   up near the pointer (the edge glow is the same gradient masked to a 1px
-   ring). Projects.jsx feeds the pointer position in as --mx / --my. */
-.project-card {
-  --mx: 50%;
-  --my: 0px;
-  box-shadow:
-    0 0 0 1px rgb(0 0 0 / 0.05),
-    0 1px 2px rgb(0 0 0 / 0.04),
-    0 8px 24px -12px rgb(0 0 0 / 0.1);
-  transition: box-shadow 0.4s ease;
-}
-.project-card::before,
-.project-card::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.4s ease;
-}
-/* Soft light inside the card. */
-.project-card::before {
-  background: radial-gradient(
-    420px circle at var(--mx) var(--my),
-    color-mix(in srgb, var(--card-b) 32%, transparent),
-    transparent 65%
-  );
-}
-/* Brighter glow on the border near the pointer. */
-.project-card::after {
-  padding: 1px;
-  background: radial-gradient(
-    260px circle at var(--mx) var(--my),
-    var(--card-a),
-    transparent 70%
-  );
-  -webkit-mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-}
-.project-card > * {
-  position: relative; /* keep the text above the spotlight */
-}
-.project-card:hover {
-  box-shadow:
-    0 0 0 1px rgb(0 0 0 / 0.05),
-    0 2px 4px rgb(0 0 0 / 0.04),
-    0 20px 40px -18px rgb(0 0 0 / 0.2);
-}
-.project-card:hover::before,
-.project-card:hover::after {
-  opacity: 1;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .group:hover .glacier-border,
   .group:focus-within .glacier-border {
