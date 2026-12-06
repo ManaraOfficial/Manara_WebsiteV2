@@ -2,6 +2,7 @@ import { NavLink } from 'react-router-dom'
 import { FaFacebookF, FaInstagram, FaGlobe, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt } from 'react-icons/fa'
 import { navItems } from './navItems.js'
 import { useLang } from '../i18n/useLang.js'
+import { OFFICE_MAP_URL } from '../lib/office.js'
 
 const CONTACT_EMAIL = 'info@manara.org.np'
 
@@ -83,13 +84,20 @@ function Footer() {
                 </a>
                 <br />
                 <a href="tel:+9779846984160" className="transition-colors hover:text-[#EC8134]">
-                  +977 984-6984160
+                  +977 9846984160
                 </a>
               </span>
             </li>
             <li className="flex items-start gap-2.5 sm:gap-3">
               <FaMapMarkerAlt size={13} className="mt-1 shrink-0 text-[#EC8134]" />
-              <span>{t('Kathmandu / Gongabu')}</span>
+              <a
+                href={OFFICE_MAP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-[#EC8134]"
+              >
+                {t('Baniyatar, Tokha, Kathmandu 44600')}
+              </a>
             </li>
           </ul>
         </div>

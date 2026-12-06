@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import emailjs from '@emailjs/browser'
+import { FaMapMarkerAlt } from 'react-icons/fa'
 import useScrollReveal from '../hooks/useScrollReveal.js'
 import { useLang } from '../i18n/useLang.js'
 import { INQUIRY_TOPICS, DEFAULT_TOPIC, findTopic } from '../lib/inquiryTopics.js'
+import { OFFICE_MAP_URL, OFFICE_MAP_EMBED, OFFICE_DIRECTIONS_URL } from '../lib/office.js'
 
 const CONTACT_EMAIL = 'info@manara.org.np'
 
@@ -24,16 +26,21 @@ const isConfigured = Boolean(EMAILJS_SERVICE_ID && EMAILJS_TEMPLATE_ID && EMAILJ
 
 const details = [
   { label: 'Email', value: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
-  { label: 'Phone', value: '+977 9860465506', href: 'tel:+9779860465506' },
-  { label: 'Phone', value: '+977 984-6984160', href: 'tel:+9779846984160' },
-  { label: 'Office', value: 'Kathmandu / Gongabu' },
+  {
+    label: 'Phone',
+    // Both numbers on one line, each its own tap-to-call link.
+    links: [
+      { value: '+977 9860465506', href: 'tel:+9779860465506' },
+      { value: '+977 9846984160', href: 'tel:+9779846984160' },
+    ],
+  },
+  { label: 'Office', value: 'Baniyatar, Tokha, Kathmandu 44600', href: OFFICE_MAP_URL, external: true, translate: true },
   { label: 'Working Hours', value: 'Monday – Friday: 10:00 AM – 5:00 PM' },
 ]
 
 const socials = [
   { label: 'Facebook', href: '#' },
   { label: 'Instagram', href: '#' },
-  { label: 'TikTok', href: '#' },
 ]
 
 const REQUIRED_FIELDS = {
@@ -210,12 +217,25 @@ function Contact() {
           {details.map((row, i) => (
             <div key={i}>
               <div className={labelClass}>{t(row.label)}</div>
-              {row.href ? (
+              {row.links ? (
+                <div className="text-sm text-gray-800">
+                  {row.links.map((link, j) => (
+                    <span key={link.href}>
+                      {j > 0 && <span className="mx-1.5 text-gray-400">/</span>}
+                      <a href={link.href} className="whitespace-nowrap transition-colors hover:text-[#EC8134]">
+                        {link.value}
+                      </a>
+                    </span>
+                  ))}
+                </div>
+              ) : row.href ? (
                 <a
                   href={row.href}
+                  {...(row.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                   className="text-sm text-gray-800 transition-colors hover:text-[#EC8134]"
                 >
-                  {row.value}
+                  {row.translate ? t(row.value) : row.value}
+                  {row.external && <span className="ml-1 text-xs text-gray-400">↗</span>}
                 </a>
               ) : (
                 <div className="text-sm text-gray-800">{t(row.value)}</div>
@@ -426,6 +446,76 @@ function Contact() {
           )}
         </div>
       </div>
+
+      {/* Office map */}
+      <div className="reveal mx-auto mt-16 max-w-4xl">
+        <OfficeMap />
+        <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <a
+            href={OFFICE_DIRECTIONS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full bg-[#404040] px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-black"
+          >
+            {t('Get directions')}
+          </a>
+          <a
+            href={OFFICE_MAP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-gray-600 transition-colors hover:text-[#EC8134]"
+          >
+            {t('Open in Google Maps')} ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+// Google's embedded map is heavy (roughly 1–2 MB), which is slow and costly on
+// rural mobile connections. So the page shows a light placeholder first and
+// only loads the real map when the visitor asks for it. The address and the
+// directions links below work without it.
+function OfficeMap() {
+  const { t } = useLang()
+  const [show, setShow] = useState(false)
+  const box = 'h-72 w-full sm:h-96'
+
+  return (
+    <div className="overflow-hidden rounded-2xl border border-gray-200 shadow-sm">
+      {show ? (
+        <iframe
+          title={t('Manara Foundation office on the map')}
+          src={OFFICE_MAP_EMBED}
+          className={`block ${box}`}
+          style={{ border: 0 }}
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+      ) : (
+        <div
+          className={`relative flex flex-col items-center justify-center gap-3 px-6 text-center ${box}`}
+          style={{
+            // A faint street-grid pattern so the box reads as "map" at a glance.
+            backgroundColor: '#f3f4f1',
+            backgroundImage:
+              'linear-gradient(rgba(0,0,0,0.045) 2px, transparent 2px), linear-gradient(90deg, rgba(0,0,0,0.045) 2px, transparent 2px), linear-gradient(35deg, transparent 48%, rgba(255,255,255,0.9) 48%, rgba(255,255,255,0.9) 52%, transparent 52%)',
+            backgroundSize: '56px 56px, 56px 56px, 100% 100%',
+          }}
+        >
+          <FaMapMarkerAlt size={36} className="text-[#EC8134] drop-shadow" aria-hidden="true" />
+          <p className="text-sm font-medium text-gray-800">{t('Baniyatar, Tokha, Kathmandu 44600')}</p>
+          <button
+            type="button"
+            onClick={() => setShow(true)}
+            className="rounded-full border border-gray-300 bg-white px-5 py-2 text-sm font-semibold text-gray-800 shadow-sm transition-colors hover:bg-gray-50"
+          >
+            {t('Show map')}
+          </button>
+          <p className="text-xs text-gray-500">{t('Loads Google Maps (about 1–2 MB of data)')}</p>
+        </div>
+      )}
     </div>
   )
 }
