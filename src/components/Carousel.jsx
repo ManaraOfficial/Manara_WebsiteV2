@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { FaChevronLeft, FaChevronRight, FaTimes, FaSearchPlus, FaSearchMinus, FaExpand } from 'react-icons/fa'
 import BlurImage from './BlurImage.jsx'
@@ -7,31 +7,59 @@ const ZOOM_MIN = 1
 const ZOOM_MAX = 3
 const ZOOM_STEP = 0.5
 
-const THUMBS_VISIBLE = 6
-// How many of those thumbnails actually show below the sm breakpoint — enough
-// to fit a phone screen without the row needing to scroll.
-const MOBILE_THUMBS = 4
+// Thumbnails per page: as many as fit the row's width, up to THUMBS_MAX. If
+// every photo fits there are no arrows; otherwise room is kept for a ‹ › arrow
+// on each side to page through the rest.
+const THUMBS_MAX = 6
+const THUMB_GAP = 8 // gap-2
+const ARROW_W = 32 + THUMB_GAP // h-8 w-8 arrow plus its gap
+
+function useThumbsVisible(rowRef, total) {
+  const [count, setCount] = useState(THUMBS_MAX)
+  useEffect(() => {
+    const row = rowRef.current
+    if (!row) return
+    const update = () => {
+      const width = row.clientWidth
+      const thumb = window.matchMedia('(min-width: 640px)').matches ? 56 : 44 // sm:w-14 / w-11
+      const fit = (w) => Math.max(1, Math.floor((w + THUMB_GAP) / (thumb + THUMB_GAP)))
+      // Every photo fits (and no more than THUMBS_MAX): no arrows needed.
+      if (total <= THUMBS_MAX && fit(width) >= total) setCount(total)
+      else setCount(Math.min(THUMBS_MAX, fit(width - 2 * ARROW_W)))
+    }
+    update()
+    const observer = new ResizeObserver(update)
+    observer.observe(row)
+    return () => observer.disconnect()
+  }, [rowRef, total])
+  return count
+}
 
 function Carousel({ images, alt, ringClass = 'ring-gray-800' }) {
   const [active, setActive] = useState(0)
   const [thumbStart, setThumbStart] = useState(0)
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const [zoom, setZoom] = useState(1)
-
+  const thumbRowRef = useRef(null)
   const total = images ? images.length : 0
+  const THUMBS_VISIBLE = useThumbsVisible(thumbRowRef, total)
+
   const maxThumbStart = Math.max(0, total - THUMBS_VISIBLE)
+  // Keep the page of thumbnails valid when the count per page changes
+  // (e.g. rotating a phone).
+  const thumbFrom = Math.min(thumbStart, maxThumbStart)
 
   const goTo = (index) => {
     setActive(index)
-    if (index < thumbStart) setThumbStart(index)
-    else if (index >= thumbStart + THUMBS_VISIBLE) setThumbStart(index - THUMBS_VISIBLE + 1)
+    if (index < thumbFrom) setThumbStart(index)
+    else if (index >= thumbFrom + THUMBS_VISIBLE) setThumbStart(index - THUMBS_VISIBLE + 1)
   }
 
   const prev = () => goTo((active - 1 + total) % total)
   const next = () => goTo((active + 1) % total)
 
-  const thumbPrev = () => setThumbStart((s) => Math.max(0, s - THUMBS_VISIBLE))
-  const thumbNext = () => setThumbStart((s) => Math.min(maxThumbStart, s + THUMBS_VISIBLE))
+  const thumbPrev = () => setThumbStart(Math.max(0, thumbFrom - THUMBS_VISIBLE))
+  const thumbNext = () => setThumbStart(Math.min(maxThumbStart, thumbFrom + THUMBS_VISIBLE))
 
   const openLightbox = () => {
     setZoom(1)
@@ -110,7 +138,7 @@ function Carousel({ images, alt, ringClass = 'ring-gray-800' }) {
               type="button"
               onClick={prev}
               aria-label="Previous image"
-              className="absolute left-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-gray-800 opacity-0 shadow-md transition-all duration-200 hover:bg-white focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 group-hover:opacity-100"
+              className="absolute left-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-gray-800 opacity-0 shadow-md transition-all duration-200 hover:bg-white focus-visible:opacity-100 [@media(hover:none)]:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 group-hover:opacity-100"
             >
               <FaChevronLeft size={16} />
             </button>
@@ -118,7 +146,7 @@ function Carousel({ images, alt, ringClass = 'ring-gray-800' }) {
               type="button"
               onClick={next}
               aria-label="Next image"
-              className="absolute right-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-gray-800 opacity-0 shadow-md transition-all duration-200 hover:bg-white focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 group-hover:opacity-100"
+              className="absolute right-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-gray-800 opacity-0 shadow-md transition-all duration-200 hover:bg-white focus-visible:opacity-100 [@media(hover:none)]:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 group-hover:opacity-100"
             >
               <FaChevronRight size={16} />
             </button>
@@ -127,19 +155,14 @@ function Carousel({ images, alt, ringClass = 'ring-gray-800' }) {
       </div>
 
       {total > 1 && (
-        // Up to THUMBS_VISIBLE (6) thumbnails at rest, plus a prev/next arrow on
-        // each end — comfortable on desktop, but too wide to ever fit a phone
-        // screen, which is what was forcing the whole page wider. Below the sm
-        // breakpoint only the first MOBILE_THUMBS (4) are shown — hidden via CSS
-        // rather than sliced out of the array, so the indices used for
-        // goTo/active stay correct — and the thumbnails themselves shrink a
-        // size, so the row fits comfortably without needing to scroll.
-        <div className="mt-6 flex items-center justify-center gap-2">
+        // A page of thumbnails (as many as fit, up to 6) with prev/next arrows
+        // only when some photos don't fit.
+        <div ref={thumbRowRef} className="mt-6 flex items-center justify-center gap-2">
           {maxThumbStart > 0 && (
             <button
               type="button"
               onClick={thumbPrev}
-              disabled={thumbStart === 0}
+              disabled={thumbFrom === 0}
               aria-label="Previous thumbnails"
               className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 disabled:cursor-not-allowed disabled:opacity-0"
             >
@@ -148,8 +171,8 @@ function Carousel({ images, alt, ringClass = 'ring-gray-800' }) {
           )}
 
           <div className="flex justify-center gap-2">
-            {images.slice(thumbStart, thumbStart + THUMBS_VISIBLE).map((img, i) => {
-              const index = thumbStart + i
+            {images.slice(thumbFrom, thumbFrom + THUMBS_VISIBLE).map((img, i) => {
+              const index = thumbFrom + i
               const isActive = index === active
               return (
                 <button
@@ -159,8 +182,6 @@ function Carousel({ images, alt, ringClass = 'ring-gray-800' }) {
                   aria-label={`Go to image ${index + 1}`}
                   aria-current={isActive ? 'true' : undefined}
                   className={`h-11 w-11 shrink-0 overflow-hidden rounded-lg transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 sm:h-14 sm:w-14 ${
-                    i >= MOBILE_THUMBS ? 'hidden sm:block' : ''
-                  } ${
                     isActive
                       ? `ring-2 ring-offset-2 ${ringClass}`
                       : 'opacity-60 hover:opacity-100 hover:scale-105'
@@ -182,7 +203,7 @@ function Carousel({ images, alt, ringClass = 'ring-gray-800' }) {
             <button
               type="button"
               onClick={thumbNext}
-              disabled={thumbStart >= maxThumbStart}
+              disabled={thumbFrom >= maxThumbStart}
               aria-label="Next thumbnails"
               className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 disabled:cursor-not-allowed disabled:opacity-0"
             >
