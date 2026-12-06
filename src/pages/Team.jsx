@@ -5,6 +5,7 @@ import SubTabs from '../components/SubTabs.jsx'
 import BlurImage from '../components/BlurImage.jsx'
 import { useLang } from '../i18n/useLang.js'
 import ridamImg from '../assets/team-ridam.jpg'
+import anjuImg from '../assets/team-anju.jpg'
 import rajeshImg from '../assets/team-rajesh-classroom.jpg'
 import ridamAdminImg from '../assets/ridam.jpeg' // used on the Administration tab
 
@@ -40,12 +41,13 @@ const panels = {
         category: 'CECS',
         role: 'CECS Coordinator',
         project: 'cecs',
-        phone: '+977 984-6984160',
+        phone: '+977 9846984160',
         bio: 'Coordinates the CECS child-sponsorship programme, connecting sponsors with children in the Manaslu region and following their schooling and wellbeing.',
         stats: { projects: '22+', experience: '5 Yrs' },
       },
       {
         name: 'Anju Devkota',
+        image: anjuImg,
         category: 'Project 28',
         role: 'Project 28 Coordinator',
         project: 'project-28',
@@ -77,7 +79,7 @@ const panels = {
         name: 'Ridam Gurung',
         image: ridamAdminImg,
         role: 'Administration Lead',
-        phone: '+977 984-6984160',
+        phone: '+977 9846984160',
         bio: "Oversees the Foundation's day-to-day operations, accounting and reporting, keeping every programme running smoothly behind the scenes.",
         stats: { projects: '22+', experience: '5 Yrs' },
       },
