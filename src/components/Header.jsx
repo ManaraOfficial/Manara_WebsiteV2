@@ -22,11 +22,17 @@ const heroSrcSet = import.meta.glob('../assets/landing/*.{jpg,JPG,jpeg,JPEG,png,
 // When a wide screen forces a crop, which part of the photo to keep, as a % from
 // the top (0 = keep the top, 100 = keep the bottom). Set per photo by ending its
 // file name with "--top", "--center", "--bottom" or "--focus-NN", e.g.
-// "football-match--bottom.jpg" or "group-photo--focus-60.jpg".
+// "football-match--bottom.jpg" or "group-photo--focus-60.jpg". Add "--still"
+// (e.g. "close-up--still--top.jpg") to skip the slow zoom-in for photos that
+// are already tightly framed.
 const DEFAULT_FOCUS = 20 // faces are usually in the upper part of a photo
 const NAMED_FOCUS = { top: 0, center: 50, bottom: 100 }
 function focusFromFileName(path) {
-  const name = path.split('/').pop().replace(/\.[^.]+$/, '')
+  const name = path
+    .split('/')
+    .pop()
+    .replace(/\.[^.]+$/, '')
+    .replace(/--still/i, '')
   const named = name.match(/--(top|center|bottom)$/i)
   if (named) return NAMED_FOCUS[named[1].toLowerCase()]
   const pct = name.match(/--focus-(\d{1,3})$/i)
@@ -37,6 +43,7 @@ const heroImages = Object.keys(heroSrc).map((key) => ({
   src: heroSrc[key],
   srcSet: heroSrcSet[key],
   focus: focusFromFileName(key),
+  still: /--still/i.test(key),
 }))
 
 // Each photo stays on screen this long, slowly zooming in (.hero-zoom in
@@ -119,7 +126,7 @@ function Header() {
             style={{ objectPosition: `50% ${img.focus}%`, transformOrigin: `50% ${img.focus}%` }}
             className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[3000ms] ease-in-out ${
               i === slide.active ? 'opacity-100' : 'opacity-0'
-            } ${i === slide.active || i === slide.prev ? 'hero-zoom' : ''}`}
+            } ${!img.still && (i === slide.active || i === slide.prev) ? 'hero-zoom' : ''}`}
           />
         ) : null
       )}
