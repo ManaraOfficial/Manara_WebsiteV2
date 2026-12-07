@@ -161,7 +161,7 @@ function Team() {
       >
         <div
           ref={bandRef}
-          className="mx-auto max-w-3xl space-y-1 text-sm sm:text-base leading-relaxed"
+          className="mx-auto max-w-3xl space-y-1 text-center text-sm sm:text-base leading-relaxed"
         >
           <p>{t(panel.text)}</p>
         </div>
