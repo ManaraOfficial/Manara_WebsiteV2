@@ -20,7 +20,7 @@ const ne = {
   'Supported by MENSCHEN IM DIALOG e.V.': 'MENSCHEN IM DIALOG e.V. को सहयोगमा',
 
   // ---- Tagline ----
-  'We empower people and communities through education, health and partnership, enabling them to shape their own future with dignity, confidence and opportunity':
+  'We empower people and communities through education, health and partnership, enabling them to shape their own future with dignity, confidence and opportunity.':
     'हामी शिक्षा, स्वास्थ्य र साझेदारीमार्फत मानिस र समुदायलाई सशक्त बनाउँछौं, ताकि उनीहरू आत्मसम्मान, आत्मविश्वास र अवसरका साथ आफ्नो भविष्य आफैँ बनाउन सकून्।',
 
   // ---- Story ----
