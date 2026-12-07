@@ -129,8 +129,8 @@ const ne = {
     'कृपया अलि बढी लेख्नुहोस् (कम्तीमा १० अक्षर)।',
 
   // ---- Team ----
-  'Our project team coordinates and delivers Manara Foundation\'s programs on the ground, working directly with schools and communities in the Manaslu region and beyond.':
-    'हाम्रो परियोजना टोलीले मनारा फाउन्डेसनका कार्यक्रमहरू स्थलगत रूपमा समन्वय र सञ्चालन गर्छ। यो टोली मनास्लु क्षेत्र र बाहिरका विद्यालय तथा समुदायसँग सिधै काम गर्छ।',
+  'Our team coordinates and delivers Manara Foundation\'s programs on the ground, working directly with schools, communities and women\'s groups.':
+    'हाम्रो टोलीले मनारा फाउन्डेसनका कार्यक्रमहरू स्थलगत रूपमा समन्वय र सञ्चालन गर्छ। यो टोली विद्यालय, समुदाय र महिला समूहहरूसँग सिधै काम गर्छ।',
   'Our administration team keeps the Foundation\'s daily operations, accounting and reporting running smoothly, supporting every project behind the scenes.':
     'हाम्रो प्रशासन टोलीले फाउन्डेसनको दैनिक काम, लेखा र प्रतिवेदन सहज रूपमा चलाउँछ, र पछाडि रहेर हरेक परियोजनालाई सघाउँछ।',
   'Our board members guide the strategic direction of Manara Foundation, bringing years of experience in humanitarian and community development work to oversee our mission.':

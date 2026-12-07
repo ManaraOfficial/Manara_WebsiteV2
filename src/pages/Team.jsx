@@ -33,7 +33,7 @@ const panels = {
     accent: 'text-sky-700',
     soft: 'bg-sky-50',
     categoryLabel: 'Project Team',
-    text: "Our project team coordinates and delivers Manara Foundation's programs on the ground, working directly with schools and communities in the Manaslu region and beyond.",
+    text: "Our team coordinates and delivers Manara Foundation's programs on the ground, working directly with schools, communities and women's groups.",
     members: [
       {
         name: 'Ridam Gurung',
