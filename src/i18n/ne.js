@@ -152,8 +152,8 @@ const ne = {
     'मनारा फाउन्डेसन टोलीका सदस्य, जसले मनास्लु क्षेत्र र बाहिरका विद्यालय तथा समुदायसँग काम गर्छन्।',
   'Coordinates the CECS child-sponsorship programme, connecting sponsors with children in the Manaslu region and following their schooling and wellbeing.':
     'CECS बाल-प्रायोजन कार्यक्रमको संयोजन गर्छन्। उनी प्रायोजकहरूलाई मनास्लु क्षेत्रका बालबालिकासँग जोड्छन् र ती बालबालिकाको पढाइ र भलाइको अनुगमन गर्छन्।',
-  'Coordinates Project 28, bringing menstrual health education and hygiene support to girls and women across partner schools and communities.':
-    'Project 28 को संयोजन गर्छिन्। उनी साझेदार विद्यालय र समुदायका किशोरी तथा महिलासम्म महिनावारी स्वास्थ्य शिक्षा र सरसफाइ सहयोग पुर्‍याउँछिन्।',
+  'Coordinates Project 28, empowering girls and women in Nepal by giving them knowledge and tools they need to embrace the monthly cycle with dignity.':
+    'Project 28 को संयोजन गर्छिन्। उनी नेपालका किशोरी तथा महिलालाई मासिक चक्रलाई सम्मानपूर्वक अपनाउन आवश्यक ज्ञान र साधन दिएर सशक्त बनाउँछिन्।',
   'Coordinates Curious Minds, setting up digital classrooms and training teachers in remote schools across different regions of Nepal.':
     'Curious Minds को संयोजन गर्छन्। उनी नेपालका विभिन्न क्षेत्रका दुर्गम विद्यालयमा डिजिटल कक्षाकोठा स्थापना गर्छन् र शिक्षकलाई तालिम दिन्छन्।',
   'Works with schools and communities on Project 28, running menstrual health workshops and helping girls stay in school throughout their cycle.':

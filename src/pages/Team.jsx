@@ -51,7 +51,7 @@ const panels = {
         category: 'Project 28',
         role: 'Project 28 Coordinator',
         project: 'project-28',
-        bio: 'Coordinates Project 28, bringing menstrual health education and hygiene support to girls and women across partner schools and communities.',
+        bio: 'Coordinates Project 28, empowering girls and women in Nepal by giving them knowledge and tools they need to embrace the monthly cycle with dignity.',
         stats: { projects: '18+', experience: '4 Yrs' },
       },
       {
