@@ -316,8 +316,9 @@ const ne = {
   'The workshop helped us understand that menstruation is a natural process – nothing to hide or feel ashamed of. We also need to educate our children so that they can better understand menstruation.':
     'कार्यशालाले हामीलाई महिनावारी एक प्राकृतिक प्रक्रिया हो — लुकाउनुपर्ने वा लाज मान्नुपर्ने कुरा होइन भन्ने बुझ्न मद्दत गर्‍यो। हाम्रा बालबालिकाले पनि महिनावारीलाई राम्ररी बुझ्न सकून् भनेर हामीले उनीहरूलाई पनि सिकाउनुपर्छ।',
   'Mahendra Jyoti Secondary School, Chaurikharka, Khumbu': 'महेन्द्र ज्योति माध्यमिक विद्यालय, चौरीखर्क, खुम्बु',
-  'Menstrual health is closely connected to pregnancy and the process of giving birth, so women need proper knowledge and awareness about it.':
-    'महिनावारी स्वास्थ्य गर्भावस्था र बच्चा जन्माउने प्रक्रियासँग नजिकबाट जोडिएको छ, त्यसैले महिलालाई यसबारे उचित ज्ञान र चेतना चाहिन्छ।',
+  'BREAKING TABOOS': 'वर्जनाहरू तोड्दै',
+  'In our Sherpa community, when someone gets their period, we use the word "Mechha Gya" which literally means something dirty has come out. Even in Nepali, we use the word "Nachhune bhayo" which carries a similar meaning. It shows how menstruation has traditionally been viewed in our community. Many women still believe that menstruation is something dirty or impure.':
+    'हाम्रो शेर्पा समुदायमा कसैलाई महिनावारी हुँदा "मेछ्या ग्या" भन्ने शब्द प्रयोग गरिन्छ, जसको शाब्दिक अर्थ फोहोर कुरा निस्कियो भन्ने हुन्छ। नेपालीमा पनि "नछुने भयो" भनिन्छ, जसको अर्थ पनि उस्तै हुन्छ। यसले हाम्रो समुदायमा महिनावारीलाई परम्परागत रूपमा कसरी हेरिँदै आएको छ भन्ने देखाउँछ। धेरै महिला अझै पनि महिनावारीलाई फोहोर वा अपवित्र कुरा ठान्छन्।',
   'Lukla Women’s Association and Pasang Lhamu Rural Municipality Women’s Association':
     'लुक्ला महिला संघ तथा पासाङल्हामु गाउँपालिका महिला संघ',
   'MENSTRUAL CUPS': 'मेन्स्ट्रुअल कप',

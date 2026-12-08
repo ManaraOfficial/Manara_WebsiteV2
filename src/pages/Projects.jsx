@@ -299,9 +299,9 @@ const details = {
         photo: bindyaRaiImg,
       },
       {
-        tag: 'MENSTRUAL HEALTH',
+        tag: 'BREAKING TABOOS',
         quote:
-          'Menstrual health is closely connected to pregnancy and the process of giving birth, so women need proper knowledge and awareness about it.',
+          'In our Sherpa community, when someone gets their period, we use the word "Mechha Gya" which literally means something dirty has come out. Even in Nepali, we use the word "Nachhune bhayo" which carries a similar meaning. It shows how menstruation has traditionally been viewed in our community. Many women still believe that menstruation is something dirty or impure.',
         name: 'Pasang Lhamu Sherpa',
         role: 'Chairperson',
         detail: 'Lukla Women’s Association and Pasang Lhamu Rural Municipality Women’s Association',
