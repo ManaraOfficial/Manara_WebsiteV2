@@ -51,6 +51,7 @@ const panels = {
         category: 'Project 28',
         role: 'Project 28 Coordinator',
         project: 'project-28',
+        phone: '+977 9801315990',
         bio: 'Coordinates Project 28, empowering girls and women in Nepal by giving them knowledge and tools they need to embrace the monthly cycle with dignity.',
         stats: { projects: '18+', experience: '4 Yrs' },
       },
